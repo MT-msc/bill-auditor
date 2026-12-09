@@ -1,0 +1,11 @@
+openai-agents==0.26.2
+openai==3.65.0
+fastapi==0.165.2
+uvicorn==0.56.0
+python-multipart==0.0.34
+pandas==3.1.2
+sqlglot==30.38.0
+altair==6.4.0
+pydantic==2.14.4
+pdfplumber==0.11.11
+python-dotenv==1.2.4

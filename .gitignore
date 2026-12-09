@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets: never commit API keys
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*service-account*.json
+.streamlit/secrets.toml
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Real bank statements: never commit them. Keep yours in private/ (ignored).
+private/
+*.pdf
+!data/samples/pdf/*.pdf
+
+.agents/
+.claude/

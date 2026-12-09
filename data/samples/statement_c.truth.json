@@ -1,0 +1,2742 @@
+{
+ "statement": "statement_c",
+ "bank": "Harbor Sample Savings (fictional)",
+ "format": "C",
+ "n_rows": 307,
+ "transactions": [
+  {
+   "id": 1,
+   "date": "2026-06-01",
+   "amount": -16.79,
+   "raw": "DOORDASH*SALADSTOP",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 2,
+   "date": "2026-06-01",
+   "amount": 3120.55,
+   "raw": "NORTHSTAR LOGISTICS PAYROLL",
+   "merchant": "Northstar Logistics",
+   "category": "Income"
+  },
+  {
+   "id": 3,
+   "date": "2026-06-02",
+   "amount": -56.74,
+   "raw": "MARKETSIDE PANTRY #77",
+   "merchant": "Marketside Pantry",
+   "category": "Groceries"
+  },
+  {
+   "id": 4,
+   "date": "2026-06-02",
+   "amount": -4.0,
+   "raw": "NYT DIGITAL 800-698-4637",
+   "merchant": "New York Times",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 5,
+   "date": "2026-06-02",
+   "amount": -45.57,
+   "raw": "UBER EATS",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 6,
+   "date": "2026-06-02",
+   "amount": -23.62,
+   "raw": "VALLEY FRESH #3",
+   "merchant": "Valley Fresh Grocers",
+   "category": "Groceries"
+  },
+  {
+   "id": 7,
+   "date": "2026-06-03",
+   "amount": -130.64,
+   "raw": "Amazon.com*DI3GNE",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 8,
+   "date": "2026-06-03",
+   "amount": -39.14,
+   "raw": "CVS/PHARMACY #01942",
+   "merchant": "CVS Pharmacy",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 9,
+   "date": "2026-06-03",
+   "amount": -25.54,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 10,
+   "date": "2026-06-04",
+   "amount": -30.64,
+   "raw": "SQ *BELLA TRATTORIA",
+   "merchant": "Bella Trattoria",
+   "category": "Restaurants"
+  },
+  {
+   "id": 11,
+   "date": "2026-06-04",
+   "amount": -33.86,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 12,
+   "date": "2026-06-05",
+   "amount": -9.76,
+   "raw": "DAILY GRIND COFFEE",
+   "merchant": "Daily Grind Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 13,
+   "date": "2026-06-05",
+   "amount": -112.46,
+   "raw": "MARKETSIDE PANTRY 0077",
+   "merchant": "Marketside Pantry",
+   "category": "Groceries"
+  },
+  {
+   "id": 14,
+   "date": "2026-06-05",
+   "amount": -76.9,
+   "raw": "SQ *BELLA TRATTORIA",
+   "merchant": "Bella Trattoria",
+   "category": "Restaurants"
+  },
+  {
+   "id": 15,
+   "date": "2026-06-06",
+   "amount": -23.86,
+   "raw": "UBER *EATS PENDING",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 16,
+   "date": "2026-06-06",
+   "amount": -60.02,
+   "raw": "VALLEY FRESH GROCERS",
+   "merchant": "Valley Fresh Grocers",
+   "category": "Groceries"
+  },
+  {
+   "id": 17,
+   "date": "2026-06-07",
+   "amount": -55.0,
+   "raw": "SQ *ZENDEN YOGA",
+   "merchant": "ZenDen Yoga",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 18,
+   "date": "2026-06-07",
+   "amount": -18.34,
+   "raw": "UBER *EATS PENDING",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 19,
+   "date": "2026-06-08",
+   "amount": -23.44,
+   "raw": "UBER *EATS HELP.UBER.COM",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 20,
+   "date": "2026-06-09",
+   "amount": -9.18,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 21,
+   "date": "2026-06-10",
+   "amount": -124.05,
+   "raw": "AMZN Mktp US*AWWOBOP8",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 22,
+   "date": "2026-06-11",
+   "amount": -14.99,
+   "raw": "Amazon Prime*CPMFQ7ZK",
+   "merchant": "Amazon Prime",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 23,
+   "date": "2026-06-11",
+   "amount": -18.57,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 24,
+   "date": "2026-06-12",
+   "amount": -18.81,
+   "raw": "CVS/PHARMACY #02008",
+   "merchant": "CVS Pharmacy",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 25,
+   "date": "2026-06-12",
+   "amount": -9.18,
+   "raw": "DAILY GRIND COFFEE",
+   "merchant": "Daily Grind Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 26,
+   "date": "2026-06-12",
+   "amount": -86.14,
+   "raw": "MARKETSIDE PANTRY 0077",
+   "merchant": "Marketside Pantry",
+   "category": "Groceries"
+  },
+  {
+   "id": 27,
+   "date": "2026-06-14",
+   "amount": -32.12,
+   "raw": "MARKETSIDE PANTRY #77",
+   "merchant": "Marketside Pantry",
+   "category": "Groceries"
+  },
+  {
+   "id": 28,
+   "date": "2026-06-14",
+   "amount": -64.24,
+   "raw": "TST* HARBOR FISH",
+   "merchant": "Harbor Fish House",
+   "category": "Restaurants"
+  },
+  {
+   "id": 29,
+   "date": "2026-06-14",
+   "amount": -36.71,
+   "raw": "UBER EATS",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 30,
+   "date": "2026-06-15",
+   "amount": 3120.55,
+   "raw": "NORTHSTAR LOGISTICS PAYROLL",
+   "merchant": "Northstar Logistics",
+   "category": "Income"
+  },
+  {
+   "id": 31,
+   "date": "2026-06-16",
+   "amount": -33.27,
+   "raw": "UBER EATS",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 32,
+   "date": "2026-06-17",
+   "amount": -32.97,
+   "raw": "SQ *BELLA TRATTORIA",
+   "merchant": "Bella Trattoria",
+   "category": "Restaurants"
+  },
+  {
+   "id": 33,
+   "date": "2026-06-17",
+   "amount": -26.04,
+   "raw": "TARGET 63516478",
+   "merchant": "Target",
+   "category": "Shopping"
+  },
+  {
+   "id": 34,
+   "date": "2026-06-18",
+   "amount": -95.15,
+   "raw": "TARGET 23577645",
+   "merchant": "Target",
+   "category": "Shopping"
+  },
+  {
+   "id": 35,
+   "date": "2026-06-18",
+   "amount": -35.51,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 36,
+   "date": "2026-06-19",
+   "amount": -6.91,
+   "raw": "DAILY GRIND COFFEE",
+   "merchant": "Daily Grind Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 37,
+   "date": "2026-06-19",
+   "amount": -152.12,
+   "raw": "MARKETSIDE PANTRY 0077",
+   "merchant": "Marketside Pantry",
+   "category": "Groceries"
+  },
+  {
+   "id": 38,
+   "date": "2026-06-19",
+   "amount": -16.99,
+   "raw": "Xbox Game Pass msbill.info",
+   "merchant": "Xbox Game Pass",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 39,
+   "date": "2026-06-21",
+   "amount": -25.42,
+   "raw": "DOORDASH*BURRITOBARN",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 40,
+   "date": "2026-06-23",
+   "amount": -88.55,
+   "raw": "AMZN Mktp US*L5UF28LU",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 41,
+   "date": "2026-06-23",
+   "amount": -73.54,
+   "raw": "SQ *BELLA TRATTORIA",
+   "merchant": "Bella Trattoria",
+   "category": "Restaurants"
+  },
+  {
+   "id": 42,
+   "date": "2026-06-24",
+   "amount": -9.99,
+   "raw": "MSFT *MICROSOFT 365",
+   "merchant": "Microsoft 365",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 43,
+   "date": "2026-06-25",
+   "amount": -33.7,
+   "raw": "HARBOR FISH HOUSE",
+   "merchant": "Harbor Fish House",
+   "category": "Restaurants"
+  },
+  {
+   "id": 44,
+   "date": "2026-06-26",
+   "amount": -65.1,
+   "raw": "HARBOR ELEC AUTOPAY",
+   "merchant": "Harbor Electric Co",
+   "category": "Utilities"
+  },
+  {
+   "id": 45,
+   "date": "2026-06-26",
+   "amount": -9.64,
+   "raw": "TST* DAILY GRIND",
+   "merchant": "Daily Grind Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 46,
+   "date": "2026-06-28",
+   "amount": -50.07,
+   "raw": "GRUBHUB*BURRITOBARN",
+   "merchant": "Grubhub",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 47,
+   "date": "2026-06-29",
+   "amount": 3120.55,
+   "raw": "NORTHSTAR LOGISTICS PAYROLL",
+   "merchant": "Northstar Logistics",
+   "category": "Income"
+  },
+  {
+   "id": 48,
+   "date": "2026-06-29",
+   "amount": -97.64,
+   "raw": "TARGET 42375222",
+   "merchant": "Target",
+   "category": "Shopping"
+  },
+  {
+   "id": 49,
+   "date": "2026-06-30",
+   "amount": -34.61,
+   "raw": "DOORDASH*DUMPLINGCO",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 50,
+   "date": "2026-06-30",
+   "amount": -20.03,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 51,
+   "date": "2026-07-01",
+   "amount": -86.33,
+   "raw": "Amazon.com*M4R2FF",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 52,
+   "date": "2026-07-01",
+   "amount": -38.96,
+   "raw": "MARKETSIDE PANTRY 0077",
+   "merchant": "Marketside Pantry",
+   "category": "Groceries"
+  },
+  {
+   "id": 53,
+   "date": "2026-07-01",
+   "amount": -36.38,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 54,
+   "date": "2026-07-02",
+   "amount": -4.0,
+   "raw": "THE NEW YORK TIMES",
+   "merchant": "New York Times",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 55,
+   "date": "2026-07-03",
+   "amount": -4.32,
+   "raw": "DAILY GRIND COFFEE",
+   "merchant": "Daily Grind Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 56,
+   "date": "2026-07-03",
+   "amount": -30.23,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 57,
+   "date": "2026-07-04",
+   "amount": -82.45,
+   "raw": "BELLA TRATTORIA",
+   "merchant": "Bella Trattoria",
+   "category": "Restaurants"
+  },
+  {
+   "id": 58,
+   "date": "2026-07-05",
+   "amount": -75.9,
+   "raw": "HARBOR FISH HOUSE",
+   "merchant": "Harbor Fish House",
+   "category": "Restaurants"
+  },
+  {
+   "id": 59,
+   "date": "2026-07-05",
+   "amount": -39.06,
+   "raw": "SHELL OIL 83447431",
+   "merchant": "Shell",
+   "category": "Transport"
+  },
+  {
+   "id": 60,
+   "date": "2026-07-06",
+   "amount": -72.62,
+   "raw": "MARKETSIDE PANTRY #77",
+   "merchant": "Marketside Pantry",
+   "category": "Groceries"
+  },
+  {
+   "id": 61,
+   "date": "2026-07-07",
+   "amount": -57.55,
+   "raw": "AMZN Mktp US*PZEX1C4J",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 62,
+   "date": "2026-07-07",
+   "amount": -165.59,
+   "raw": "ATM WITHDRAWAL CARD 4000123456789010",
+   "merchant": "ATM Withdrawal",
+   "category": "Transfers & Cash"
+  },
+  {
+   "id": 63,
+   "date": "2026-07-07",
+   "amount": -51.03,
+   "raw": "DOORDASH*FALAFELHUT",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 64,
+   "date": "2026-07-07",
+   "amount": -18.67,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 65,
+   "date": "2026-07-07",
+   "amount": -55.0,
+   "raw": "ZENDEN YOGA STUDIO",
+   "merchant": "ZenDen Yoga",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 66,
+   "date": "2026-07-09",
+   "amount": -112.61,
+   "raw": "MARKETSIDE PANTRY 0077",
+   "merchant": "Marketside Pantry",
+   "category": "Groceries"
+  },
+  {
+   "id": 67,
+   "date": "2026-07-09",
+   "amount": -86.89,
+   "raw": "SEOUL KITCHEN",
+   "merchant": "Seoul Kitchen",
+   "category": "Restaurants"
+  },
+  {
+   "id": 68,
+   "date": "2026-07-09",
+   "amount": -24.01,
+   "raw": "UBER EATS",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 69,
+   "date": "2026-07-10",
+   "amount": -67.74,
+   "raw": "BELLA TRATTORIA",
+   "merchant": "Bella Trattoria",
+   "category": "Restaurants"
+  },
+  {
+   "id": 70,
+   "date": "2026-07-10",
+   "amount": -9.51,
+   "raw": "DAILY GRIND COFFEE",
+   "merchant": "Daily Grind Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 71,
+   "date": "2026-07-11",
+   "amount": -14.99,
+   "raw": "AMZN PRIME MEMBERSHIP AMZN.COM/BILL",
+   "merchant": "Amazon Prime",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 72,
+   "date": "2026-07-11",
+   "amount": -32.32,
+   "raw": "DOORDASH*DUMPLINGCO",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 73,
+   "date": "2026-07-11",
+   "amount": -116.55,
+   "raw": "MARKETSIDE PANTRY 0077",
+   "merchant": "Marketside Pantry",
+   "category": "Groceries"
+  },
+  {
+   "id": 74,
+   "date": "2026-07-11",
+   "amount": -71.72,
+   "raw": "SEOUL KITCHEN",
+   "merchant": "Seoul Kitchen",
+   "category": "Restaurants"
+  },
+  {
+   "id": 75,
+   "date": "2026-07-13",
+   "amount": 3120.55,
+   "raw": "NORTHSTAR LOGISTICS PAYROLL",
+   "merchant": "Northstar Logistics",
+   "category": "Income"
+  },
+  {
+   "id": 76,
+   "date": "2026-07-15",
+   "amount": -0.99,
+   "raw": "CALM.COM TRIAL",
+   "merchant": "Calm",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 77,
+   "date": "2026-07-15",
+   "amount": -42.19,
+   "raw": "DOORDASH*FALAFELHUT",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 78,
+   "date": "2026-07-15",
+   "amount": -22.63,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 79,
+   "date": "2026-07-15",
+   "amount": -130.45,
+   "raw": "VALLEY FRESH GROCERS",
+   "merchant": "Valley Fresh Grocers",
+   "category": "Groceries"
+  },
+  {
+   "id": 80,
+   "date": "2026-07-16",
+   "amount": -126.5,
+   "raw": "MARKETSIDE PANTRY #77",
+   "merchant": "Marketside Pantry",
+   "category": "Groceries"
+  },
+  {
+   "id": 81,
+   "date": "2026-07-17",
+   "amount": -138.27,
+   "raw": "AMZN Mktp US*TDG2VYYK",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 82,
+   "date": "2026-07-17",
+   "amount": -8.19,
+   "raw": "DAILY GRIND COFFEE",
+   "merchant": "Daily Grind Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 83,
+   "date": "2026-07-17",
+   "amount": -28.34,
+   "raw": "SQ *BELLA TRATTORIA",
+   "merchant": "Bella Trattoria",
+   "category": "Restaurants"
+  },
+  {
+   "id": 84,
+   "date": "2026-07-17",
+   "amount": -74.04,
+   "raw": "VALLEY FRESH GROCERS",
+   "merchant": "Valley Fresh Grocers",
+   "category": "Groceries"
+  },
+  {
+   "id": 85,
+   "date": "2026-07-18",
+   "amount": -19.7,
+   "raw": "UBER EATS",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 86,
+   "date": "2026-07-19",
+   "amount": -16.99,
+   "raw": "MSFT *XBOX",
+   "merchant": "Xbox Game Pass",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 87,
+   "date": "2026-07-19",
+   "amount": -37.49,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 88,
+   "date": "2026-07-20",
+   "amount": -16.2,
+   "raw": "UBER EATS",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 89,
+   "date": "2026-07-20",
+   "amount": -138.45,
+   "raw": "VALLEY FRESH GROCERS",
+   "merchant": "Valley Fresh Grocers",
+   "category": "Groceries"
+  },
+  {
+   "id": 90,
+   "date": "2026-07-21",
+   "amount": -81.47,
+   "raw": "MARKETSIDE PANTRY #77",
+   "merchant": "Marketside Pantry",
+   "category": "Groceries"
+  },
+  {
+   "id": 91,
+   "date": "2026-07-22",
+   "amount": -14.99,
+   "raw": "CALM.COM",
+   "merchant": "Calm",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 92,
+   "date": "2026-07-24",
+   "amount": -4.72,
+   "raw": "DAILY GRIND COFFEE",
+   "merchant": "Daily Grind Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 93,
+   "date": "2026-07-24",
+   "amount": -17.22,
+   "raw": "DOORDASH*FALAFELHUT",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 94,
+   "date": "2026-07-24",
+   "amount": -134.53,
+   "raw": "MARKETSIDE PANTRY #77",
+   "merchant": "Marketside Pantry",
+   "category": "Groceries"
+  },
+  {
+   "id": 95,
+   "date": "2026-07-24",
+   "amount": -9.99,
+   "raw": "MICROSOFT*365 PERSONAL",
+   "merchant": "Microsoft 365",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 96,
+   "date": "2026-07-25",
+   "amount": -101.87,
+   "raw": "Amazon.com*Z22HOW",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 97,
+   "date": "2026-07-26",
+   "amount": -126.15,
+   "raw": "HARBOR ELEC AUTOPAY",
+   "merchant": "Harbor Electric Co",
+   "category": "Utilities"
+  },
+  {
+   "id": 98,
+   "date": "2026-07-26",
+   "amount": -44.27,
+   "raw": "UBER *EATS PENDING",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 99,
+   "date": "2026-07-27",
+   "amount": 3120.55,
+   "raw": "NORTHSTAR LOGISTICS PAYROLL",
+   "merchant": "Northstar Logistics",
+   "category": "Income"
+  },
+  {
+   "id": 100,
+   "date": "2026-07-28",
+   "amount": -46.74,
+   "raw": "DOORDASH*DUMPLINGCO",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 101,
+   "date": "2026-07-29",
+   "amount": -48.85,
+   "raw": "SHELL OIL 90871781",
+   "merchant": "Shell",
+   "category": "Transport"
+  },
+  {
+   "id": 102,
+   "date": "2026-07-31",
+   "amount": -5.08,
+   "raw": "DAILY GRIND COFFEE",
+   "merchant": "Daily Grind Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 103,
+   "date": "2026-07-31",
+   "amount": -48.78,
+   "raw": "DOORDASH*FALAFELHUT",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 104,
+   "date": "2026-08-01",
+   "amount": -33.57,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 105,
+   "date": "2026-08-02",
+   "amount": -4.0,
+   "raw": "NYTIMES*DIGITAL SUB",
+   "merchant": "New York Times",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 106,
+   "date": "2026-08-03",
+   "amount": -27.21,
+   "raw": "GRUBHUB*BURRITOBARN",
+   "merchant": "Grubhub",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 107,
+   "date": "2026-08-03",
+   "amount": -13.2,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 108,
+   "date": "2026-08-04",
+   "amount": -35.04,
+   "raw": "GRUBHUB*SALADSTOP",
+   "merchant": "Grubhub",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 109,
+   "date": "2026-08-04",
+   "amount": -37.67,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 110,
+   "date": "2026-08-04",
+   "amount": -135.96,
+   "raw": "VALLEY FRESH #3",
+   "merchant": "Valley Fresh Grocers",
+   "category": "Groceries"
+  },
+  {
+   "id": 111,
+   "date": "2026-08-07",
+   "amount": -65.82,
+   "raw": "AMZN Mktp US*0YPZBBIR",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 112,
+   "date": "2026-08-07",
+   "amount": -7.89,
+   "raw": "DAILY GRIND COFFEE",
+   "merchant": "Daily Grind Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 113,
+   "date": "2026-08-07",
+   "amount": -55.0,
+   "raw": "TST* ZenDen Yoga 0042",
+   "merchant": "ZenDen Yoga",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 114,
+   "date": "2026-08-08",
+   "amount": -28.29,
+   "raw": "MARKETSIDE PANTRY #77",
+   "merchant": "Marketside Pantry",
+   "category": "Groceries"
+  },
+  {
+   "id": 115,
+   "date": "2026-08-09",
+   "amount": -23.98,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 116,
+   "date": "2026-08-10",
+   "amount": -40.1,
+   "raw": "GRUBHUB*SALADSTOP",
+   "merchant": "Grubhub",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 117,
+   "date": "2026-08-10",
+   "amount": -74.09,
+   "raw": "MARKETSIDE PANTRY #77",
+   "merchant": "Marketside Pantry",
+   "category": "Groceries"
+  },
+  {
+   "id": 118,
+   "date": "2026-08-10",
+   "amount": 3120.55,
+   "raw": "NORTHSTAR LOGISTICS PAYROLL",
+   "merchant": "Northstar Logistics",
+   "category": "Income"
+  },
+  {
+   "id": 119,
+   "date": "2026-08-10",
+   "amount": -87.28,
+   "raw": "TST* HARBOR FISH",
+   "merchant": "Harbor Fish House",
+   "category": "Restaurants"
+  },
+  {
+   "id": 120,
+   "date": "2026-08-11",
+   "amount": -14.99,
+   "raw": "Amazon Prime*04FQ78CH",
+   "merchant": "Amazon Prime",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 121,
+   "date": "2026-08-11",
+   "amount": -47.34,
+   "raw": "HARBOR FISH HOUSE",
+   "merchant": "Harbor Fish House",
+   "category": "Restaurants"
+  },
+  {
+   "id": 122,
+   "date": "2026-08-13",
+   "amount": -33.58,
+   "raw": "SEOUL KITCHEN",
+   "merchant": "Seoul Kitchen",
+   "category": "Restaurants"
+  },
+  {
+   "id": 123,
+   "date": "2026-08-13",
+   "amount": -60.51,
+   "raw": "SHELL OIL 36356390",
+   "merchant": "Shell",
+   "category": "Transport"
+  },
+  {
+   "id": 124,
+   "date": "2026-08-13",
+   "amount": -98.09,
+   "raw": "TARGET 82322560",
+   "merchant": "Target",
+   "category": "Shopping"
+  },
+  {
+   "id": 125,
+   "date": "2026-08-14",
+   "amount": -7.71,
+   "raw": "DAILY GRIND COFFEE",
+   "merchant": "Daily Grind Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 126,
+   "date": "2026-08-15",
+   "amount": -26.21,
+   "raw": "BELLA TRATTORIA",
+   "merchant": "Bella Trattoria",
+   "category": "Restaurants"
+  },
+  {
+   "id": 127,
+   "date": "2026-08-16",
+   "amount": -49.61,
+   "raw": "UBER EATS",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 128,
+   "date": "2026-08-16",
+   "amount": -156.68,
+   "raw": "VALLEY FRESH #3",
+   "merchant": "Valley Fresh Grocers",
+   "category": "Groceries"
+  },
+  {
+   "id": 129,
+   "date": "2026-08-17",
+   "amount": -13.86,
+   "raw": "LYFT *RIDE TUE 7PM",
+   "merchant": "Lyft",
+   "category": "Transport"
+  },
+  {
+   "id": 130,
+   "date": "2026-08-19",
+   "amount": -79.08,
+   "raw": "ATM WITHDRAWAL CARD 4000123456789010",
+   "merchant": "ATM Withdrawal",
+   "category": "Transfers & Cash"
+  },
+  {
+   "id": 131,
+   "date": "2026-08-19",
+   "amount": -54.23,
+   "raw": "BELLA TRATTORIA",
+   "merchant": "Bella Trattoria",
+   "category": "Restaurants"
+  },
+  {
+   "id": 132,
+   "date": "2026-08-19",
+   "amount": -16.99,
+   "raw": "MICROSOFT*XBOX GAME PASS",
+   "merchant": "Xbox Game Pass",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 133,
+   "date": "2026-08-20",
+   "amount": -66.07,
+   "raw": "HARBOR FISH HOUSE",
+   "merchant": "Harbor Fish House",
+   "category": "Restaurants"
+  },
+  {
+   "id": 134,
+   "date": "2026-08-21",
+   "amount": -5.6,
+   "raw": "DAILY GRIND COFFEE",
+   "merchant": "Daily Grind Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 135,
+   "date": "2026-08-21",
+   "amount": -40.25,
+   "raw": "SHELL OIL 84812360",
+   "merchant": "Shell",
+   "category": "Transport"
+  },
+  {
+   "id": 136,
+   "date": "2026-08-22",
+   "amount": -14.99,
+   "raw": "CALM APP SUBSCRIPTION",
+   "merchant": "Calm",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 137,
+   "date": "2026-08-22",
+   "amount": -37.22,
+   "raw": "VALLEY FRESH #3",
+   "merchant": "Valley Fresh Grocers",
+   "category": "Groceries"
+  },
+  {
+   "id": 138,
+   "date": "2026-08-23",
+   "amount": -23.77,
+   "raw": "GRUBHUB*SALADSTOP",
+   "merchant": "Grubhub",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 139,
+   "date": "2026-08-23",
+   "amount": -55.05,
+   "raw": "MARKETSIDE PANTRY 0077",
+   "merchant": "Marketside Pantry",
+   "category": "Groceries"
+  },
+  {
+   "id": 140,
+   "date": "2026-08-23",
+   "amount": -62.39,
+   "raw": "SHELL OIL 35534482",
+   "merchant": "Shell",
+   "category": "Transport"
+  },
+  {
+   "id": 141,
+   "date": "2026-08-24",
+   "amount": -28.65,
+   "raw": "DOORDASH*FALAFELHUT",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 142,
+   "date": "2026-08-24",
+   "amount": -9.99,
+   "raw": "MSFT *MICROSOFT 365",
+   "merchant": "Microsoft 365",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 143,
+   "date": "2026-08-24",
+   "amount": 3120.55,
+   "raw": "NORTHSTAR LOGISTICS PAYROLL",
+   "merchant": "Northstar Logistics",
+   "category": "Income"
+  },
+  {
+   "id": 144,
+   "date": "2026-08-26",
+   "amount": -38.46,
+   "raw": "DOORDASH*FALAFELHUT",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 145,
+   "date": "2026-08-26",
+   "amount": -109.35,
+   "raw": "HARBOR ELECTRIC CO",
+   "merchant": "Harbor Electric Co",
+   "category": "Utilities"
+  },
+  {
+   "id": 146,
+   "date": "2026-08-26",
+   "amount": -20.04,
+   "raw": "UBER *EATS PENDING",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 147,
+   "date": "2026-08-27",
+   "amount": -21.95,
+   "raw": "MARKETSIDE PANTRY #77",
+   "merchant": "Marketside Pantry",
+   "category": "Groceries"
+  },
+  {
+   "id": 148,
+   "date": "2026-08-28",
+   "amount": -4.47,
+   "raw": "TST* DAILY GRIND",
+   "merchant": "Daily Grind Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 149,
+   "date": "2026-08-29",
+   "amount": -56.79,
+   "raw": "Amazon.com*E1XVEN",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 150,
+   "date": "2026-08-29",
+   "amount": -36.83,
+   "raw": "GRUBHUB*DUMPLINGCO",
+   "merchant": "Grubhub",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 151,
+   "date": "2026-08-31",
+   "amount": -25.12,
+   "raw": "LYFT *RIDE FRI 2PM",
+   "merchant": "Lyft",
+   "category": "Transport"
+  },
+  {
+   "id": 152,
+   "date": "2026-08-31",
+   "amount": -121.43,
+   "raw": "MARKETSIDE PANTRY #77",
+   "merchant": "Marketside Pantry",
+   "category": "Groceries"
+  },
+  {
+   "id": 153,
+   "date": "2026-09-01",
+   "amount": -44.17,
+   "raw": "SHELL OIL 51472233",
+   "merchant": "Shell",
+   "category": "Transport"
+  },
+  {
+   "id": 154,
+   "date": "2026-09-01",
+   "amount": -143.69,
+   "raw": "VALLEY FRESH #3",
+   "merchant": "Valley Fresh Grocers",
+   "category": "Groceries"
+  },
+  {
+   "id": 155,
+   "date": "2026-09-02",
+   "amount": -6.25,
+   "raw": "NYT DIGITAL 800-698-4637",
+   "merchant": "New York Times",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 156,
+   "date": "2026-09-04",
+   "amount": -5.22,
+   "raw": "DAILY GRIND COFFEE",
+   "merchant": "Daily Grind Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 157,
+   "date": "2026-09-04",
+   "amount": -34.68,
+   "raw": "MARKETSIDE PANTRY #77",
+   "merchant": "Marketside Pantry",
+   "category": "Groceries"
+  },
+  {
+   "id": 158,
+   "date": "2026-09-04",
+   "amount": -12.94,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 159,
+   "date": "2026-09-04",
+   "amount": -93.78,
+   "raw": "VALLEY FRESH #3",
+   "merchant": "Valley Fresh Grocers",
+   "category": "Groceries"
+  },
+  {
+   "id": 160,
+   "date": "2026-09-05",
+   "amount": -79.3,
+   "raw": "SEOUL KITCHEN",
+   "merchant": "Seoul Kitchen",
+   "category": "Restaurants"
+  },
+  {
+   "id": 161,
+   "date": "2026-09-05",
+   "amount": -62.34,
+   "raw": "SQ *BELLA TRATTORIA",
+   "merchant": "Bella Trattoria",
+   "category": "Restaurants"
+  },
+  {
+   "id": 162,
+   "date": "2026-09-07",
+   "amount": 3120.55,
+   "raw": "NORTHSTAR LOGISTICS PAYROLL",
+   "merchant": "Northstar Logistics",
+   "category": "Income"
+  },
+  {
+   "id": 163,
+   "date": "2026-09-07",
+   "amount": -55.0,
+   "raw": "TST* ZenDen Yoga 0042",
+   "merchant": "ZenDen Yoga",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 164,
+   "date": "2026-09-07",
+   "amount": -16.54,
+   "raw": "UBER EATS",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 165,
+   "date": "2026-09-07",
+   "amount": -86.01,
+   "raw": "VALLEY FRESH #3",
+   "merchant": "Valley Fresh Grocers",
+   "category": "Groceries"
+  },
+  {
+   "id": 166,
+   "date": "2026-09-08",
+   "amount": -43.21,
+   "raw": "MARKETSIDE PANTRY 0077",
+   "merchant": "Marketside Pantry",
+   "category": "Groceries"
+  },
+  {
+   "id": 167,
+   "date": "2026-09-09",
+   "amount": -63.76,
+   "raw": "SHELL OIL 65135655",
+   "merchant": "Shell",
+   "category": "Transport"
+  },
+  {
+   "id": 168,
+   "date": "2026-09-09",
+   "amount": -50.67,
+   "raw": "UBER EATS",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 169,
+   "date": "2026-09-10",
+   "amount": -22.44,
+   "raw": "UBER EATS",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 170,
+   "date": "2026-09-11",
+   "amount": -16.99,
+   "raw": "AMZN PRIME MEMBERSHIP AMZN.COM/BILL",
+   "merchant": "Amazon Prime",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 171,
+   "date": "2026-09-11",
+   "amount": -39.4,
+   "raw": "CVS/PHARMACY #03913",
+   "merchant": "CVS Pharmacy",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 172,
+   "date": "2026-09-11",
+   "amount": -8.02,
+   "raw": "DAILY GRIND COFFEE",
+   "merchant": "Daily Grind Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 173,
+   "date": "2026-09-13",
+   "amount": -45.77,
+   "raw": "SHELL OIL 92673368",
+   "merchant": "Shell",
+   "category": "Transport"
+  },
+  {
+   "id": 174,
+   "date": "2026-09-13",
+   "amount": -13.24,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 175,
+   "date": "2026-09-14",
+   "amount": -67.25,
+   "raw": "TST* HARBOR FISH",
+   "merchant": "Harbor Fish House",
+   "category": "Restaurants"
+  },
+  {
+   "id": 176,
+   "date": "2026-09-14",
+   "amount": -26.6,
+   "raw": "UBER *EATS HELP.UBER.COM",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 177,
+   "date": "2026-09-14",
+   "amount": -79.45,
+   "raw": "VALLEY FRESH #3",
+   "merchant": "Valley Fresh Grocers",
+   "category": "Groceries"
+  },
+  {
+   "id": 178,
+   "date": "2026-09-15",
+   "amount": -23.31,
+   "raw": "DOORDASH*BURRITOBARN",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 179,
+   "date": "2026-09-16",
+   "amount": -38.37,
+   "raw": "DOORDASH*SALADSTOP",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 180,
+   "date": "2026-09-17",
+   "amount": -12.1,
+   "raw": "CVS/PHARMACY #09539",
+   "merchant": "CVS Pharmacy",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 181,
+   "date": "2026-09-18",
+   "amount": -6.97,
+   "raw": "DAILY GRIND COFFEE",
+   "merchant": "Daily Grind Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 182,
+   "date": "2026-09-18",
+   "amount": -36.7,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 183,
+   "date": "2026-09-18",
+   "amount": -161.33,
+   "raw": "VALLEY FRESH GROCERS",
+   "merchant": "Valley Fresh Grocers",
+   "category": "Groceries"
+  },
+  {
+   "id": 184,
+   "date": "2026-09-19",
+   "amount": -16.99,
+   "raw": "MICROSOFT*XBOX GAME PASS",
+   "merchant": "Xbox Game Pass",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 185,
+   "date": "2026-09-21",
+   "amount": 3120.55,
+   "raw": "NORTHSTAR LOGISTICS PAYROLL",
+   "merchant": "Northstar Logistics",
+   "category": "Income"
+  },
+  {
+   "id": 186,
+   "date": "2026-09-21",
+   "amount": -24.51,
+   "raw": "SQ *BELLA TRATTORIA",
+   "merchant": "Bella Trattoria",
+   "category": "Restaurants"
+  },
+  {
+   "id": 187,
+   "date": "2026-09-21",
+   "amount": -25.22,
+   "raw": "VALLEY FRESH #3",
+   "merchant": "Valley Fresh Grocers",
+   "category": "Groceries"
+  },
+  {
+   "id": 188,
+   "date": "2026-09-22",
+   "amount": -14.99,
+   "raw": "Calm.com San Francisco CA",
+   "merchant": "Calm",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 189,
+   "date": "2026-09-22",
+   "amount": -37.53,
+   "raw": "VALLEY FRESH GROCERS",
+   "merchant": "Valley Fresh Grocers",
+   "category": "Groceries"
+  },
+  {
+   "id": 190,
+   "date": "2026-09-23",
+   "amount": -37.31,
+   "raw": "DOORDASH*SALADSTOP",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 191,
+   "date": "2026-09-24",
+   "amount": -43.99,
+   "raw": "BELLA TRATTORIA",
+   "merchant": "Bella Trattoria",
+   "category": "Restaurants"
+  },
+  {
+   "id": 192,
+   "date": "2026-09-24",
+   "amount": -9.99,
+   "raw": "MSFT *MICROSOFT 365",
+   "merchant": "Microsoft 365",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 193,
+   "date": "2026-09-25",
+   "amount": -7.45,
+   "raw": "DAILY GRIND COFFEE",
+   "merchant": "Daily Grind Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 194,
+   "date": "2026-09-26",
+   "amount": -121.49,
+   "raw": "AMZN Mktp US*KQ7YR1VS",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 195,
+   "date": "2026-09-26",
+   "amount": -139.21,
+   "raw": "HARBOR ELEC AUTOPAY",
+   "merchant": "Harbor Electric Co",
+   "category": "Utilities"
+  },
+  {
+   "id": 196,
+   "date": "2026-09-28",
+   "amount": -12.63,
+   "raw": "CVS/PHARMACY #04428",
+   "merchant": "CVS Pharmacy",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 197,
+   "date": "2026-09-28",
+   "amount": -147.93,
+   "raw": "VALLEY FRESH GROCERS",
+   "merchant": "Valley Fresh Grocers",
+   "category": "Groceries"
+  },
+  {
+   "id": 198,
+   "date": "2026-09-30",
+   "amount": -23.87,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 199,
+   "date": "2026-09-30",
+   "amount": -35.3,
+   "raw": "VALLEY FRESH GROCERS",
+   "merchant": "Valley Fresh Grocers",
+   "category": "Groceries"
+  },
+  {
+   "id": 200,
+   "date": "2026-10-01",
+   "amount": -173.97,
+   "raw": "ATM WITHDRAWAL CARD 4000123456789010",
+   "merchant": "ATM Withdrawal",
+   "category": "Transfers & Cash"
+  },
+  {
+   "id": 201,
+   "date": "2026-10-01",
+   "amount": -12.46,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 202,
+   "date": "2026-10-02",
+   "amount": -129.59,
+   "raw": "MARKETSIDE PANTRY #77",
+   "merchant": "Marketside Pantry",
+   "category": "Groceries"
+  },
+  {
+   "id": 203,
+   "date": "2026-10-02",
+   "amount": -6.25,
+   "raw": "NYTIMES*DIGITAL SUB",
+   "merchant": "New York Times",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 204,
+   "date": "2026-10-02",
+   "amount": -4.51,
+   "raw": "TST* DAILY GRIND",
+   "merchant": "Daily Grind Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 205,
+   "date": "2026-10-02",
+   "amount": -28.32,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 206,
+   "date": "2026-10-03",
+   "amount": -29.05,
+   "raw": "GRUBHUB*FALAFELHUT",
+   "merchant": "Grubhub",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 207,
+   "date": "2026-10-04",
+   "amount": -28.47,
+   "raw": "CVS/PHARMACY #08419",
+   "merchant": "CVS Pharmacy",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 208,
+   "date": "2026-10-05",
+   "amount": -19.84,
+   "raw": "GRUBHUB*DUMPLINGCO",
+   "merchant": "Grubhub",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 209,
+   "date": "2026-10-05",
+   "amount": 3120.55,
+   "raw": "NORTHSTAR LOGISTICS PAYROLL",
+   "merchant": "Northstar Logistics",
+   "category": "Income"
+  },
+  {
+   "id": 210,
+   "date": "2026-10-06",
+   "amount": -91.49,
+   "raw": "TST* HARBOR FISH",
+   "merchant": "Harbor Fish House",
+   "category": "Restaurants"
+  },
+  {
+   "id": 211,
+   "date": "2026-10-07",
+   "amount": -55.0,
+   "raw": "SQ *ZENDEN YOGA",
+   "merchant": "ZenDen Yoga",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 212,
+   "date": "2026-10-08",
+   "amount": -80.63,
+   "raw": "SQ *BELLA TRATTORIA",
+   "merchant": "Bella Trattoria",
+   "category": "Restaurants"
+  },
+  {
+   "id": 213,
+   "date": "2026-10-08",
+   "amount": -80.38,
+   "raw": "VALLEY FRESH #3",
+   "merchant": "Valley Fresh Grocers",
+   "category": "Groceries"
+  },
+  {
+   "id": 214,
+   "date": "2026-10-09",
+   "amount": -74.38,
+   "raw": "SQ *BELLA TRATTORIA",
+   "merchant": "Bella Trattoria",
+   "category": "Restaurants"
+  },
+  {
+   "id": 215,
+   "date": "2026-10-09",
+   "amount": -4.97,
+   "raw": "TST* DAILY GRIND",
+   "merchant": "Daily Grind Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 216,
+   "date": "2026-10-09",
+   "amount": -33.46,
+   "raw": "VALLEY FRESH GROCERS",
+   "merchant": "Valley Fresh Grocers",
+   "category": "Groceries"
+  },
+  {
+   "id": 217,
+   "date": "2026-10-10",
+   "amount": -35.08,
+   "raw": "GRUBHUB*BURRITOBARN",
+   "merchant": "Grubhub",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 218,
+   "date": "2026-10-11",
+   "amount": -16.99,
+   "raw": "Amazon Prime*ZI5SA0RC",
+   "merchant": "Amazon Prime",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 219,
+   "date": "2026-10-12",
+   "amount": -95.57,
+   "raw": "VALLEY FRESH GROCERS",
+   "merchant": "Valley Fresh Grocers",
+   "category": "Groceries"
+  },
+  {
+   "id": 220,
+   "date": "2026-10-14",
+   "amount": -27.17,
+   "raw": "Amazon.com*CBJGSB",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 221,
+   "date": "2026-10-14",
+   "amount": -20.58,
+   "raw": "DOORDASH*SALADSTOP",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 222,
+   "date": "2026-10-14",
+   "amount": -41.6,
+   "raw": "SHELL OIL 91424243",
+   "merchant": "Shell",
+   "category": "Transport"
+  },
+  {
+   "id": 223,
+   "date": "2026-10-15",
+   "amount": -44.62,
+   "raw": "SHELL OIL 49084557",
+   "merchant": "Shell",
+   "category": "Transport"
+  },
+  {
+   "id": 224,
+   "date": "2026-10-16",
+   "amount": -37.25,
+   "raw": "CVS/PHARMACY #01451",
+   "merchant": "CVS Pharmacy",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 225,
+   "date": "2026-10-16",
+   "amount": -9.14,
+   "raw": "DAILY GRIND COFFEE",
+   "merchant": "Daily Grind Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 226,
+   "date": "2026-10-16",
+   "amount": -48.46,
+   "raw": "MARKETSIDE PANTRY #77",
+   "merchant": "Marketside Pantry",
+   "category": "Groceries"
+  },
+  {
+   "id": 227,
+   "date": "2026-10-16",
+   "amount": -43.55,
+   "raw": "SHELL OIL 49001957",
+   "merchant": "Shell",
+   "category": "Transport"
+  },
+  {
+   "id": 228,
+   "date": "2026-10-17",
+   "amount": -32.46,
+   "raw": "UBER EATS",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 229,
+   "date": "2026-10-18",
+   "amount": -59.31,
+   "raw": "AMZN Mktp US*Q8DG2D28",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 230,
+   "date": "2026-10-19",
+   "amount": 3120.55,
+   "raw": "NORTHSTAR LOGISTICS PAYROLL",
+   "merchant": "Northstar Logistics",
+   "category": "Income"
+  },
+  {
+   "id": 231,
+   "date": "2026-10-19",
+   "amount": -16.99,
+   "raw": "Xbox Game Pass msbill.info",
+   "merchant": "Xbox Game Pass",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 232,
+   "date": "2026-10-20",
+   "amount": -70.99,
+   "raw": "VALLEY FRESH GROCERS",
+   "merchant": "Valley Fresh Grocers",
+   "category": "Groceries"
+  },
+  {
+   "id": 233,
+   "date": "2026-10-20",
+   "amount": -16.99,
+   "raw": "Xbox Game Pass msbill.info",
+   "merchant": "Xbox Game Pass",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 234,
+   "date": "2026-10-21",
+   "amount": -81.68,
+   "raw": "TARGET 32002492",
+   "merchant": "Target",
+   "category": "Shopping"
+  },
+  {
+   "id": 235,
+   "date": "2026-10-21",
+   "amount": -24.9,
+   "raw": "VALLEY FRESH #3",
+   "merchant": "Valley Fresh Grocers",
+   "category": "Groceries"
+  },
+  {
+   "id": 236,
+   "date": "2026-10-22",
+   "amount": -111.78,
+   "raw": "AMZN Mktp US*JV11SCZD",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 237,
+   "date": "2026-10-22",
+   "amount": -14.99,
+   "raw": "CALM.COM",
+   "merchant": "Calm",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 238,
+   "date": "2026-10-22",
+   "amount": -100.9,
+   "raw": "MARKETSIDE PANTRY 0077",
+   "merchant": "Marketside Pantry",
+   "category": "Groceries"
+  },
+  {
+   "id": 239,
+   "date": "2026-10-22",
+   "amount": -31.33,
+   "raw": "UBER *EATS PENDING",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 240,
+   "date": "2026-10-23",
+   "amount": -162.15,
+   "raw": "MARKETSIDE PANTRY 0077",
+   "merchant": "Marketside Pantry",
+   "category": "Groceries"
+  },
+  {
+   "id": 241,
+   "date": "2026-10-23",
+   "amount": -6.54,
+   "raw": "TST* DAILY GRIND",
+   "merchant": "Daily Grind Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 242,
+   "date": "2026-10-24",
+   "amount": -17.73,
+   "raw": "DOORDASH*DUMPLINGCO",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 243,
+   "date": "2026-10-24",
+   "amount": -18.64,
+   "raw": "GRUBHUB*DUMPLINGCO",
+   "merchant": "Grubhub",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 244,
+   "date": "2026-10-24",
+   "amount": -9.99,
+   "raw": "MICROSOFT*365 PERSONAL",
+   "merchant": "Microsoft 365",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 245,
+   "date": "2026-10-24",
+   "amount": -30.08,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 246,
+   "date": "2026-10-24",
+   "amount": -104.17,
+   "raw": "VALLEY FRESH #3",
+   "merchant": "Valley Fresh Grocers",
+   "category": "Groceries"
+  },
+  {
+   "id": 247,
+   "date": "2026-10-25",
+   "amount": -47.07,
+   "raw": "DOORDASH*SALADSTOP",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 248,
+   "date": "2026-10-25",
+   "amount": -44.61,
+   "raw": "MARKETSIDE PANTRY 0077",
+   "merchant": "Marketside Pantry",
+   "category": "Groceries"
+  },
+  {
+   "id": 249,
+   "date": "2026-10-25",
+   "amount": -29.09,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 250,
+   "date": "2026-10-26",
+   "amount": -122.28,
+   "raw": "HARBOR ELEC AUTOPAY",
+   "merchant": "Harbor Electric Co",
+   "category": "Utilities"
+  },
+  {
+   "id": 251,
+   "date": "2026-10-27",
+   "amount": -54.29,
+   "raw": "DOORDASH*DUMPLINGCO",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 252,
+   "date": "2026-10-27",
+   "amount": -19.29,
+   "raw": "MARKETSIDE PANTRY 0077",
+   "merchant": "Marketside Pantry",
+   "category": "Groceries"
+  },
+  {
+   "id": 253,
+   "date": "2026-10-28",
+   "amount": -37.1,
+   "raw": "UBER *EATS HELP.UBER.COM",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 254,
+   "date": "2026-10-30",
+   "amount": -6.61,
+   "raw": "DAILY GRIND COFFEE",
+   "merchant": "Daily Grind Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 255,
+   "date": "2026-10-31",
+   "amount": -43.35,
+   "raw": "DOORDASH*DUMPLINGCO",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 256,
+   "date": "2026-11-01",
+   "amount": -36.69,
+   "raw": "SHELL OIL 86070206",
+   "merchant": "Shell",
+   "category": "Transport"
+  },
+  {
+   "id": 257,
+   "date": "2026-11-01",
+   "amount": -40.9,
+   "raw": "TST* HARBOR FISH",
+   "merchant": "Harbor Fish House",
+   "category": "Restaurants"
+  },
+  {
+   "id": 258,
+   "date": "2026-11-02",
+   "amount": 3120.55,
+   "raw": "NORTHSTAR LOGISTICS PAYROLL",
+   "merchant": "Northstar Logistics",
+   "category": "Income"
+  },
+  {
+   "id": 259,
+   "date": "2026-11-02",
+   "amount": -6.25,
+   "raw": "NYTIMES*DIGITAL SUB",
+   "merchant": "New York Times",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 260,
+   "date": "2026-11-03",
+   "amount": -21.84,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 261,
+   "date": "2026-11-06",
+   "amount": -6.76,
+   "raw": "DAILY GRIND COFFEE",
+   "merchant": "Daily Grind Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 262,
+   "date": "2026-11-06",
+   "amount": -18.76,
+   "raw": "UBER EATS",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 263,
+   "date": "2026-11-07",
+   "amount": -30.3,
+   "raw": "DOORDASH*DUMPLINGCO",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 264,
+   "date": "2026-11-07",
+   "amount": -55.0,
+   "raw": "ZENDEN YOGA STUDIO",
+   "merchant": "ZenDen Yoga",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 265,
+   "date": "2026-11-09",
+   "amount": -35.43,
+   "raw": "DOORDASH*BURRITOBARN",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 266,
+   "date": "2026-11-11",
+   "amount": -16.99,
+   "raw": "AMZN PRIME MEMBERSHIP AMZN.COM/BILL",
+   "merchant": "Amazon Prime",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 267,
+   "date": "2026-11-11",
+   "amount": -12.44,
+   "raw": "Amazon.com*Q00QBH",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 268,
+   "date": "2026-11-12",
+   "amount": -125.64,
+   "raw": "ATM WITHDRAWAL CARD 4000123456789010",
+   "merchant": "ATM Withdrawal",
+   "category": "Transfers & Cash"
+  },
+  {
+   "id": 269,
+   "date": "2026-11-12",
+   "amount": -17.49,
+   "raw": "CVS/PHARMACY #07788",
+   "merchant": "CVS Pharmacy",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 270,
+   "date": "2026-11-13",
+   "amount": -7.23,
+   "raw": "TST* DAILY GRIND",
+   "merchant": "Daily Grind Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 271,
+   "date": "2026-11-13",
+   "amount": -114.3,
+   "raw": "VALLEY FRESH #3",
+   "merchant": "Valley Fresh Grocers",
+   "category": "Groceries"
+  },
+  {
+   "id": 272,
+   "date": "2026-11-14",
+   "amount": -31.58,
+   "raw": "DOORDASH*DUMPLINGCO",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 273,
+   "date": "2026-11-14",
+   "amount": -101.51,
+   "raw": "TARGET 72698325",
+   "merchant": "Target",
+   "category": "Shopping"
+  },
+  {
+   "id": 274,
+   "date": "2026-11-15",
+   "amount": -32.79,
+   "raw": "CVS/PHARMACY #03683",
+   "merchant": "CVS Pharmacy",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 275,
+   "date": "2026-11-15",
+   "amount": -142.24,
+   "raw": "MARKETSIDE PANTRY #77",
+   "merchant": "Marketside Pantry",
+   "category": "Groceries"
+  },
+  {
+   "id": 276,
+   "date": "2026-11-16",
+   "amount": -159.1,
+   "raw": "MARKETSIDE PANTRY 0077",
+   "merchant": "Marketside Pantry",
+   "category": "Groceries"
+  },
+  {
+   "id": 277,
+   "date": "2026-11-16",
+   "amount": 3120.55,
+   "raw": "NORTHSTAR LOGISTICS PAYROLL",
+   "merchant": "Northstar Logistics",
+   "category": "Income"
+  },
+  {
+   "id": 278,
+   "date": "2026-11-16",
+   "amount": -103.25,
+   "raw": "VALLEY FRESH #3",
+   "merchant": "Valley Fresh Grocers",
+   "category": "Groceries"
+  },
+  {
+   "id": 279,
+   "date": "2026-11-17",
+   "amount": -25.89,
+   "raw": "VALLEY FRESH GROCERS",
+   "merchant": "Valley Fresh Grocers",
+   "category": "Groceries"
+  },
+  {
+   "id": 280,
+   "date": "2026-11-18",
+   "amount": -35.05,
+   "raw": "SHELL OIL 71961323",
+   "merchant": "Shell",
+   "category": "Transport"
+  },
+  {
+   "id": 281,
+   "date": "2026-11-18",
+   "amount": -27.05,
+   "raw": "TST* HARBOR FISH",
+   "merchant": "Harbor Fish House",
+   "category": "Restaurants"
+  },
+  {
+   "id": 282,
+   "date": "2026-11-18",
+   "amount": -31.73,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 283,
+   "date": "2026-11-18",
+   "amount": -156.86,
+   "raw": "VALLEY FRESH #3",
+   "merchant": "Valley Fresh Grocers",
+   "category": "Groceries"
+  },
+  {
+   "id": 284,
+   "date": "2026-11-19",
+   "amount": -39.57,
+   "raw": "DOORDASH*DUMPLINGCO",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 285,
+   "date": "2026-11-19",
+   "amount": -16.99,
+   "raw": "MICROSOFT*XBOX GAME PASS",
+   "merchant": "Xbox Game Pass",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 286,
+   "date": "2026-11-19",
+   "amount": -82.57,
+   "raw": "VALLEY FRESH GROCERS",
+   "merchant": "Valley Fresh Grocers",
+   "category": "Groceries"
+  },
+  {
+   "id": 287,
+   "date": "2026-11-20",
+   "amount": -157.91,
+   "raw": "ATM WITHDRAWAL CARD 4000123456789010",
+   "merchant": "ATM Withdrawal",
+   "category": "Transfers & Cash"
+  },
+  {
+   "id": 288,
+   "date": "2026-11-20",
+   "amount": -7.22,
+   "raw": "DAILY GRIND COFFEE",
+   "merchant": "Daily Grind Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 289,
+   "date": "2026-11-20",
+   "amount": -60.01,
+   "raw": "SQ *BELLA TRATTORIA",
+   "merchant": "Bella Trattoria",
+   "category": "Restaurants"
+  },
+  {
+   "id": 290,
+   "date": "2026-11-21",
+   "amount": -44.62,
+   "raw": "GRUBHUB*FALAFELHUT",
+   "merchant": "Grubhub",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 291,
+   "date": "2026-11-21",
+   "amount": -43.92,
+   "raw": "TARGET 37126180",
+   "merchant": "Target",
+   "category": "Shopping"
+  },
+  {
+   "id": 292,
+   "date": "2026-11-22",
+   "amount": -14.99,
+   "raw": "CALM APP SUBSCRIPTION",
+   "merchant": "Calm",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 293,
+   "date": "2026-11-22",
+   "amount": -96.4,
+   "raw": "MARKETSIDE PANTRY #77",
+   "merchant": "Marketside Pantry",
+   "category": "Groceries"
+  },
+  {
+   "id": 294,
+   "date": "2026-11-23",
+   "amount": -24.66,
+   "raw": "DOORDASH*FALAFELHUT",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 295,
+   "date": "2026-11-23",
+   "amount": -29.33,
+   "raw": "UBER *EATS PENDING",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 296,
+   "date": "2026-11-24",
+   "amount": -71.28,
+   "raw": "AMZN Mktp US*O1LZVOGC",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 297,
+   "date": "2026-11-24",
+   "amount": -9.99,
+   "raw": "MICROSOFT*365 PERSONAL",
+   "merchant": "Microsoft 365",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 298,
+   "date": "2026-11-25",
+   "amount": -58.45,
+   "raw": "SHELL OIL 17926588",
+   "merchant": "Shell",
+   "category": "Transport"
+  },
+  {
+   "id": 299,
+   "date": "2026-11-25",
+   "amount": -89.29,
+   "raw": "VALLEY FRESH GROCERS",
+   "merchant": "Valley Fresh Grocers",
+   "category": "Groceries"
+  },
+  {
+   "id": 300,
+   "date": "2026-11-26",
+   "amount": -23.12,
+   "raw": "DOORDASH*BURRITOBARN",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 301,
+   "date": "2026-11-26",
+   "amount": -55.86,
+   "raw": "HARBOR ELEC AUTOPAY",
+   "merchant": "Harbor Electric Co",
+   "category": "Utilities"
+  },
+  {
+   "id": 302,
+   "date": "2026-11-27",
+   "amount": -5.58,
+   "raw": "DAILY GRIND COFFEE",
+   "merchant": "Daily Grind Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 303,
+   "date": "2026-11-27",
+   "amount": -53.97,
+   "raw": "DOORDASH*BURRITOBARN",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 304,
+   "date": "2026-11-27",
+   "amount": -67.0,
+   "raw": "SHELL OIL 68877819",
+   "merchant": "Shell",
+   "category": "Transport"
+  },
+  {
+   "id": 305,
+   "date": "2026-11-29",
+   "amount": -44.87,
+   "raw": "SEOUL KITCHEN",
+   "merchant": "Seoul Kitchen",
+   "category": "Restaurants"
+  },
+  {
+   "id": 306,
+   "date": "2026-11-29",
+   "amount": -103.25,
+   "raw": "TARGET 72838789",
+   "merchant": "Target",
+   "category": "Shopping"
+  },
+  {
+   "id": 307,
+   "date": "2026-11-30",
+   "amount": 3120.55,
+   "raw": "NORTHSTAR LOGISTICS PAYROLL",
+   "merchant": "Northstar Logistics",
+   "category": "Income"
+  }
+ ],
+ "merchant_map": {
+  "DOORDASH*SALADSTOP": "DoorDash",
+  "NORTHSTAR LOGISTICS PAYROLL": "Northstar Logistics",
+  "MARKETSIDE PANTRY #77": "Marketside Pantry",
+  "NYT DIGITAL 800-698-4637": "New York Times",
+  "UBER EATS": "Uber Eats",
+  "VALLEY FRESH #3": "Valley Fresh Grocers",
+  "Amazon.com*DI3GNE": "Amazon",
+  "CVS/PHARMACY #01942": "CVS Pharmacy",
+  "UBER *TRIP HELP.UBER.COM": "Uber",
+  "SQ *BELLA TRATTORIA": "Bella Trattoria",
+  "UBER *TRIP": "Uber",
+  "DAILY GRIND COFFEE": "Daily Grind Coffee",
+  "MARKETSIDE PANTRY 0077": "Marketside Pantry",
+  "UBER *EATS PENDING": "Uber Eats",
+  "VALLEY FRESH GROCERS": "Valley Fresh Grocers",
+  "SQ *ZENDEN YOGA": "ZenDen Yoga",
+  "UBER *EATS HELP.UBER.COM": "Uber Eats",
+  "AMZN Mktp US*AWWOBOP8": "Amazon",
+  "Amazon Prime*CPMFQ7ZK": "Amazon Prime",
+  "CVS/PHARMACY #02008": "CVS Pharmacy",
+  "TST* HARBOR FISH": "Harbor Fish House",
+  "TARGET 63516478": "Target",
+  "TARGET 23577645": "Target",
+  "Xbox Game Pass msbill.info": "Xbox Game Pass",
+  "DOORDASH*BURRITOBARN": "DoorDash",
+  "AMZN Mktp US*L5UF28LU": "Amazon",
+  "MSFT *MICROSOFT 365": "Microsoft 365",
+  "HARBOR FISH HOUSE": "Harbor Fish House",
+  "HARBOR ELEC AUTOPAY": "Harbor Electric Co",
+  "TST* DAILY GRIND": "Daily Grind Coffee",
+  "GRUBHUB*BURRITOBARN": "Grubhub",
+  "TARGET 42375222": "Target",
+  "DOORDASH*DUMPLINGCO": "DoorDash",
+  "Amazon.com*M4R2FF": "Amazon",
+  "THE NEW YORK TIMES": "New York Times",
+  "BELLA TRATTORIA": "Bella Trattoria",
+  "SHELL OIL 83447431": "Shell",
+  "AMZN Mktp US*PZEX1C4J": "Amazon",
+  "ATM WITHDRAWAL CARD 4000123456789010": "ATM Withdrawal",
+  "DOORDASH*FALAFELHUT": "DoorDash",
+  "ZENDEN YOGA STUDIO": "ZenDen Yoga",
+  "SEOUL KITCHEN": "Seoul Kitchen",
+  "AMZN PRIME MEMBERSHIP AMZN.COM/BILL": "Amazon Prime",
+  "CALM.COM TRIAL": "Calm",
+  "AMZN Mktp US*TDG2VYYK": "Amazon",
+  "MSFT *XBOX": "Xbox Game Pass",
+  "CALM.COM": "Calm",
+  "MICROSOFT*365 PERSONAL": "Microsoft 365",
+  "Amazon.com*Z22HOW": "Amazon",
+  "SHELL OIL 90871781": "Shell",
+  "NYTIMES*DIGITAL SUB": "New York Times",
+  "GRUBHUB*SALADSTOP": "Grubhub",
+  "AMZN Mktp US*0YPZBBIR": "Amazon",
+  "TST* ZenDen Yoga 0042": "ZenDen Yoga",
+  "Amazon Prime*04FQ78CH": "Amazon Prime",
+  "SHELL OIL 36356390": "Shell",
+  "TARGET 82322560": "Target",
+  "LYFT *RIDE TUE 7PM": "Lyft",
+  "MICROSOFT*XBOX GAME PASS": "Xbox Game Pass",
+  "SHELL OIL 84812360": "Shell",
+  "CALM APP SUBSCRIPTION": "Calm",
+  "SHELL OIL 35534482": "Shell",
+  "HARBOR ELECTRIC CO": "Harbor Electric Co",
+  "Amazon.com*E1XVEN": "Amazon",
+  "GRUBHUB*DUMPLINGCO": "Grubhub",
+  "LYFT *RIDE FRI 2PM": "Lyft",
+  "SHELL OIL 51472233": "Shell",
+  "SHELL OIL 65135655": "Shell",
+  "CVS/PHARMACY #03913": "CVS Pharmacy",
+  "SHELL OIL 92673368": "Shell",
+  "CVS/PHARMACY #09539": "CVS Pharmacy",
+  "Calm.com San Francisco CA": "Calm",
+  "AMZN Mktp US*KQ7YR1VS": "Amazon",
+  "CVS/PHARMACY #04428": "CVS Pharmacy",
+  "GRUBHUB*FALAFELHUT": "Grubhub",
+  "CVS/PHARMACY #08419": "CVS Pharmacy",
+  "Amazon Prime*ZI5SA0RC": "Amazon Prime",
+  "Amazon.com*CBJGSB": "Amazon",
+  "SHELL OIL 91424243": "Shell",
+  "SHELL OIL 49084557": "Shell",
+  "CVS/PHARMACY #01451": "CVS Pharmacy",
+  "SHELL OIL 49001957": "Shell",
+  "AMZN Mktp US*Q8DG2D28": "Amazon",
+  "TARGET 32002492": "Target",
+  "AMZN Mktp US*JV11SCZD": "Amazon",
+  "SHELL OIL 86070206": "Shell",
+  "Amazon.com*Q00QBH": "Amazon",
+  "CVS/PHARMACY #07788": "CVS Pharmacy",
+  "TARGET 72698325": "Target",
+  "CVS/PHARMACY #03683": "CVS Pharmacy",
+  "SHELL OIL 71961323": "Shell",
+  "TARGET 37126180": "Target",
+  "AMZN Mktp US*O1LZVOGC": "Amazon",
+  "SHELL OIL 17926588": "Shell",
+  "SHELL OIL 68877819": "Shell",
+  "TARGET 72838789": "Target"
+ },
+ "categories": {
+  "DoorDash": "Food Delivery",
+  "Northstar Logistics": "Income",
+  "Marketside Pantry": "Groceries",
+  "New York Times": "Subscriptions",
+  "Uber Eats": "Food Delivery",
+  "Valley Fresh Grocers": "Groceries",
+  "Amazon": "Shopping",
+  "CVS Pharmacy": "Health & Fitness",
+  "Uber": "Transport",
+  "Bella Trattoria": "Restaurants",
+  "Daily Grind Coffee": "Coffee",
+  "ZenDen Yoga": "Health & Fitness",
+  "Amazon Prime": "Subscriptions",
+  "Harbor Fish House": "Restaurants",
+  "Target": "Shopping",
+  "Xbox Game Pass": "Subscriptions",
+  "Microsoft 365": "Subscriptions",
+  "Harbor Electric Co": "Utilities",
+  "Grubhub": "Food Delivery",
+  "Shell": "Transport",
+  "ATM Withdrawal": "Transfers & Cash",
+  "Seoul Kitchen": "Restaurants",
+  "Calm": "Health & Fitness",
+  "Lyft": "Transport"
+ },
+ "subscriptions": [
+  {
+   "merchant": "Amazon Prime",
+   "period": "monthly",
+   "amount": 16.99,
+   "ids": [
+    22,
+    71,
+    120,
+    170,
+    218,
+    266
+   ]
+  },
+  {
+   "merchant": "New York Times",
+   "period": "monthly",
+   "amount": 6.25,
+   "ids": [
+    4,
+    54,
+    105,
+    155,
+    203,
+    259
+   ]
+  },
+  {
+   "merchant": "Xbox Game Pass",
+   "period": "monthly",
+   "amount": 16.99,
+   "ids": [
+    38,
+    86,
+    132,
+    184,
+    231,
+    285
+   ]
+  },
+  {
+   "merchant": "Microsoft 365",
+   "period": "monthly",
+   "amount": 9.99,
+   "ids": [
+    42,
+    95,
+    142,
+    192,
+    244,
+    297
+   ]
+  },
+  {
+   "merchant": "ZenDen Yoga",
+   "period": "monthly",
+   "amount": 55.0,
+   "ids": [
+    17,
+    65,
+    113,
+    163,
+    211,
+    264
+   ]
+  },
+  {
+   "merchant": "Calm",
+   "period": "monthly",
+   "amount": 14.99,
+   "ids": [
+    91,
+    136,
+    188,
+    237,
+    292
+   ]
+  }
+ ],
+ "price_increases": [
+  {
+   "merchant": "Amazon Prime",
+   "old_amount": 14.99,
+   "new_amount": 16.99,
+   "ids": [
+    22,
+    71,
+    120,
+    170,
+    218,
+    266
+   ]
+  },
+  {
+   "merchant": "New York Times",
+   "old_amount": 4.0,
+   "new_amount": 6.25,
+   "ids": [
+    4,
+    54,
+    105,
+    155,
+    203,
+    259
+   ]
+  }
+ ],
+ "duplicates": [
+  {
+   "merchant": "Xbox Game Pass",
+   "amount": 16.99,
+   "ids": [
+    231,
+    233
+   ]
+  }
+ ],
+ "trials": [
+  {
+   "merchant": "Calm",
+   "trial_amount": 0.99,
+   "paid_amount": 14.99,
+   "ids": [
+    76,
+    91,
+    136,
+    188,
+    237,
+    292
+   ]
+  }
+ ],
+ "decoys": [
+  {
+   "merchant": "Northstar Logistics",
+   "why": "salary deposits (money in)"
+  },
+  {
+   "merchant": "Daily Grind Coffee",
+   "why": "weekly coffee, amounts vary"
+  },
+  {
+   "merchant": "Harbor Electric Co",
+   "why": "monthly utility bill, amounts vary"
+  },
+  {
+   "merchant": "Marketside Pantry",
+   "why": "irregular groceries"
+  },
+  {
+   "merchant": "Valley Fresh Grocers",
+   "why": "irregular groceries"
+  }
+ ]
+}

@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Bill Auditor · find the money leaks</title>
+        <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M7 3h18v26l-3-2-3 2-3-2-3 2-3-2-3 2z' fill='%23fffdf6' stroke='%232a2620' stroke-width='2'/%3E%3Cpath d='M9 16c1-4 13-5 14-1 1 4-12 5-14 2' fill='none' stroke='%23c4302b' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E" />
+        <link rel="preload" href="/static/fonts/caveat.woff2" as="font" type="font/woff2" crossorigin />
+        <link rel="preload" href="/static/fonts/courier-prime-400.woff2" as="font" type="font/woff2" crossorigin />
+        <link rel="stylesheet" href="/static/style.css" />
+        <!-- Charts: the server builds a Vega-Lite spec from the real query result; Vega-Embed draws it
+             and the page gives it a pencil look. Without these scripts the result table is shown instead. -->
+        <script src="https://cdn.jsdelivr.net/npm/vega@6" defer></script>
+        <script src="https://cdn.jsdelivr.net/npm/vega-lite@6" defer></script>
+        <script src="https://cdn.jsdelivr.net/npm/vega-embed@7" defer></script>
+        <script src="/static/app.js" defer></script>
+    </head>
+    <body>
+        <!-- pencil effects used by the charts: a slight wobble, and hatching for bars -->
+        <svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+            <defs>
+                <filter id="pencil" x="-5%" y="-5%" width="110%" height="110%">
+                    <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7" result="noise" />
+                    <feDisplacementMap in="SourceGraphic" in2="noise" scale="3.2" xChannelSelector="R" yChannelSelector="G" />
+                </filter>
+                <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(38)">
+                    <rect width="7" height="7" fill="#fbe7e2" />
+                    <line x1="1" y1="0" x2="1" y2="7" stroke="#c4302b" stroke-width="1.6" />
+                </pattern>
+            </defs>
+        </svg>
+
+        <header class="masthead">
+            <svg class="masthead-receipt" viewBox="0 0 120 150" aria-hidden="true">
+                <path d="M14 6h92v132l-8-6-8 6-8-6-8 6-8-6-8 6-8-6-8 6-8-6-8 6-8-6z" fill="#fffdf6" stroke="#2a2620" stroke-width="2.5" stroke-linejoin="round" />
+                <g stroke="#b9ae98" stroke-width="3" stroke-linecap="round">
+                    <path d="M28 28h64" /><path d="M28 44h40" /><path d="M80 44h12" />
+                    <path d="M28 60h44" /><path d="M80 60h12" /><path d="M28 92h36" /><path d="M80 92h12" />
+                    <path d="M28 108h46" /><path d="M80 108h12" />
+                </g>
+                <path d="M24 76h70" stroke="#2a2620" stroke-width="3" stroke-linecap="round" />
+                <path d="M98 70c-4-11-74-12-80 2-5 12 68 14 82 1 4-4-2-8-7-9" fill="none" stroke="#c4302b" stroke-width="3.5" stroke-linecap="round" />
+            </svg>
+            <div class="masthead-text">
+                <p class="kicker">a second pair of eyes for your bank statements</p>
+                <h1>Find the <span id="title-leaks" class="marked">money leaks</span>.</h1>
+                <p class="masthead-lede">
+                    Hand over your bank and card statements. I'll read every line and circle the subscriptions,
+                    sneaky price hikes, double charges and "free" trials that quietly turned paid. Nothing gets
+                    sent or cancelled until you say so.
+                </p>
+                <details class="how">
+                    <summary>how does this work?</summary>
+                    <ol class="index-card">
+                        <li>You pick statements. I read them on this server, mask card numbers and black out your name and address.</li>
+                        <li>You see exactly what the AI would read, and roughly what it costs. Nothing goes out until you stamp it.</li>
+                        <li>The AI copies out the transactions. Plain code checks every number against the statement's own balances.</li>
+                        <li>Plain code (not AI) finds the subscriptions, price hikes, double charges and trials.</li>
+                        <li>To cancel something, I work out where (Apple, Google Play, PayPal, or the company itself) and wait for your stamp. I never send anything.</li>
+                    </ol>
+                </details>
+            </div>
+        </header>
+
+        <main>
+            <div id="banner" class="banner" role="alert" hidden></div>
+
+            <!-- 1. the desk: pick from the pile, or drop your own -->
+            <section id="step-choose" class="desk-step" aria-labelledby="choose-title">
+                <h2 id="choose-title" class="hand-title"><span class="num">1</span> Grab some statements</h2>
+                <div class="desk-row">
+                    <fieldset class="pile">
+                        <legend>Try one from the pile <span class="muted">(made-up banks, fake data)</span></legend>
+                        <svg class="paperclip" viewBox="0 0 40 90" aria-hidden="true"><path d="M14 80V18a9 9 0 0 1 18 0v52a14 14 0 0 1-28 0V24" fill="none" stroke="#8d939b" stroke-width="4" stroke-linecap="round" /></svg>
+                        <div id="samples" class="sheets"></div>
+                    </fieldset>
+                    <div class="tray-wrap">
+                        <p class="legend-like">Or drop in your own</p>
+                        <label class="tray" id="dropzone">
+                            <input type="file" id="file-input" multiple accept=".pdf,.csv,application/pdf,text/csv" />
+                            <span class="tray-big">Drop your statements here</span>
+                            <span class="tray-small">or click to choose · PDFs from every card and account (a few months of each), or one CSV</span>
+                        </label>
+                        <ul id="file-list" class="file-list"></ul>
+                        <p class="fine">Files are read on this server and kept in memory for this browser session only.</p>
+                    </div>
+                </div>
+                <div class="actions">
+                    <button type="button" id="review-btn" class="btn primary">See what gets sent →</button>
+                </div>
+            </section>
+
+            <!-- 2. review: exactly what would be sent, and what it costs -->
+            <section id="step-review" class="receipt" aria-labelledby="review-title" hidden>
+                <h2 id="review-title" class="hand-title"><span class="num">2</span> Before anything gets sent</h2>
+                <p class="lede">Nothing's gone to the AI yet. This is exactly what it would read, and roughly what it'll cost.</p>
+                <div id="review-tally" class="tally"></div>
+                <div id="review-warnings"></div>
+                <div id="hidden-box" class="blackout">
+                    <p class="blackout-title">Blacked out <span class="muted">(the AI never sees these)</span></p>
+                    <ul id="hidden-chips" class="chips-black" aria-live="polite"></ul>
+                    <form id="hidden-add" class="hidden-add">
+                        <label for="hidden-new" class="sr-only">Black out another word</label>
+                        <input id="hidden-new" type="text" placeholder="+ black out another word" autocomplete="off" />
+                        <button type="submit" class="btn small">Add</button>
+                    </form>
+                    <p class="hand-tip">tip: select any text in the statements below to black it out with the marker</p>
+                </div>
+                <p class="fine">Card and account numbers are always masked (****1234).</p>
+                <div id="previews" class="previews"></div>
+                <div class="actions">
+                    <button type="button" id="approve-btn" class="btn stamp-btn hold" data-confirm="Send this text to the AI and run the audit?">
+                        <span class="hold-fill" aria-hidden="true"></span><span class="hold-label">Hold to approve</span>
+                    </button>
+                    <button type="button" id="cancel-review-btn" class="btn ghost">Never mind</button>
+                    <span class="hand-tip">press and hold the stamp (or Tab to it and hold Space)</span>
+                </div>
+            </section>
+            <button type="button" id="marker-btn" class="marker-btn" hidden>🖍 Black it out</button>
+
+            <!-- the audit, printing -->
+            <section id="step-progress" class="printer-wrap" aria-live="polite" hidden>
+                <div class="printer" aria-hidden="true"><span class="printer-light"></span><span class="printer-slot"></span></div>
+                <div class="printout">
+                    <h2 class="hand-title">Auditing<span class="dots" aria-hidden="true"></span></h2>
+                    <ol id="progress-lines" class="tape"></ol>
+                </div>
+            </section>
+
+            <!-- 3. results, in a folder -->
+            <section id="results" aria-label="Audit results" hidden>
+                <nav class="folder-tabs" role="tablist" aria-label="Results">
+                    <button type="button" role="tab" id="tab-audit" aria-controls="panel-audit" aria-selected="true">The leaks</button>
+                    <button type="button" role="tab" id="tab-ask" aria-controls="panel-ask" aria-selected="false">Ask me</button>
+                    <button type="button" role="tab" id="tab-cancel" aria-controls="panel-cancel" aria-selected="false">Cancel something</button>
+                    <button type="button" role="tab" id="tab-data" aria-controls="panel-data" aria-selected="false">Every transaction</button>
+                </nav>
+
+                <div id="panel-audit" role="tabpanel" aria-labelledby="tab-audit" class="receipt panel">
+                    <div class="results-head">
+                        <div>
+                            <p class="kicker">audit of</p>
+                            <h2 id="results-source" class="source"></h2>
+                            <p id="results-meta" class="fine"></p>
+                        </div>
+                        <span class="stamp stamp-audited" aria-hidden="true">Audited</span>
+                    </div>
+                    <div class="sticky taped" id="summary-note">
+                        <p class="sticky-label">the short version</p>
+                        <p id="summary" class="hand-text"></p>
+                        <p id="summary-fallback" class="fine" hidden>(Template summary: the AI's summary used numbers that aren't in the findings, so it wasn't shown.)</p>
+                    </div>
+                    <div id="left-out"></div>
+                    <div id="totals" class="totals"></div>
+
+                    <h3 class="hand-title small">Money leaks</h3>
+                    <ul id="leaks" class="leaks"></ul>
+
+                    <h3 class="hand-title small">Keep it or cut it?</h3>
+                    <p class="lede">Go through your subscriptions. Anything you cut lands in the Cancel tab. (Nothing happens until you ask.)</p>
+                    <div class="sorter">
+                        <ul id="subs" class="sub-cards"></ul>
+                        <aside id="savings" class="savings" aria-live="polite"></aside>
+                    </div>
+                    <p id="audit-tokens" class="fine"></p>
+
+                    <details id="how-read" class="fine-print">
+                        <summary>How I read your statements</summary>
+                        <div id="how-read-body"></div>
+                    </details>
+                    <details id="merchant-matching" class="fine-print">
+                        <summary>How I matched merchant names</summary>
+                        <div id="merchants-body"></div>
+                    </details>
+                </div>
+
+                <div id="panel-ask" role="tabpanel" aria-labelledby="tab-ask" class="receipt panel" hidden>
+                    <h2 class="hand-title">Ask me about your spending</h2>
+                    <p class="lede">Plain English is fine. I'll write one read-only database query, run it on your data, and sketch the answer.</p>
+                    <div id="examples" class="sticky-chips"></div>
+                    <form id="ask-form" class="notepad">
+                        <label for="question" class="sr-only">Your question</label>
+                        <input id="question" type="text" autocomplete="off" placeholder="How much did I spend on coffee in October?" maxlength="500" />
+                        <button type="submit" class="btn primary">Ask</button>
+                    </form>
+                    <div id="answers" class="answers"></div>
+                </div>
+
+                <div id="panel-cancel" role="tabpanel" aria-labelledby="tab-cancel" class="receipt panel" hidden>
+                    <h2 class="hand-title">Cancel something</h2>
+                    <p class="lede">
+                        I'll work out <em>where</em> you cancel it (Apple, Google Play, PayPal, or the company itself) and
+                        won't prepare anything until you stamp it. I never send anything.
+                    </p>
+                    <div id="cut-list" class="cut-list"></div>
+                    <div id="cancel-picker" class="cancel-picker">
+                        <label for="cancel-select">Or pick any subscription</label>
+                        <select id="cancel-select"></select>
+                        <button type="button" id="propose-btn" class="btn">Where do I cancel this?</button>
+                    </div>
+                    <div id="approval" class="slip" hidden></div>
+                    <div id="cancel-result" hidden></div>
+                    <h3 class="hand-title small">Paper trail <span class="muted">(this session)</span></h3>
+                    <div class="table-wrap"><table id="decisions" class="ledger"></table></div>
+                </div>
+
+                <div id="panel-data" role="tabpanel" aria-labelledby="tab-data" class="receipt panel" hidden>
+                    <h2 class="hand-title">Every transaction</h2>
+                    <p class="lede">Exactly what I'm working from: this session's in-memory table <code>transactions</code> (minus = money out).</p>
+                    <label for="tx-filter" class="sr-only">Filter</label>
+                    <input id="tx-filter" type="search" placeholder="Filter: merchant, category, account, date…" />
+                    <p id="tx-count" class="fine"></p>
+                    <div class="table-wrap tall"><table id="tx-table" class="ledger"></table></div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="stub">
+            <div>
+                <h4>Tokens used</h4>
+                <ul id="tokens"><li class="muted">Nothing yet.</li></ul>
+                <p class="fine">Model: <code id="model"></code></p>
+                <button type="button" id="sound-btn" class="btn small sound-btn" aria-pressed="false">🔇 sound off</button>
+            </div>
+            <div>
+                <h4>Privacy</h4>
+                <p class="fine">
+                    Your data stays in this server's memory for this browser session only and is never saved to disk.
+                    You see and approve exactly what goes to the AI (card numbers masked, your name and address blacked
+                    out) before anything is sent. Nothing is ever emailed or sent anywhere.
+                </p>
+            </div>
+        </footer>
+    </body>
+</html>

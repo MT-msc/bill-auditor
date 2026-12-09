@@ -1,0 +1,2969 @@
+{
+ "statement": "statement_b",
+ "bank": "Pinecone Test Credit Union (fictional)",
+ "format": "B",
+ "n_rows": 331,
+ "transactions": [
+  {
+   "id": 1,
+   "date": "2026-06-01",
+   "amount": -31.84,
+   "raw": "GRUBHUB*CURRYCORNER",
+   "merchant": "Grubhub",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 2,
+   "date": "2026-06-01",
+   "amount": -40.17,
+   "raw": "TST* OLIVE AND THYME",
+   "merchant": "Olive & Thyme",
+   "category": "Restaurants"
+  },
+  {
+   "id": 3,
+   "date": "2026-06-02",
+   "amount": -36.39,
+   "raw": "CVS/PHARMACY #04345",
+   "merchant": "CVS Pharmacy",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 4,
+   "date": "2026-06-02",
+   "amount": -25.8,
+   "raw": "DOORDASH*CURRYCORNER",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 5,
+   "date": "2026-06-02",
+   "amount": -6.18,
+   "raw": "MORNING RITUAL CAFE",
+   "merchant": "Morning Ritual Cafe",
+   "category": "Coffee"
+  },
+  {
+   "id": 6,
+   "date": "2026-06-02",
+   "amount": -20.25,
+   "raw": "UBER *EATS HELP.UBER.COM",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 7,
+   "date": "2026-06-03",
+   "amount": -66.09,
+   "raw": "Amazon.com*WHOXYE",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 8,
+   "date": "2026-06-03",
+   "amount": -146.35,
+   "raw": "FreshField Foods 0318",
+   "merchant": "FreshField Foods",
+   "category": "Groceries"
+  },
+  {
+   "id": 9,
+   "date": "2026-06-03",
+   "amount": -9.2,
+   "raw": "LYFT *RIDE MON 7PM",
+   "merchant": "Lyft",
+   "category": "Transport"
+  },
+  {
+   "id": 10,
+   "date": "2026-06-03",
+   "amount": -89.0,
+   "raw": "PEAK CLIMBING GYM",
+   "merchant": "Peak Climbing Gym",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 11,
+   "date": "2026-06-04",
+   "amount": -114.96,
+   "raw": "AMZN Mktp US*BJBQ4BTZ",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 12,
+   "date": "2026-06-04",
+   "amount": -41.97,
+   "raw": "DOORDASH*GREENBOWL",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 13,
+   "date": "2026-06-04",
+   "amount": -50.33,
+   "raw": "SQ *SMOKE SHACK",
+   "merchant": "Smoke Shack BBQ",
+   "category": "Restaurants"
+  },
+  {
+   "id": 14,
+   "date": "2026-06-05",
+   "amount": -76.66,
+   "raw": "CORNER BASKET #7",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 15,
+   "date": "2026-06-05",
+   "amount": -41.99,
+   "raw": "TST* OLIVE AND THYME",
+   "merchant": "Olive & Thyme",
+   "category": "Restaurants"
+  },
+  {
+   "id": 16,
+   "date": "2026-06-05",
+   "amount": -25.64,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 17,
+   "date": "2026-06-06",
+   "amount": -119.21,
+   "raw": "AMZN Mktp US*HRVGJR5L",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 18,
+   "date": "2026-06-06",
+   "amount": -73.36,
+   "raw": "CORNER BASKET GROCERY",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 19,
+   "date": "2026-06-06",
+   "amount": -50.5,
+   "raw": "SHELL OIL 85245518",
+   "merchant": "Shell",
+   "category": "Transport"
+  },
+  {
+   "id": 20,
+   "date": "2026-06-07",
+   "amount": -23.04,
+   "raw": "AMZN Mktp US*0TO2U3LQ",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 21,
+   "date": "2026-06-07",
+   "amount": -7.5,
+   "raw": "CITYTRIBUNE*WEEKLY",
+   "merchant": "City Tribune",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 22,
+   "date": "2026-06-07",
+   "amount": -88.96,
+   "raw": "CORNER BASKET #7",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 23,
+   "date": "2026-06-07",
+   "amount": -29.68,
+   "raw": "UBER EATS",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 24,
+   "date": "2026-06-08",
+   "amount": -19.91,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 25,
+   "date": "2026-06-09",
+   "amount": -13.99,
+   "raw": "DISNEYPLUS 888-905-7888",
+   "merchant": "Disney+",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 26,
+   "date": "2026-06-09",
+   "amount": -18.89,
+   "raw": "FRESHFIELD #44",
+   "merchant": "FreshField Foods",
+   "category": "Groceries"
+  },
+  {
+   "id": 27,
+   "date": "2026-06-09",
+   "amount": -25.88,
+   "raw": "LYFT *RIDE SAT 11PM",
+   "merchant": "Lyft",
+   "category": "Transport"
+  },
+  {
+   "id": 28,
+   "date": "2026-06-09",
+   "amount": -6.98,
+   "raw": "SQ *MORNING RITUAL",
+   "merchant": "Morning Ritual Cafe",
+   "category": "Coffee"
+  },
+  {
+   "id": 29,
+   "date": "2026-06-10",
+   "amount": -32.37,
+   "raw": "DOORDASH*GREENBOWL",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 30,
+   "date": "2026-06-10",
+   "amount": -27.48,
+   "raw": "LYFT *RIDE SAT 10PM",
+   "merchant": "Lyft",
+   "category": "Transport"
+  },
+  {
+   "id": 31,
+   "date": "2026-06-10",
+   "amount": -53.69,
+   "raw": "SHELL OIL 65545627",
+   "merchant": "Shell",
+   "category": "Transport"
+  },
+  {
+   "id": 32,
+   "date": "2026-06-10",
+   "amount": -43.6,
+   "raw": "SQ *SMOKE SHACK",
+   "merchant": "Smoke Shack BBQ",
+   "category": "Restaurants"
+  },
+  {
+   "id": 33,
+   "date": "2026-06-10",
+   "amount": -24.1,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 34,
+   "date": "2026-06-12",
+   "amount": 2875.4,
+   "raw": "BRIGHTPATH LLC PAYROLL PPD",
+   "merchant": "BrightPath LLC",
+   "category": "Income"
+  },
+  {
+   "id": 35,
+   "date": "2026-06-13",
+   "amount": -69.79,
+   "raw": "AMZN Mktp US*ZDKDDK2X",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 36,
+   "date": "2026-06-14",
+   "amount": -7.5,
+   "raw": "CITY TRIBUNE HOME DELIVERY",
+   "merchant": "City Tribune",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 37,
+   "date": "2026-06-14",
+   "amount": -123.28,
+   "raw": "METRO WATER & GAS",
+   "merchant": "Metro Water & Gas",
+   "category": "Utilities"
+  },
+  {
+   "id": 38,
+   "date": "2026-06-14",
+   "amount": -35.16,
+   "raw": "TARGET 95639374",
+   "merchant": "Target",
+   "category": "Shopping"
+  },
+  {
+   "id": 39,
+   "date": "2026-06-14",
+   "amount": -85.79,
+   "raw": "TST* OLIVE AND THYME",
+   "merchant": "Olive & Thyme",
+   "category": "Restaurants"
+  },
+  {
+   "id": 40,
+   "date": "2026-06-15",
+   "amount": -13.99,
+   "raw": "GOOGLE *YouTubePremium",
+   "merchant": "YouTube Premium",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 41,
+   "date": "2026-06-16",
+   "amount": -39.91,
+   "raw": "AMZN Mktp US*L6J3V2V7",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 42,
+   "date": "2026-06-16",
+   "amount": -136.82,
+   "raw": "FreshField Foods 0318",
+   "merchant": "FreshField Foods",
+   "category": "Groceries"
+  },
+  {
+   "id": 43,
+   "date": "2026-06-16",
+   "amount": -8.78,
+   "raw": "MORNING RITUAL CAFE",
+   "merchant": "Morning Ritual Cafe",
+   "category": "Coffee"
+  },
+  {
+   "id": 44,
+   "date": "2026-06-17",
+   "amount": -39.19,
+   "raw": "DOORDASH*GREENBOWL",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 45,
+   "date": "2026-06-18",
+   "amount": -45.83,
+   "raw": "GRUBHUB*GREENBOWL",
+   "merchant": "Grubhub",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 46,
+   "date": "2026-06-18",
+   "amount": -53.91,
+   "raw": "TARGET 79037710",
+   "merchant": "Target",
+   "category": "Shopping"
+  },
+  {
+   "id": 47,
+   "date": "2026-06-20",
+   "amount": -1.0,
+   "raw": "AUDIBLE*TRIAL OFFER",
+   "merchant": "Audible",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 48,
+   "date": "2026-06-21",
+   "amount": -7.5,
+   "raw": "City Tribune Subscr",
+   "merchant": "City Tribune",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 49,
+   "date": "2026-06-21",
+   "amount": -21.72,
+   "raw": "LYFT *RIDE SAT 10PM",
+   "merchant": "Lyft",
+   "category": "Transport"
+  },
+  {
+   "id": 50,
+   "date": "2026-06-22",
+   "amount": -37.18,
+   "raw": "DOORDASH*PIZZAPALACE",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 51,
+   "date": "2026-06-22",
+   "amount": -36.47,
+   "raw": "TARGET 17802227",
+   "merchant": "Target",
+   "category": "Shopping"
+  },
+  {
+   "id": 52,
+   "date": "2026-06-22",
+   "amount": -26.85,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 53,
+   "date": "2026-06-23",
+   "amount": -9.25,
+   "raw": "SQ *MORNING RITUAL",
+   "merchant": "Morning Ritual Cafe",
+   "category": "Coffee"
+  },
+  {
+   "id": 54,
+   "date": "2026-06-25",
+   "amount": -53.26,
+   "raw": "FRESHFIELD FOODS #318",
+   "merchant": "FreshField Foods",
+   "category": "Groceries"
+  },
+  {
+   "id": 55,
+   "date": "2026-06-26",
+   "amount": 2875.4,
+   "raw": "BRIGHTPATH LLC PAYROLL PPD",
+   "merchant": "BrightPath LLC",
+   "category": "Income"
+  },
+  {
+   "id": 56,
+   "date": "2026-06-26",
+   "amount": -41.81,
+   "raw": "DOORDASH*PIZZAPALACE",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 57,
+   "date": "2026-06-26",
+   "amount": -23.94,
+   "raw": "LYFT *RIDE MON 7PM",
+   "merchant": "Lyft",
+   "category": "Transport"
+  },
+  {
+   "id": 58,
+   "date": "2026-06-27",
+   "amount": -50.93,
+   "raw": "AMZN Mktp US*4IQIIQPN",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 59,
+   "date": "2026-06-27",
+   "amount": -14.95,
+   "raw": "Audible*MHWIOM",
+   "merchant": "Audible",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 60,
+   "date": "2026-06-27",
+   "amount": -2.99,
+   "raw": "GOOGLE*GOOGLE STORAGE G.CO",
+   "merchant": "Google One",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 61,
+   "date": "2026-06-27",
+   "amount": -70.53,
+   "raw": "TARGET 71918201",
+   "merchant": "Target",
+   "category": "Shopping"
+  },
+  {
+   "id": 62,
+   "date": "2026-06-28",
+   "amount": -7.5,
+   "raw": "CITYTRIBUNE*WEEKLY",
+   "merchant": "City Tribune",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 63,
+   "date": "2026-06-28",
+   "amount": -26.87,
+   "raw": "CORNER BASKET #7",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 64,
+   "date": "2026-06-28",
+   "amount": -9.91,
+   "raw": "LYFT *RIDE FRI 9PM",
+   "merchant": "Lyft",
+   "category": "Transport"
+  },
+  {
+   "id": 65,
+   "date": "2026-06-28",
+   "amount": -81.77,
+   "raw": "OLIVE & THYME",
+   "merchant": "Olive & Thyme",
+   "category": "Restaurants"
+  },
+  {
+   "id": 66,
+   "date": "2026-06-28",
+   "amount": -376.47,
+   "raw": "TRANSFER TO SAVINGS 5566778899001",
+   "merchant": "Transfer to Savings",
+   "category": "Transfers & Cash"
+  },
+  {
+   "id": 67,
+   "date": "2026-06-30",
+   "amount": -4.03,
+   "raw": "SQ *MORNING RITUAL",
+   "merchant": "Morning Ritual Cafe",
+   "category": "Coffee"
+  },
+  {
+   "id": 68,
+   "date": "2026-07-01",
+   "amount": -30.02,
+   "raw": "FRESHFIELD #44",
+   "merchant": "FreshField Foods",
+   "category": "Groceries"
+  },
+  {
+   "id": 69,
+   "date": "2026-07-01",
+   "amount": -26.23,
+   "raw": "GRUBHUB*PIZZAPALACE",
+   "merchant": "Grubhub",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 70,
+   "date": "2026-07-01",
+   "amount": -54.73,
+   "raw": "SMOKE SHACK BBQ",
+   "merchant": "Smoke Shack BBQ",
+   "category": "Restaurants"
+  },
+  {
+   "id": 71,
+   "date": "2026-07-03",
+   "amount": -53.98,
+   "raw": "DOORDASH*PIZZAPALACE",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 72,
+   "date": "2026-07-03",
+   "amount": -39.57,
+   "raw": "FRESHFIELD #44",
+   "merchant": "FreshField Foods",
+   "category": "Groceries"
+  },
+  {
+   "id": 73,
+   "date": "2026-07-03",
+   "amount": -89.0,
+   "raw": "Peak Climbing Gym LLC",
+   "merchant": "Peak Climbing Gym",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 74,
+   "date": "2026-07-03",
+   "amount": -35.0,
+   "raw": "TARGET 59705561",
+   "merchant": "Target",
+   "category": "Shopping"
+  },
+  {
+   "id": 75,
+   "date": "2026-07-04",
+   "amount": -66.89,
+   "raw": "FRESHFIELD FOODS #318",
+   "merchant": "FreshField Foods",
+   "category": "Groceries"
+  },
+  {
+   "id": 76,
+   "date": "2026-07-04",
+   "amount": -19.62,
+   "raw": "LYFT *RIDE MON 6PM",
+   "merchant": "Lyft",
+   "category": "Transport"
+  },
+  {
+   "id": 77,
+   "date": "2026-07-05",
+   "amount": -7.5,
+   "raw": "CITYTRIBUNE*WEEKLY",
+   "merchant": "City Tribune",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 78,
+   "date": "2026-07-05",
+   "amount": -27.16,
+   "raw": "DOORDASH*PIZZAPALACE",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 79,
+   "date": "2026-07-05",
+   "amount": -34.68,
+   "raw": "UBER *EATS HELP.UBER.COM",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 80,
+   "date": "2026-07-07",
+   "amount": -7.06,
+   "raw": "SQ *MORNING RITUAL",
+   "merchant": "Morning Ritual Cafe",
+   "category": "Coffee"
+  },
+  {
+   "id": 81,
+   "date": "2026-07-08",
+   "amount": -65.44,
+   "raw": "CORNER BASKET GROCERY",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 82,
+   "date": "2026-07-08",
+   "amount": -25.62,
+   "raw": "FreshField Foods 0318",
+   "merchant": "FreshField Foods",
+   "category": "Groceries"
+  },
+  {
+   "id": 83,
+   "date": "2026-07-09",
+   "amount": -13.99,
+   "raw": "PAYPAL *DISNEYPLUS",
+   "merchant": "Disney+",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 84,
+   "date": "2026-07-09",
+   "amount": -48.84,
+   "raw": "UBER EATS",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 85,
+   "date": "2026-07-10",
+   "amount": 2875.4,
+   "raw": "BRIGHTPATH LLC PAYROLL PPD",
+   "merchant": "BrightPath LLC",
+   "category": "Income"
+  },
+  {
+   "id": 86,
+   "date": "2026-07-10",
+   "amount": -11.85,
+   "raw": "LYFT *RIDE MON 1PM",
+   "merchant": "Lyft",
+   "category": "Transport"
+  },
+  {
+   "id": 87,
+   "date": "2026-07-11",
+   "amount": -18.89,
+   "raw": "UBER *EATS PENDING",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 88,
+   "date": "2026-07-12",
+   "amount": -27.65,
+   "raw": "Amazon.com*ABITR0",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 89,
+   "date": "2026-07-12",
+   "amount": -7.5,
+   "raw": "CITYTRIBUNE*WEEKLY",
+   "merchant": "City Tribune",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 90,
+   "date": "2026-07-12",
+   "amount": -21.33,
+   "raw": "CORNER BASKET GROCERY",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 91,
+   "date": "2026-07-12",
+   "amount": -135.36,
+   "raw": "FRESHFIELD #44",
+   "merchant": "FreshField Foods",
+   "category": "Groceries"
+  },
+  {
+   "id": 92,
+   "date": "2026-07-12",
+   "amount": -79.26,
+   "raw": "SQ *SMOKE SHACK",
+   "merchant": "Smoke Shack BBQ",
+   "category": "Restaurants"
+  },
+  {
+   "id": 93,
+   "date": "2026-07-13",
+   "amount": -159.14,
+   "raw": "FRESHFIELD #44",
+   "merchant": "FreshField Foods",
+   "category": "Groceries"
+  },
+  {
+   "id": 94,
+   "date": "2026-07-14",
+   "amount": -33.65,
+   "raw": "CVS/PHARMACY #04172",
+   "merchant": "CVS Pharmacy",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 95,
+   "date": "2026-07-14",
+   "amount": -53.83,
+   "raw": "METRO WATER&GAS ONLINE PMT",
+   "merchant": "Metro Water & Gas",
+   "category": "Utilities"
+  },
+  {
+   "id": 96,
+   "date": "2026-07-14",
+   "amount": -4.52,
+   "raw": "MORNING RITUAL CAFE",
+   "merchant": "Morning Ritual Cafe",
+   "category": "Coffee"
+  },
+  {
+   "id": 97,
+   "date": "2026-07-15",
+   "amount": -13.99,
+   "raw": "GOOGLE*YOUTUBE PREM G.CO/HELPPAY#",
+   "merchant": "YouTube Premium",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 98,
+   "date": "2026-07-15",
+   "amount": -21.63,
+   "raw": "UBER EATS",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 99,
+   "date": "2026-07-16",
+   "amount": -91.62,
+   "raw": "CORNER BASKET #7",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 100,
+   "date": "2026-07-18",
+   "amount": -14.61,
+   "raw": "LYFT *RIDE FRI 4PM",
+   "merchant": "Lyft",
+   "category": "Transport"
+  },
+  {
+   "id": 101,
+   "date": "2026-07-18",
+   "amount": -57.09,
+   "raw": "SQ *SMOKE SHACK",
+   "merchant": "Smoke Shack BBQ",
+   "category": "Restaurants"
+  },
+  {
+   "id": 102,
+   "date": "2026-07-19",
+   "amount": -7.5,
+   "raw": "CITY TRIBUNE HOME DELIVERY",
+   "merchant": "City Tribune",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 103,
+   "date": "2026-07-20",
+   "amount": -68.58,
+   "raw": "Amazon.com*3745ZN",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 104,
+   "date": "2026-07-20",
+   "amount": -46.66,
+   "raw": "RAMEN YA",
+   "merchant": "Ramen Ya",
+   "category": "Restaurants"
+  },
+  {
+   "id": 105,
+   "date": "2026-07-21",
+   "amount": -18.84,
+   "raw": "DOORDASH*GREENBOWL",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 106,
+   "date": "2026-07-21",
+   "amount": -62.17,
+   "raw": "SHELL OIL 64732022",
+   "merchant": "Shell",
+   "category": "Transport"
+  },
+  {
+   "id": 107,
+   "date": "2026-07-21",
+   "amount": -5.32,
+   "raw": "SQ *MORNING RITUAL",
+   "merchant": "Morning Ritual Cafe",
+   "category": "Coffee"
+  },
+  {
+   "id": 108,
+   "date": "2026-07-22",
+   "amount": -21.49,
+   "raw": "LYFT *RIDE MON 11PM",
+   "merchant": "Lyft",
+   "category": "Transport"
+  },
+  {
+   "id": 109,
+   "date": "2026-07-24",
+   "amount": 2875.4,
+   "raw": "BRIGHTPATH LLC PAYROLL PPD",
+   "merchant": "BrightPath LLC",
+   "category": "Income"
+  },
+  {
+   "id": 110,
+   "date": "2026-07-24",
+   "amount": -34.65,
+   "raw": "DOORDASH*GREENBOWL",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 111,
+   "date": "2026-07-24",
+   "amount": -38.64,
+   "raw": "UBER EATS",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 112,
+   "date": "2026-07-25",
+   "amount": -127.53,
+   "raw": "CORNER BASKET #7",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 113,
+   "date": "2026-07-25",
+   "amount": -23.81,
+   "raw": "DOORDASH*GREENBOWL",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 114,
+   "date": "2026-07-25",
+   "amount": -81.55,
+   "raw": "RAMEN YA",
+   "merchant": "Ramen Ya",
+   "category": "Restaurants"
+  },
+  {
+   "id": 115,
+   "date": "2026-07-26",
+   "amount": -7.5,
+   "raw": "CITYTRIBUNE*WEEKLY",
+   "merchant": "City Tribune",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 116,
+   "date": "2026-07-27",
+   "amount": -14.95,
+   "raw": "Audible*1PTWMT",
+   "merchant": "Audible",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 117,
+   "date": "2026-07-27",
+   "amount": -2.99,
+   "raw": "GOOGLE *Google One",
+   "merchant": "Google One",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 118,
+   "date": "2026-07-27",
+   "amount": -25.74,
+   "raw": "UBER *EATS HELP.UBER.COM",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 119,
+   "date": "2026-07-28",
+   "amount": -104.65,
+   "raw": "AMZN Mktp US*B99TADDU",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 120,
+   "date": "2026-07-28",
+   "amount": -62.48,
+   "raw": "RAMEN YA",
+   "merchant": "Ramen Ya",
+   "category": "Restaurants"
+  },
+  {
+   "id": 121,
+   "date": "2026-07-28",
+   "amount": -9.17,
+   "raw": "SQ *MORNING RITUAL",
+   "merchant": "Morning Ritual Cafe",
+   "category": "Coffee"
+  },
+  {
+   "id": 122,
+   "date": "2026-07-28",
+   "amount": -464.22,
+   "raw": "TRANSFER TO SAVINGS 5566778899001",
+   "merchant": "Transfer to Savings",
+   "category": "Transfers & Cash"
+  },
+  {
+   "id": 123,
+   "date": "2026-07-28",
+   "amount": -24.16,
+   "raw": "UBER *EATS PENDING",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 124,
+   "date": "2026-07-28",
+   "amount": -33.41,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 125,
+   "date": "2026-07-29",
+   "amount": -152.23,
+   "raw": "CORNER BASKET GROCERY",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 126,
+   "date": "2026-07-30",
+   "amount": -24.66,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 127,
+   "date": "2026-07-31",
+   "amount": -31.48,
+   "raw": "GRUBHUB*PIZZAPALACE",
+   "merchant": "Grubhub",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 128,
+   "date": "2026-08-01",
+   "amount": -51.23,
+   "raw": "SQ *SMOKE SHACK",
+   "merchant": "Smoke Shack BBQ",
+   "category": "Restaurants"
+  },
+  {
+   "id": 129,
+   "date": "2026-08-02",
+   "amount": -7.5,
+   "raw": "CITYTRIBUNE*WEEKLY",
+   "merchant": "City Tribune",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 130,
+   "date": "2026-08-02",
+   "amount": -35.17,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 131,
+   "date": "2026-08-03",
+   "amount": -89.0,
+   "raw": "SQ *PEAK CLIMBING",
+   "merchant": "Peak Climbing Gym",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 132,
+   "date": "2026-08-03",
+   "amount": -37.81,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 133,
+   "date": "2026-08-04",
+   "amount": -7.5,
+   "raw": "MORNING RITUAL CAFE",
+   "merchant": "Morning Ritual Cafe",
+   "category": "Coffee"
+  },
+  {
+   "id": 134,
+   "date": "2026-08-05",
+   "amount": -36.52,
+   "raw": "UBER EATS",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 135,
+   "date": "2026-08-06",
+   "amount": -69.7,
+   "raw": "FreshField Foods 0318",
+   "merchant": "FreshField Foods",
+   "category": "Groceries"
+  },
+  {
+   "id": 136,
+   "date": "2026-08-07",
+   "amount": 2875.4,
+   "raw": "BRIGHTPATH LLC PAYROLL PPD",
+   "merchant": "BrightPath LLC",
+   "category": "Income"
+  },
+  {
+   "id": 137,
+   "date": "2026-08-08",
+   "amount": -159.29,
+   "raw": "CORNER BASKET #7",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 138,
+   "date": "2026-08-09",
+   "amount": -7.5,
+   "raw": "City Tribune Subscr",
+   "merchant": "City Tribune",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 139,
+   "date": "2026-08-09",
+   "amount": -23.29,
+   "raw": "DOORDASH*GREENBOWL",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 140,
+   "date": "2026-08-09",
+   "amount": -13.99,
+   "raw": "Disney Plus Burbank CA",
+   "merchant": "Disney+",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 141,
+   "date": "2026-08-09",
+   "amount": -61.27,
+   "raw": "SHELL OIL 29594033",
+   "merchant": "Shell",
+   "category": "Transport"
+  },
+  {
+   "id": 142,
+   "date": "2026-08-10",
+   "amount": -20.38,
+   "raw": "LYFT *RIDE SAT 2PM",
+   "merchant": "Lyft",
+   "category": "Transport"
+  },
+  {
+   "id": 143,
+   "date": "2026-08-10",
+   "amount": -19.04,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 144,
+   "date": "2026-08-11",
+   "amount": -41.14,
+   "raw": "FRESHFIELD #44",
+   "merchant": "FreshField Foods",
+   "category": "Groceries"
+  },
+  {
+   "id": 145,
+   "date": "2026-08-11",
+   "amount": -7.57,
+   "raw": "SQ *MORNING RITUAL",
+   "merchant": "Morning Ritual Cafe",
+   "category": "Coffee"
+  },
+  {
+   "id": 146,
+   "date": "2026-08-13",
+   "amount": -17.49,
+   "raw": "DOORDASH*GREENBOWL",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 147,
+   "date": "2026-08-14",
+   "amount": -75.53,
+   "raw": "CORNER BASKET #7",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 148,
+   "date": "2026-08-14",
+   "amount": -21.48,
+   "raw": "FreshField Foods 0318",
+   "merchant": "FreshField Foods",
+   "category": "Groceries"
+  },
+  {
+   "id": 149,
+   "date": "2026-08-14",
+   "amount": -85.58,
+   "raw": "METRO WATER & GAS",
+   "merchant": "Metro Water & Gas",
+   "category": "Utilities"
+  },
+  {
+   "id": 150,
+   "date": "2026-08-15",
+   "amount": -13.99,
+   "raw": "GOOGLE *YouTubePremium",
+   "merchant": "YouTube Premium",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 151,
+   "date": "2026-08-15",
+   "amount": -40.53,
+   "raw": "GRUBHUB*WOKNROLL",
+   "merchant": "Grubhub",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 152,
+   "date": "2026-08-15",
+   "amount": -22.17,
+   "raw": "RAMEN YA",
+   "merchant": "Ramen Ya",
+   "category": "Restaurants"
+  },
+  {
+   "id": 153,
+   "date": "2026-08-16",
+   "amount": -123.24,
+   "raw": "Amazon.com*GMNZR8",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 154,
+   "date": "2026-08-16",
+   "amount": -7.5,
+   "raw": "City Tribune Subscr",
+   "merchant": "City Tribune",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 155,
+   "date": "2026-08-17",
+   "amount": -28.69,
+   "raw": "DOORDASH*GREENBOWL",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 156,
+   "date": "2026-08-18",
+   "amount": -138.4,
+   "raw": "CORNER BASKET GROCERY",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 157,
+   "date": "2026-08-18",
+   "amount": -4.68,
+   "raw": "MORNING RITUAL CAFE",
+   "merchant": "Morning Ritual Cafe",
+   "category": "Coffee"
+  },
+  {
+   "id": 158,
+   "date": "2026-08-18",
+   "amount": -39.85,
+   "raw": "RAMEN YA",
+   "merchant": "Ramen Ya",
+   "category": "Restaurants"
+  },
+  {
+   "id": 159,
+   "date": "2026-08-21",
+   "amount": 2875.4,
+   "raw": "BRIGHTPATH LLC PAYROLL PPD",
+   "merchant": "BrightPath LLC",
+   "category": "Income"
+  },
+  {
+   "id": 160,
+   "date": "2026-08-23",
+   "amount": -7.5,
+   "raw": "City Tribune Subscr",
+   "merchant": "City Tribune",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 161,
+   "date": "2026-08-23",
+   "amount": -53.65,
+   "raw": "DOORDASH*WOKNROLL",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 162,
+   "date": "2026-08-23",
+   "amount": -63.27,
+   "raw": "SHELL OIL 97018799",
+   "merchant": "Shell",
+   "category": "Transport"
+  },
+  {
+   "id": 163,
+   "date": "2026-08-24",
+   "amount": -25.37,
+   "raw": "LYFT *RIDE TUE 4PM",
+   "merchant": "Lyft",
+   "category": "Transport"
+  },
+  {
+   "id": 164,
+   "date": "2026-08-25",
+   "amount": -8.73,
+   "raw": "MORNING RITUAL CAFE",
+   "merchant": "Morning Ritual Cafe",
+   "category": "Coffee"
+  },
+  {
+   "id": 165,
+   "date": "2026-08-25",
+   "amount": -61.66,
+   "raw": "TARGET 51997280",
+   "merchant": "Target",
+   "category": "Shopping"
+  },
+  {
+   "id": 166,
+   "date": "2026-08-27",
+   "amount": -14.95,
+   "raw": "AUDIBLE US",
+   "merchant": "Audible",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 167,
+   "date": "2026-08-27",
+   "amount": -2.99,
+   "raw": "GOOGLE*GOOGLE STORAGE G.CO",
+   "merchant": "Google One",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 168,
+   "date": "2026-08-27",
+   "amount": -16.46,
+   "raw": "UBER *EATS HELP.UBER.COM",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 169,
+   "date": "2026-08-28",
+   "amount": -159.85,
+   "raw": "CORNER BASKET GROCERY",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 170,
+   "date": "2026-08-28",
+   "amount": -39.38,
+   "raw": "DOORDASH*CURRYCORNER",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 171,
+   "date": "2026-08-28",
+   "amount": -347.51,
+   "raw": "TRANSFER TO SAVINGS 5566778899001",
+   "merchant": "Transfer to Savings",
+   "category": "Transfers & Cash"
+  },
+  {
+   "id": 172,
+   "date": "2026-08-29",
+   "amount": -99.48,
+   "raw": "FRESHFIELD FOODS #318",
+   "merchant": "FreshField Foods",
+   "category": "Groceries"
+  },
+  {
+   "id": 173,
+   "date": "2026-08-29",
+   "amount": -83.13,
+   "raw": "TST* OLIVE AND THYME",
+   "merchant": "Olive & Thyme",
+   "category": "Restaurants"
+  },
+  {
+   "id": 174,
+   "date": "2026-08-30",
+   "amount": -7.5,
+   "raw": "City Tribune Subscr",
+   "merchant": "City Tribune",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 175,
+   "date": "2026-08-30",
+   "amount": -28.27,
+   "raw": "DOORDASH*GREENBOWL",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 176,
+   "date": "2026-08-30",
+   "amount": -103.27,
+   "raw": "FRESHFIELD #44",
+   "merchant": "FreshField Foods",
+   "category": "Groceries"
+  },
+  {
+   "id": 177,
+   "date": "2026-08-30",
+   "amount": -23.18,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 178,
+   "date": "2026-08-31",
+   "amount": -90.64,
+   "raw": "AMZN Mktp US*VJCYI1QH",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 179,
+   "date": "2026-08-31",
+   "amount": -117.34,
+   "raw": "CORNER BASKET GROCERY",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 180,
+   "date": "2026-09-01",
+   "amount": -5.84,
+   "raw": "SQ *MORNING RITUAL",
+   "merchant": "Morning Ritual Cafe",
+   "category": "Coffee"
+  },
+  {
+   "id": 181,
+   "date": "2026-09-01",
+   "amount": -25.45,
+   "raw": "UBER EATS",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 182,
+   "date": "2026-09-03",
+   "amount": -32.83,
+   "raw": "CORNER BASKET #7",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 183,
+   "date": "2026-09-03",
+   "amount": -89.0,
+   "raw": "PEAK CLIMBING GYM",
+   "merchant": "Peak Climbing Gym",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 184,
+   "date": "2026-09-04",
+   "amount": 2875.4,
+   "raw": "BRIGHTPATH LLC PAYROLL PPD",
+   "merchant": "BrightPath LLC",
+   "category": "Income"
+  },
+  {
+   "id": 185,
+   "date": "2026-09-04",
+   "amount": -30.57,
+   "raw": "UBER *EATS HELP.UBER.COM",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 186,
+   "date": "2026-09-05",
+   "amount": -11.15,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 187,
+   "date": "2026-09-06",
+   "amount": -7.5,
+   "raw": "CITY TRIBUNE HOME DELIVERY",
+   "merchant": "City Tribune",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 188,
+   "date": "2026-09-07",
+   "amount": -35.23,
+   "raw": "DOORDASH*GREENBOWL",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 189,
+   "date": "2026-09-07",
+   "amount": -27.86,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 190,
+   "date": "2026-09-08",
+   "amount": -6.49,
+   "raw": "MORNING RITUAL CAFE",
+   "merchant": "Morning Ritual Cafe",
+   "category": "Coffee"
+  },
+  {
+   "id": 191,
+   "date": "2026-09-08",
+   "amount": -71.92,
+   "raw": "SMOKE SHACK BBQ",
+   "merchant": "Smoke Shack BBQ",
+   "category": "Restaurants"
+  },
+  {
+   "id": 192,
+   "date": "2026-09-09",
+   "amount": -59.69,
+   "raw": "CORNER BASKET #7",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 193,
+   "date": "2026-09-09",
+   "amount": -13.99,
+   "raw": "Disney Plus Burbank CA",
+   "merchant": "Disney+",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 194,
+   "date": "2026-09-09",
+   "amount": -27.63,
+   "raw": "GRUBHUB*PIZZAPALACE",
+   "merchant": "Grubhub",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 195,
+   "date": "2026-09-09",
+   "amount": -23.29,
+   "raw": "UBER EATS",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 196,
+   "date": "2026-09-10",
+   "amount": -37.34,
+   "raw": "SQ *SMOKE SHACK",
+   "merchant": "Smoke Shack BBQ",
+   "category": "Restaurants"
+  },
+  {
+   "id": 197,
+   "date": "2026-09-11",
+   "amount": -41.21,
+   "raw": "UBER *EATS PENDING",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 198,
+   "date": "2026-09-12",
+   "amount": -11.66,
+   "raw": "CVS/PHARMACY #05698",
+   "merchant": "CVS Pharmacy",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 199,
+   "date": "2026-09-12",
+   "amount": -56.74,
+   "raw": "SHELL OIL 74173224",
+   "merchant": "Shell",
+   "category": "Transport"
+  },
+  {
+   "id": 200,
+   "date": "2026-09-13",
+   "amount": -7.5,
+   "raw": "City Tribune Subscr",
+   "merchant": "City Tribune",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 201,
+   "date": "2026-09-14",
+   "amount": -249.99,
+   "raw": "BEST GADGETS ONLINE",
+   "merchant": "Best Gadgets Online",
+   "category": "Shopping"
+  },
+  {
+   "id": 202,
+   "date": "2026-09-14",
+   "amount": -54.63,
+   "raw": "METRO WATER & GAS",
+   "merchant": "Metro Water & Gas",
+   "category": "Utilities"
+  },
+  {
+   "id": 203,
+   "date": "2026-09-15",
+   "amount": -83.05,
+   "raw": "AMZN Mktp US*XO3RYAST",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 204,
+   "date": "2026-09-15",
+   "amount": -249.99,
+   "raw": "BEST GADGETS ONLINE",
+   "merchant": "Best Gadgets Online",
+   "category": "Shopping"
+  },
+  {
+   "id": 205,
+   "date": "2026-09-15",
+   "amount": -152.6,
+   "raw": "CORNER BASKET #7",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 206,
+   "date": "2026-09-15",
+   "amount": -161.78,
+   "raw": "FRESHFIELD #44",
+   "merchant": "FreshField Foods",
+   "category": "Groceries"
+  },
+  {
+   "id": 207,
+   "date": "2026-09-15",
+   "amount": -13.99,
+   "raw": "GOOGLE*YOUTUBE PREM G.CO/HELPPAY#",
+   "merchant": "YouTube Premium",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 208,
+   "date": "2026-09-15",
+   "amount": -4.09,
+   "raw": "MORNING RITUAL CAFE",
+   "merchant": "Morning Ritual Cafe",
+   "category": "Coffee"
+  },
+  {
+   "id": 209,
+   "date": "2026-09-16",
+   "amount": -153.67,
+   "raw": "FreshField Foods 0318",
+   "merchant": "FreshField Foods",
+   "category": "Groceries"
+  },
+  {
+   "id": 210,
+   "date": "2026-09-17",
+   "amount": -19.51,
+   "raw": "DOORDASH*WOKNROLL",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 211,
+   "date": "2026-09-17",
+   "amount": -45.95,
+   "raw": "FreshField Foods 0318",
+   "merchant": "FreshField Foods",
+   "category": "Groceries"
+  },
+  {
+   "id": 212,
+   "date": "2026-09-17",
+   "amount": -28.96,
+   "raw": "LYFT *RIDE FRI 2PM",
+   "merchant": "Lyft",
+   "category": "Transport"
+  },
+  {
+   "id": 213,
+   "date": "2026-09-18",
+   "amount": 2875.4,
+   "raw": "BRIGHTPATH LLC PAYROLL PPD",
+   "merchant": "BrightPath LLC",
+   "category": "Income"
+  },
+  {
+   "id": 214,
+   "date": "2026-09-20",
+   "amount": -7.5,
+   "raw": "CITY TRIBUNE HOME DELIVERY",
+   "merchant": "City Tribune",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 215,
+   "date": "2026-09-22",
+   "amount": -4.97,
+   "raw": "MORNING RITUAL CAFE",
+   "merchant": "Morning Ritual Cafe",
+   "category": "Coffee"
+  },
+  {
+   "id": 216,
+   "date": "2026-09-22",
+   "amount": -14.19,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 217,
+   "date": "2026-09-25",
+   "amount": -79.79,
+   "raw": "CORNER BASKET GROCERY",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 218,
+   "date": "2026-09-27",
+   "amount": -14.95,
+   "raw": "Audible*SV3PWD",
+   "merchant": "Audible",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 219,
+   "date": "2026-09-27",
+   "amount": -7.5,
+   "raw": "CITYTRIBUNE*WEEKLY",
+   "merchant": "City Tribune",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 220,
+   "date": "2026-09-27",
+   "amount": -81.37,
+   "raw": "CORNER BASKET #7",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 221,
+   "date": "2026-09-27",
+   "amount": -3.49,
+   "raw": "GOOGLE *Google One",
+   "merchant": "Google One",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 222,
+   "date": "2026-09-27",
+   "amount": -35.29,
+   "raw": "GRUBHUB*CURRYCORNER",
+   "merchant": "Grubhub",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 223,
+   "date": "2026-09-27",
+   "amount": -70.28,
+   "raw": "RAMEN YA",
+   "merchant": "Ramen Ya",
+   "category": "Restaurants"
+  },
+  {
+   "id": 224,
+   "date": "2026-09-28",
+   "amount": -136.95,
+   "raw": "CORNER BASKET #7",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 225,
+   "date": "2026-09-28",
+   "amount": -76.87,
+   "raw": "RAMEN YA",
+   "merchant": "Ramen Ya",
+   "category": "Restaurants"
+  },
+  {
+   "id": 226,
+   "date": "2026-09-28",
+   "amount": -46.07,
+   "raw": "SMOKE SHACK BBQ",
+   "merchant": "Smoke Shack BBQ",
+   "category": "Restaurants"
+  },
+  {
+   "id": 227,
+   "date": "2026-09-28",
+   "amount": -479.13,
+   "raw": "TRANSFER TO SAVINGS 5566778899001",
+   "merchant": "Transfer to Savings",
+   "category": "Transfers & Cash"
+  },
+  {
+   "id": 228,
+   "date": "2026-09-29",
+   "amount": -7.42,
+   "raw": "MORNING RITUAL CAFE",
+   "merchant": "Morning Ritual Cafe",
+   "category": "Coffee"
+  },
+  {
+   "id": 229,
+   "date": "2026-10-01",
+   "amount": -79.12,
+   "raw": "CORNER BASKET #7",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 230,
+   "date": "2026-10-01",
+   "amount": -28.45,
+   "raw": "UBER EATS",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 231,
+   "date": "2026-10-02",
+   "amount": 2875.4,
+   "raw": "BRIGHTPATH LLC PAYROLL PPD",
+   "merchant": "BrightPath LLC",
+   "category": "Income"
+  },
+  {
+   "id": 232,
+   "date": "2026-10-03",
+   "amount": -118.24,
+   "raw": "FRESHFIELD FOODS #318",
+   "merchant": "FreshField Foods",
+   "category": "Groceries"
+  },
+  {
+   "id": 233,
+   "date": "2026-10-03",
+   "amount": -14.12,
+   "raw": "LYFT *RIDE SAT 7PM",
+   "merchant": "Lyft",
+   "category": "Transport"
+  },
+  {
+   "id": 234,
+   "date": "2026-10-03",
+   "amount": -89.0,
+   "raw": "PEAK CLIMBING GYM",
+   "merchant": "Peak Climbing Gym",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 235,
+   "date": "2026-10-04",
+   "amount": -7.5,
+   "raw": "CITYTRIBUNE*WEEKLY",
+   "merchant": "City Tribune",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 236,
+   "date": "2026-10-04",
+   "amount": -35.4,
+   "raw": "DOORDASH*CURRYCORNER",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 237,
+   "date": "2026-10-06",
+   "amount": -8.34,
+   "raw": "MORNING RITUAL CAFE",
+   "merchant": "Morning Ritual Cafe",
+   "category": "Coffee"
+  },
+  {
+   "id": 238,
+   "date": "2026-10-07",
+   "amount": -46.21,
+   "raw": "UBER *EATS HELP.UBER.COM",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 239,
+   "date": "2026-10-08",
+   "amount": -83.58,
+   "raw": "CORNER BASKET GROCERY",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 240,
+   "date": "2026-10-08",
+   "amount": -83.43,
+   "raw": "FRESHFIELD #44",
+   "merchant": "FreshField Foods",
+   "category": "Groceries"
+  },
+  {
+   "id": 241,
+   "date": "2026-10-08",
+   "amount": -20.29,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 242,
+   "date": "2026-10-09",
+   "amount": -15.99,
+   "raw": "DISNEYPLUS 888-905-7888",
+   "merchant": "Disney+",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 243,
+   "date": "2026-10-09",
+   "amount": -74.41,
+   "raw": "FRESHFIELD FOODS #318",
+   "merchant": "FreshField Foods",
+   "category": "Groceries"
+  },
+  {
+   "id": 244,
+   "date": "2026-10-11",
+   "amount": -7.5,
+   "raw": "CITYTRIBUNE*WEEKLY",
+   "merchant": "City Tribune",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 245,
+   "date": "2026-10-11",
+   "amount": -98.61,
+   "raw": "TARGET 91934137",
+   "merchant": "Target",
+   "category": "Shopping"
+  },
+  {
+   "id": 246,
+   "date": "2026-10-12",
+   "amount": -13.61,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 247,
+   "date": "2026-10-13",
+   "amount": -6.65,
+   "raw": "MORNING RITUAL CAFE",
+   "merchant": "Morning Ritual Cafe",
+   "category": "Coffee"
+  },
+  {
+   "id": 248,
+   "date": "2026-10-13",
+   "amount": -27.07,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 249,
+   "date": "2026-10-14",
+   "amount": -49.57,
+   "raw": "METRO WATER&GAS ONLINE PMT",
+   "merchant": "Metro Water & Gas",
+   "category": "Utilities"
+  },
+  {
+   "id": 250,
+   "date": "2026-10-15",
+   "amount": -13.99,
+   "raw": "GOOGLE*YOUTUBE PREM G.CO/HELPPAY#",
+   "merchant": "YouTube Premium",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 251,
+   "date": "2026-10-16",
+   "amount": 2875.4,
+   "raw": "BRIGHTPATH LLC PAYROLL PPD",
+   "merchant": "BrightPath LLC",
+   "category": "Income"
+  },
+  {
+   "id": 252,
+   "date": "2026-10-17",
+   "amount": -29.01,
+   "raw": "UBER *EATS PENDING",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 253,
+   "date": "2026-10-17",
+   "amount": -17.58,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 254,
+   "date": "2026-10-18",
+   "amount": -48.99,
+   "raw": "AMZN Mktp US*4XM6TTTH",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 255,
+   "date": "2026-10-18",
+   "amount": -7.5,
+   "raw": "CITYTRIBUNE*WEEKLY",
+   "merchant": "City Tribune",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 256,
+   "date": "2026-10-18",
+   "amount": -42.68,
+   "raw": "SHELL OIL 74481804",
+   "merchant": "Shell",
+   "category": "Transport"
+  },
+  {
+   "id": 257,
+   "date": "2026-10-19",
+   "amount": -32.28,
+   "raw": "Amazon.com*MNIQ1Y",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 258,
+   "date": "2026-10-19",
+   "amount": -10.08,
+   "raw": "CVS/PHARMACY #08923",
+   "merchant": "CVS Pharmacy",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 259,
+   "date": "2026-10-19",
+   "amount": -29.35,
+   "raw": "DOORDASH*WOKNROLL",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 260,
+   "date": "2026-10-19",
+   "amount": -82.42,
+   "raw": "FreshField Foods 0318",
+   "merchant": "FreshField Foods",
+   "category": "Groceries"
+  },
+  {
+   "id": 261,
+   "date": "2026-10-19",
+   "amount": -61.01,
+   "raw": "TARGET 74650537",
+   "merchant": "Target",
+   "category": "Shopping"
+  },
+  {
+   "id": 262,
+   "date": "2026-10-20",
+   "amount": -45.31,
+   "raw": "DOORDASH*CURRYCORNER",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 263,
+   "date": "2026-10-20",
+   "amount": -5.95,
+   "raw": "MORNING RITUAL CAFE",
+   "merchant": "Morning Ritual Cafe",
+   "category": "Coffee"
+  },
+  {
+   "id": 264,
+   "date": "2026-10-22",
+   "amount": -67.07,
+   "raw": "AMZN Mktp US*UMVDF48V",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 265,
+   "date": "2026-10-25",
+   "amount": -135.14,
+   "raw": "AMZN Mktp US*7LPI6JU5",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 266,
+   "date": "2026-10-25",
+   "amount": -7.5,
+   "raw": "CITYTRIBUNE*WEEKLY",
+   "merchant": "City Tribune",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 267,
+   "date": "2026-10-26",
+   "amount": -66.52,
+   "raw": "SHELL OIL 97070508",
+   "merchant": "Shell",
+   "category": "Transport"
+  },
+  {
+   "id": 268,
+   "date": "2026-10-26",
+   "amount": -40.03,
+   "raw": "UBER *EATS HELP.UBER.COM",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 269,
+   "date": "2026-10-26",
+   "amount": -21.05,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 270,
+   "date": "2026-10-27",
+   "amount": -14.95,
+   "raw": "Audible*MYZ7WW",
+   "merchant": "Audible",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 271,
+   "date": "2026-10-27",
+   "amount": -3.49,
+   "raw": "GOOGLE *Google One",
+   "merchant": "Google One",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 272,
+   "date": "2026-10-27",
+   "amount": -20.83,
+   "raw": "GRUBHUB*CURRYCORNER",
+   "merchant": "Grubhub",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 273,
+   "date": "2026-10-27",
+   "amount": -5.07,
+   "raw": "SQ *MORNING RITUAL",
+   "merchant": "Morning Ritual Cafe",
+   "category": "Coffee"
+  },
+  {
+   "id": 274,
+   "date": "2026-10-28",
+   "amount": -67.98,
+   "raw": "CORNER BASKET #7",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 275,
+   "date": "2026-10-28",
+   "amount": -82.39,
+   "raw": "TARGET 22300622",
+   "merchant": "Target",
+   "category": "Shopping"
+  },
+  {
+   "id": 276,
+   "date": "2026-10-28",
+   "amount": -203.47,
+   "raw": "TRANSFER TO SAVINGS 5566778899001",
+   "merchant": "Transfer to Savings",
+   "category": "Transfers & Cash"
+  },
+  {
+   "id": 277,
+   "date": "2026-10-29",
+   "amount": -103.52,
+   "raw": "CORNER BASKET #7",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 278,
+   "date": "2026-10-30",
+   "amount": 2875.4,
+   "raw": "BRIGHTPATH LLC PAYROLL PPD",
+   "merchant": "BrightPath LLC",
+   "category": "Income"
+  },
+  {
+   "id": 279,
+   "date": "2026-10-31",
+   "amount": -34.88,
+   "raw": "CORNER BASKET #7",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 280,
+   "date": "2026-10-31",
+   "amount": -32.47,
+   "raw": "DOORDASH*CURRYCORNER",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 281,
+   "date": "2026-10-31",
+   "amount": -126.52,
+   "raw": "FRESHFIELD #44",
+   "merchant": "FreshField Foods",
+   "category": "Groceries"
+  },
+  {
+   "id": 282,
+   "date": "2026-10-31",
+   "amount": -45.2,
+   "raw": "GRUBHUB*CURRYCORNER",
+   "merchant": "Grubhub",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 283,
+   "date": "2026-10-31",
+   "amount": -79.91,
+   "raw": "RAMEN YA",
+   "merchant": "Ramen Ya",
+   "category": "Restaurants"
+  },
+  {
+   "id": 284,
+   "date": "2026-11-01",
+   "amount": -7.5,
+   "raw": "CITY TRIBUNE HOME DELIVERY",
+   "merchant": "City Tribune",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 285,
+   "date": "2026-11-01",
+   "amount": -113.18,
+   "raw": "CORNER BASKET GROCERY",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 286,
+   "date": "2026-11-01",
+   "amount": -60.18,
+   "raw": "SHELL OIL 86665185",
+   "merchant": "Shell",
+   "category": "Transport"
+  },
+  {
+   "id": 287,
+   "date": "2026-11-02",
+   "amount": -47.53,
+   "raw": "DOORDASH*PIZZAPALACE",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 288,
+   "date": "2026-11-03",
+   "amount": -60.17,
+   "raw": "Amazon.com*ZOF4QG",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 289,
+   "date": "2026-11-03",
+   "amount": -51.92,
+   "raw": "DOORDASH*WOKNROLL",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 290,
+   "date": "2026-11-03",
+   "amount": -47.47,
+   "raw": "GRUBHUB*WOKNROLL",
+   "merchant": "Grubhub",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 291,
+   "date": "2026-11-03",
+   "amount": -89.0,
+   "raw": "PEAK CLIMBING GYM",
+   "merchant": "Peak Climbing Gym",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 292,
+   "date": "2026-11-03",
+   "amount": -9.01,
+   "raw": "SQ *MORNING RITUAL",
+   "merchant": "Morning Ritual Cafe",
+   "category": "Coffee"
+  },
+  {
+   "id": 293,
+   "date": "2026-11-04",
+   "amount": -18.62,
+   "raw": "LYFT *RIDE MON 10PM",
+   "merchant": "Lyft",
+   "category": "Transport"
+  },
+  {
+   "id": 294,
+   "date": "2026-11-06",
+   "amount": -32.06,
+   "raw": "UBER *EATS HELP.UBER.COM",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 295,
+   "date": "2026-11-07",
+   "amount": -101.06,
+   "raw": "CORNER BASKET #7",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 296,
+   "date": "2026-11-08",
+   "amount": -7.5,
+   "raw": "CITY TRIBUNE HOME DELIVERY",
+   "merchant": "City Tribune",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 297,
+   "date": "2026-11-09",
+   "amount": -15.99,
+   "raw": "DISNEYPLUS 888-905-7888",
+   "merchant": "Disney+",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 298,
+   "date": "2026-11-09",
+   "amount": -92.13,
+   "raw": "RAMEN YA",
+   "merchant": "Ramen Ya",
+   "category": "Restaurants"
+  },
+  {
+   "id": 299,
+   "date": "2026-11-10",
+   "amount": -43.53,
+   "raw": "GRUBHUB*GREENBOWL",
+   "merchant": "Grubhub",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 300,
+   "date": "2026-11-10",
+   "amount": -8.07,
+   "raw": "SQ *MORNING RITUAL",
+   "merchant": "Morning Ritual Cafe",
+   "category": "Coffee"
+  },
+  {
+   "id": 301,
+   "date": "2026-11-12",
+   "amount": -61.88,
+   "raw": "OLIVE & THYME",
+   "merchant": "Olive & Thyme",
+   "category": "Restaurants"
+  },
+  {
+   "id": 302,
+   "date": "2026-11-13",
+   "amount": -82.48,
+   "raw": "AMZN Mktp US*4ZLQAPLX",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 303,
+   "date": "2026-11-13",
+   "amount": 2875.4,
+   "raw": "BRIGHTPATH LLC PAYROLL PPD",
+   "merchant": "BrightPath LLC",
+   "category": "Income"
+  },
+  {
+   "id": 304,
+   "date": "2026-11-14",
+   "amount": -125.32,
+   "raw": "METRO WATER & GAS",
+   "merchant": "Metro Water & Gas",
+   "category": "Utilities"
+  },
+  {
+   "id": 305,
+   "date": "2026-11-15",
+   "amount": -7.5,
+   "raw": "City Tribune Subscr",
+   "merchant": "City Tribune",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 306,
+   "date": "2026-11-15",
+   "amount": -25.21,
+   "raw": "FRESHFIELD #44",
+   "merchant": "FreshField Foods",
+   "category": "Groceries"
+  },
+  {
+   "id": 307,
+   "date": "2026-11-15",
+   "amount": -13.99,
+   "raw": "GOOGLE*YOUTUBE PREM G.CO/HELPPAY#",
+   "merchant": "YouTube Premium",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 308,
+   "date": "2026-11-15",
+   "amount": -64.1,
+   "raw": "OLIVE & THYME",
+   "merchant": "Olive & Thyme",
+   "category": "Restaurants"
+  },
+  {
+   "id": 309,
+   "date": "2026-11-15",
+   "amount": -46.64,
+   "raw": "SMOKE SHACK BBQ",
+   "merchant": "Smoke Shack BBQ",
+   "category": "Restaurants"
+  },
+  {
+   "id": 310,
+   "date": "2026-11-16",
+   "amount": -70.28,
+   "raw": "AMZN Mktp US*FEPY41PR",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 311,
+   "date": "2026-11-16",
+   "amount": -99.39,
+   "raw": "TARGET 52867608",
+   "merchant": "Target",
+   "category": "Shopping"
+  },
+  {
+   "id": 312,
+   "date": "2026-11-17",
+   "amount": -5.28,
+   "raw": "MORNING RITUAL CAFE",
+   "merchant": "Morning Ritual Cafe",
+   "category": "Coffee"
+  },
+  {
+   "id": 313,
+   "date": "2026-11-18",
+   "amount": -27.77,
+   "raw": "CORNER BASKET #7",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 314,
+   "date": "2026-11-18",
+   "amount": -21.21,
+   "raw": "FRESHFIELD FOODS #318",
+   "merchant": "FreshField Foods",
+   "category": "Groceries"
+  },
+  {
+   "id": 315,
+   "date": "2026-11-21",
+   "amount": -107.43,
+   "raw": "FreshField Foods 0318",
+   "merchant": "FreshField Foods",
+   "category": "Groceries"
+  },
+  {
+   "id": 316,
+   "date": "2026-11-22",
+   "amount": -7.5,
+   "raw": "CITY TRIBUNE HOME DELIVERY",
+   "merchant": "City Tribune",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 317,
+   "date": "2026-11-22",
+   "amount": -109.83,
+   "raw": "FreshField Foods 0318",
+   "merchant": "FreshField Foods",
+   "category": "Groceries"
+  },
+  {
+   "id": 318,
+   "date": "2026-11-24",
+   "amount": -103.44,
+   "raw": "AMZN Mktp US*A1ORLN47",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 319,
+   "date": "2026-11-24",
+   "amount": -8.58,
+   "raw": "SQ *MORNING RITUAL",
+   "merchant": "Morning Ritual Cafe",
+   "category": "Coffee"
+  },
+  {
+   "id": 320,
+   "date": "2026-11-24",
+   "amount": -16.07,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 321,
+   "date": "2026-11-25",
+   "amount": -20.65,
+   "raw": "LYFT *RIDE FRI 6PM",
+   "merchant": "Lyft",
+   "category": "Transport"
+  },
+  {
+   "id": 322,
+   "date": "2026-11-26",
+   "amount": -23.48,
+   "raw": "SMOKE SHACK BBQ",
+   "merchant": "Smoke Shack BBQ",
+   "category": "Restaurants"
+  },
+  {
+   "id": 323,
+   "date": "2026-11-27",
+   "amount": -14.95,
+   "raw": "AUDIBLE US",
+   "merchant": "Audible",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 324,
+   "date": "2026-11-27",
+   "amount": 2875.4,
+   "raw": "BRIGHTPATH LLC PAYROLL PPD",
+   "merchant": "BrightPath LLC",
+   "category": "Income"
+  },
+  {
+   "id": 325,
+   "date": "2026-11-27",
+   "amount": -23.46,
+   "raw": "CORNER BASKET #7",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 326,
+   "date": "2026-11-27",
+   "amount": -3.49,
+   "raw": "GOOGLE*GOOGLE STORAGE G.CO",
+   "merchant": "Google One",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 327,
+   "date": "2026-11-28",
+   "amount": -25.8,
+   "raw": "AMZN Mktp US*QL3M44FR",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 328,
+   "date": "2026-11-28",
+   "amount": -185.03,
+   "raw": "TRANSFER TO SAVINGS 5566778899001",
+   "merchant": "Transfer to Savings",
+   "category": "Transfers & Cash"
+  },
+  {
+   "id": 329,
+   "date": "2026-11-29",
+   "amount": -7.5,
+   "raw": "CITY TRIBUNE HOME DELIVERY",
+   "merchant": "City Tribune",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 330,
+   "date": "2026-11-30",
+   "amount": -112.24,
+   "raw": "CORNER BASKET #7",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 331,
+   "date": "2026-11-30",
+   "amount": -87.65,
+   "raw": "FreshField Foods 0318",
+   "merchant": "FreshField Foods",
+   "category": "Groceries"
+  }
+ ],
+ "merchant_map": {
+  "GRUBHUB*CURRYCORNER": "Grubhub",
+  "TST* OLIVE AND THYME": "Olive & Thyme",
+  "CVS/PHARMACY #04345": "CVS Pharmacy",
+  "DOORDASH*CURRYCORNER": "DoorDash",
+  "MORNING RITUAL CAFE": "Morning Ritual Cafe",
+  "UBER *EATS HELP.UBER.COM": "Uber Eats",
+  "Amazon.com*WHOXYE": "Amazon",
+  "FreshField Foods 0318": "FreshField Foods",
+  "LYFT *RIDE MON 7PM": "Lyft",
+  "PEAK CLIMBING GYM": "Peak Climbing Gym",
+  "AMZN Mktp US*BJBQ4BTZ": "Amazon",
+  "DOORDASH*GREENBOWL": "DoorDash",
+  "SQ *SMOKE SHACK": "Smoke Shack BBQ",
+  "CORNER BASKET #7": "Corner Basket Grocery",
+  "UBER *TRIP HELP.UBER.COM": "Uber",
+  "AMZN Mktp US*HRVGJR5L": "Amazon",
+  "CORNER BASKET GROCERY": "Corner Basket Grocery",
+  "SHELL OIL 85245518": "Shell",
+  "AMZN Mktp US*0TO2U3LQ": "Amazon",
+  "CITYTRIBUNE*WEEKLY": "City Tribune",
+  "UBER EATS": "Uber Eats",
+  "DISNEYPLUS 888-905-7888": "Disney+",
+  "FRESHFIELD #44": "FreshField Foods",
+  "LYFT *RIDE SAT 11PM": "Lyft",
+  "SQ *MORNING RITUAL": "Morning Ritual Cafe",
+  "LYFT *RIDE SAT 10PM": "Lyft",
+  "SHELL OIL 65545627": "Shell",
+  "UBER *TRIP": "Uber",
+  "BRIGHTPATH LLC PAYROLL PPD": "BrightPath LLC",
+  "AMZN Mktp US*ZDKDDK2X": "Amazon",
+  "CITY TRIBUNE HOME DELIVERY": "City Tribune",
+  "METRO WATER & GAS": "Metro Water & Gas",
+  "TARGET 95639374": "Target",
+  "GOOGLE *YouTubePremium": "YouTube Premium",
+  "AMZN Mktp US*L6J3V2V7": "Amazon",
+  "GRUBHUB*GREENBOWL": "Grubhub",
+  "TARGET 79037710": "Target",
+  "AUDIBLE*TRIAL OFFER": "Audible",
+  "City Tribune Subscr": "City Tribune",
+  "DOORDASH*PIZZAPALACE": "DoorDash",
+  "TARGET 17802227": "Target",
+  "FRESHFIELD FOODS #318": "FreshField Foods",
+  "AMZN Mktp US*4IQIIQPN": "Amazon",
+  "Audible*MHWIOM": "Audible",
+  "GOOGLE*GOOGLE STORAGE G.CO": "Google One",
+  "TARGET 71918201": "Target",
+  "LYFT *RIDE FRI 9PM": "Lyft",
+  "OLIVE & THYME": "Olive & Thyme",
+  "TRANSFER TO SAVINGS 5566778899001": "Transfer to Savings",
+  "GRUBHUB*PIZZAPALACE": "Grubhub",
+  "SMOKE SHACK BBQ": "Smoke Shack BBQ",
+  "Peak Climbing Gym LLC": "Peak Climbing Gym",
+  "TARGET 59705561": "Target",
+  "LYFT *RIDE MON 6PM": "Lyft",
+  "PAYPAL *DISNEYPLUS": "Disney+",
+  "LYFT *RIDE MON 1PM": "Lyft",
+  "UBER *EATS PENDING": "Uber Eats",
+  "Amazon.com*ABITR0": "Amazon",
+  "CVS/PHARMACY #04172": "CVS Pharmacy",
+  "METRO WATER&GAS ONLINE PMT": "Metro Water & Gas",
+  "GOOGLE*YOUTUBE PREM G.CO/HELPPAY#": "YouTube Premium",
+  "LYFT *RIDE FRI 4PM": "Lyft",
+  "Amazon.com*3745ZN": "Amazon",
+  "RAMEN YA": "Ramen Ya",
+  "SHELL OIL 64732022": "Shell",
+  "LYFT *RIDE MON 11PM": "Lyft",
+  "Audible*1PTWMT": "Audible",
+  "GOOGLE *Google One": "Google One",
+  "AMZN Mktp US*B99TADDU": "Amazon",
+  "SQ *PEAK CLIMBING": "Peak Climbing Gym",
+  "Disney Plus Burbank CA": "Disney+",
+  "SHELL OIL 29594033": "Shell",
+  "LYFT *RIDE SAT 2PM": "Lyft",
+  "GRUBHUB*WOKNROLL": "Grubhub",
+  "Amazon.com*GMNZR8": "Amazon",
+  "DOORDASH*WOKNROLL": "DoorDash",
+  "SHELL OIL 97018799": "Shell",
+  "LYFT *RIDE TUE 4PM": "Lyft",
+  "TARGET 51997280": "Target",
+  "AUDIBLE US": "Audible",
+  "AMZN Mktp US*VJCYI1QH": "Amazon",
+  "CVS/PHARMACY #05698": "CVS Pharmacy",
+  "SHELL OIL 74173224": "Shell",
+  "BEST GADGETS ONLINE": "Best Gadgets Online",
+  "AMZN Mktp US*XO3RYAST": "Amazon",
+  "LYFT *RIDE FRI 2PM": "Lyft",
+  "Audible*SV3PWD": "Audible",
+  "LYFT *RIDE SAT 7PM": "Lyft",
+  "TARGET 91934137": "Target",
+  "AMZN Mktp US*4XM6TTTH": "Amazon",
+  "SHELL OIL 74481804": "Shell",
+  "Amazon.com*MNIQ1Y": "Amazon",
+  "CVS/PHARMACY #08923": "CVS Pharmacy",
+  "TARGET 74650537": "Target",
+  "AMZN Mktp US*UMVDF48V": "Amazon",
+  "AMZN Mktp US*7LPI6JU5": "Amazon",
+  "SHELL OIL 97070508": "Shell",
+  "Audible*MYZ7WW": "Audible",
+  "TARGET 22300622": "Target",
+  "SHELL OIL 86665185": "Shell",
+  "Amazon.com*ZOF4QG": "Amazon",
+  "LYFT *RIDE MON 10PM": "Lyft",
+  "AMZN Mktp US*4ZLQAPLX": "Amazon",
+  "AMZN Mktp US*FEPY41PR": "Amazon",
+  "TARGET 52867608": "Target",
+  "AMZN Mktp US*A1ORLN47": "Amazon",
+  "LYFT *RIDE FRI 6PM": "Lyft",
+  "AMZN Mktp US*QL3M44FR": "Amazon"
+ },
+ "categories": {
+  "Grubhub": "Food Delivery",
+  "Olive & Thyme": "Restaurants",
+  "CVS Pharmacy": "Health & Fitness",
+  "DoorDash": "Food Delivery",
+  "Morning Ritual Cafe": "Coffee",
+  "Uber Eats": "Food Delivery",
+  "Amazon": "Shopping",
+  "FreshField Foods": "Groceries",
+  "Lyft": "Transport",
+  "Peak Climbing Gym": "Health & Fitness",
+  "Smoke Shack BBQ": "Restaurants",
+  "Corner Basket Grocery": "Groceries",
+  "Uber": "Transport",
+  "Shell": "Transport",
+  "City Tribune": "Subscriptions",
+  "Disney+": "Subscriptions",
+  "BrightPath LLC": "Income",
+  "Metro Water & Gas": "Utilities",
+  "Target": "Shopping",
+  "YouTube Premium": "Subscriptions",
+  "Audible": "Subscriptions",
+  "Google One": "Subscriptions",
+  "Transfer to Savings": "Transfers & Cash",
+  "Ramen Ya": "Restaurants",
+  "Best Gadgets Online": "Shopping"
+ },
+ "subscriptions": [
+  {
+   "merchant": "Disney+",
+   "period": "monthly",
+   "amount": 15.99,
+   "ids": [
+    25,
+    83,
+    140,
+    193,
+    242,
+    297
+   ]
+  },
+  {
+   "merchant": "YouTube Premium",
+   "period": "monthly",
+   "amount": 13.99,
+   "ids": [
+    40,
+    97,
+    150,
+    207,
+    250,
+    307
+   ]
+  },
+  {
+   "merchant": "Google One",
+   "period": "monthly",
+   "amount": 3.49,
+   "ids": [
+    60,
+    117,
+    167,
+    221,
+    271,
+    326
+   ]
+  },
+  {
+   "merchant": "City Tribune",
+   "period": "weekly",
+   "amount": 7.5,
+   "ids": [
+    21,
+    36,
+    48,
+    62,
+    77,
+    89,
+    102,
+    115,
+    129,
+    138,
+    154,
+    160,
+    174,
+    187,
+    200,
+    214,
+    219,
+    235,
+    244,
+    255,
+    266,
+    284,
+    296,
+    305,
+    316,
+    329
+   ]
+  },
+  {
+   "merchant": "Peak Climbing Gym",
+   "period": "monthly",
+   "amount": 89.0,
+   "ids": [
+    10,
+    73,
+    131,
+    183,
+    234,
+    291
+   ]
+  },
+  {
+   "merchant": "Audible",
+   "period": "monthly",
+   "amount": 14.95,
+   "ids": [
+    59,
+    116,
+    166,
+    218,
+    270,
+    323
+   ]
+  }
+ ],
+ "price_increases": [
+  {
+   "merchant": "Disney+",
+   "old_amount": 13.99,
+   "new_amount": 15.99,
+   "ids": [
+    25,
+    83,
+    140,
+    193,
+    242,
+    297
+   ]
+  },
+  {
+   "merchant": "Google One",
+   "old_amount": 2.99,
+   "new_amount": 3.49,
+   "ids": [
+    60,
+    117,
+    167,
+    221,
+    271,
+    326
+   ]
+  }
+ ],
+ "duplicates": [
+  {
+   "merchant": "Best Gadgets Online",
+   "amount": 249.99,
+   "ids": [
+    201,
+    204
+   ]
+  }
+ ],
+ "trials": [
+  {
+   "merchant": "Audible",
+   "trial_amount": 1.0,
+   "paid_amount": 14.95,
+   "ids": [
+    47,
+    59,
+    116,
+    166,
+    218,
+    270,
+    323
+   ]
+  }
+ ],
+ "decoys": [
+  {
+   "merchant": "BrightPath LLC",
+   "why": "salary deposits (money in)"
+  },
+  {
+   "merchant": "Morning Ritual Cafe",
+   "why": "weekly coffee, amounts vary"
+  },
+  {
+   "merchant": "Metro Water & Gas",
+   "why": "monthly utility bill, amounts vary"
+  },
+  {
+   "merchant": "FreshField Foods",
+   "why": "irregular groceries"
+  },
+  {
+   "merchant": "Corner Basket Grocery",
+   "why": "irregular groceries"
+  }
+ ]
+}

@@ -1,0 +1,2858 @@
+{
+ "statement": "statement_d",
+ "bank": "Maple Demo Bank checking + Northwind Demo Card + Summit Test Bank Mastercard (fictional)",
+ "format": "D",
+ "n_rows": 218,
+ "accounts": {
+  "3318": {
+   "institution": "Maple Demo Bank",
+   "product": "Everyday Checking",
+   "type": "bank_account",
+   "start": "2026-06-01",
+   "end": "2026-11-30",
+   "period_day": 1,
+   "opening_balance": 3105.62,
+   "periods": [
+    [
+     "2026-06-01",
+     "2026-06-30"
+    ],
+    [
+     "2026-07-01",
+     "2026-07-31"
+    ],
+    [
+     "2026-08-01",
+     "2026-08-31"
+    ],
+    [
+     "2026-09-01",
+     "2026-09-30"
+    ],
+    [
+     "2026-10-01",
+     "2026-10-31"
+    ],
+    [
+     "2026-11-01",
+     "2026-11-30"
+    ]
+   ]
+  },
+  "4417": {
+   "institution": "Northwind Demo Card",
+   "product": "Visa Signature",
+   "type": "credit_card",
+   "start": "2026-05-16",
+   "end": "2026-11-15",
+   "period_day": 16,
+   "opening_balance": 412.5,
+   "periods": [
+    [
+     "2026-05-16",
+     "2026-06-15"
+    ],
+    [
+     "2026-06-16",
+     "2026-07-15"
+    ],
+    [
+     "2026-07-16",
+     "2026-08-15"
+    ],
+    [
+     "2026-08-16",
+     "2026-09-15"
+    ],
+    [
+     "2026-09-16",
+     "2026-10-15"
+    ],
+    [
+     "2026-10-16",
+     "2026-11-15"
+    ]
+   ]
+  },
+  "8820": {
+   "institution": "Summit Test Bank",
+   "product": "Mastercard",
+   "type": "credit_card",
+   "start": "2026-06-01",
+   "end": "2026-11-30",
+   "period_day": 1,
+   "opening_balance": 286.4,
+   "periods": [
+    [
+     "2026-06-01",
+     "2026-06-30"
+    ],
+    [
+     "2026-07-01",
+     "2026-07-31"
+    ],
+    [
+     "2026-08-01",
+     "2026-08-31"
+    ],
+    [
+     "2026-09-01",
+     "2026-09-30"
+    ],
+    [
+     "2026-10-01",
+     "2026-10-31"
+    ],
+    [
+     "2026-11-01",
+     "2026-11-30"
+    ]
+   ]
+  }
+ },
+ "transactions": [
+  {
+   "id": 1,
+   "date": "2026-05-20",
+   "posted": "2026-05-20",
+   "amount": -69.46,
+   "raw": "HILLTOP GROCERS",
+   "merchant": "Hilltop Grocers",
+   "category": "Groceries",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 2,
+   "date": "2026-05-22",
+   "posted": "2026-05-22",
+   "amount": -7.99,
+   "raw": "CBS INTERACTIVE PARAMOUNT+",
+   "merchant": "Paramount+",
+   "category": "Subscriptions",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 3,
+   "date": "2026-05-23",
+   "posted": "2026-05-23",
+   "amount": -85.33,
+   "raw": "HILLTOP GROCERS #21",
+   "merchant": "Hilltop Grocers",
+   "category": "Groceries",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 4,
+   "date": "2026-05-25",
+   "posted": "2026-05-25",
+   "amount": -27.42,
+   "raw": "COPPER KETTLE",
+   "merchant": "Copper Kettle",
+   "category": "Restaurants",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 5,
+   "date": "2026-05-26",
+   "posted": "2026-05-26",
+   "amount": -56.81,
+   "raw": "SHELL OIL 53255059",
+   "merchant": "Shell",
+   "category": "Transport",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 6,
+   "date": "2026-05-27",
+   "posted": "2026-05-27",
+   "amount": -120.74,
+   "raw": "HILLTOP GROCERS #21",
+   "merchant": "Hilltop Grocers",
+   "category": "Groceries",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 7,
+   "date": "2026-05-28",
+   "posted": "2026-05-28",
+   "amount": 412.5,
+   "raw": "PAYMENT - THANK YOU",
+   "merchant": "Card Payment",
+   "category": "Transfers & Cash",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 8,
+   "date": "2026-06-03",
+   "posted": "2026-06-03",
+   "amount": -45.0,
+   "raw": "PEAKFIT GYM MEMBERSHIP",
+   "merchant": "PeakFit Gym",
+   "category": "Health & Fitness",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 9,
+   "date": "2026-06-03",
+   "posted": "2026-06-04",
+   "amount": -7.36,
+   "raw": "RIVERSIDE ROASTERS",
+   "merchant": "Riverside Roasters",
+   "category": "Coffee",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 10,
+   "date": "2026-06-05",
+   "posted": "2026-06-05",
+   "amount": 2640.0,
+   "raw": "HARBORVIEW HEALTH PAYROLL",
+   "merchant": "Harborview Health",
+   "category": "Income",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 11,
+   "date": "2026-06-05",
+   "posted": "2026-06-05",
+   "amount": -53.82,
+   "raw": "COPPER KETTLE",
+   "merchant": "Copper Kettle",
+   "category": "Restaurants",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 12,
+   "date": "2026-06-05",
+   "posted": "2026-06-05",
+   "amount": -11.99,
+   "raw": "DROPBOX PLUS 1-855-237-6726",
+   "merchant": "Dropbox",
+   "category": "Subscriptions",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 13,
+   "date": "2026-06-06",
+   "posted": "2026-06-06",
+   "amount": -92.93,
+   "raw": "HILLTOP GROCERS #21",
+   "merchant": "Hilltop Grocers",
+   "category": "Groceries",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 14,
+   "date": "2026-06-06",
+   "posted": "2026-06-06",
+   "amount": -50.03,
+   "raw": "SHELL OIL 83800550",
+   "merchant": "Shell",
+   "category": "Transport",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 15,
+   "date": "2026-06-08",
+   "posted": "2026-06-09",
+   "amount": -24.08,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 16,
+   "date": "2026-06-10",
+   "posted": "2026-06-11",
+   "amount": -7.58,
+   "raw": "RIVERSIDE ROASTERS",
+   "merchant": "Riverside Roasters",
+   "category": "Coffee",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 17,
+   "date": "2026-06-11",
+   "posted": "2026-06-11",
+   "amount": -131.05,
+   "raw": "AMZN Mktp US*ZMUP1QI5",
+   "merchant": "Amazon",
+   "category": "Shopping",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 18,
+   "date": "2026-06-12",
+   "posted": "2026-06-12",
+   "amount": -286.4,
+   "raw": "SUMMIT BANK MC AUTOPAY",
+   "merchant": "Summit Card Payment",
+   "category": "Transfers & Cash",
+   "account": "3318",
+   "internal_transfer": true
+  },
+  {
+   "id": 19,
+   "date": "2026-06-13",
+   "posted": "2026-06-15",
+   "amount": 286.4,
+   "raw": "AUTOPAY PAYMENT RECEIVED",
+   "merchant": "Card Payment",
+   "category": "Transfers & Cash",
+   "account": "8820",
+   "internal_transfer": true
+  },
+  {
+   "id": 20,
+   "date": "2026-06-14",
+   "posted": "2026-06-14",
+   "amount": -17.99,
+   "raw": "HULU 877-8244858 CA",
+   "merchant": "Hulu",
+   "category": "Subscriptions",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 21,
+   "date": "2026-06-14",
+   "posted": "2026-06-14",
+   "amount": -51.78,
+   "raw": "TST* COPPER KETTLE",
+   "merchant": "Copper Kettle",
+   "category": "Restaurants",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 22,
+   "date": "2026-06-14",
+   "posted": "2026-06-15",
+   "amount": -29.38,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 23,
+   "date": "2026-06-15",
+   "posted": "2026-06-15",
+   "amount": -91.85,
+   "raw": "AMZN Mktp US*T62DURDM",
+   "merchant": "Amazon",
+   "category": "Shopping",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 24,
+   "date": "2026-06-15",
+   "posted": "2026-06-16",
+   "amount": -52.08,
+   "raw": "DOORDASH*NOODLEBOX",
+   "merchant": "DoorDash",
+   "category": "Food Delivery",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 25,
+   "date": "2026-06-16",
+   "posted": "2026-06-16",
+   "amount": -111.51,
+   "raw": "HILLTOP GROCERS #21",
+   "merchant": "Hilltop Grocers",
+   "category": "Groceries",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 26,
+   "date": "2026-06-17",
+   "posted": "2026-06-18",
+   "amount": -9.43,
+   "raw": "SQ *RIVERSIDE ROAST",
+   "merchant": "Riverside Roasters",
+   "category": "Coffee",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 27,
+   "date": "2026-06-17",
+   "posted": "2026-06-18",
+   "amount": -23.74,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 28,
+   "date": "2026-06-19",
+   "posted": "2026-06-19",
+   "amount": 2640.0,
+   "raw": "HARBORVIEW HEALTH PAYROLL",
+   "merchant": "Harborview Health",
+   "category": "Income",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 29,
+   "date": "2026-06-19",
+   "posted": "2026-06-22",
+   "amount": -11.99,
+   "raw": "DROPBOX*PLUS",
+   "merchant": "Dropbox",
+   "category": "Subscriptions",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 30,
+   "date": "2026-06-20",
+   "posted": "2026-06-20",
+   "amount": -57.5,
+   "raw": "COPPER KETTLE",
+   "merchant": "Copper Kettle",
+   "category": "Restaurants",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 31,
+   "date": "2026-06-20",
+   "posted": "2026-06-22",
+   "amount": -27.12,
+   "raw": "DOORDASH*SUSHIGO",
+   "merchant": "DoorDash",
+   "category": "Food Delivery",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 32,
+   "date": "2026-06-21",
+   "posted": "2026-06-21",
+   "amount": -149.79,
+   "raw": "ATM WITHDRAWAL 0042 MAIN ST",
+   "merchant": "ATM Withdrawal",
+   "category": "Transfers & Cash",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 33,
+   "date": "2026-06-21",
+   "posted": "2026-06-21",
+   "amount": -86.62,
+   "raw": "BAYSIDE POWER BILL PAY",
+   "merchant": "Bayside Power",
+   "category": "Utilities",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 34,
+   "date": "2026-06-21",
+   "posted": "2026-06-21",
+   "amount": -110.02,
+   "raw": "HILLTOP GROCERS",
+   "merchant": "Hilltop Grocers",
+   "category": "Groceries",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 35,
+   "date": "2026-06-22",
+   "posted": "2026-06-22",
+   "amount": -64.37,
+   "raw": "HILLTOP GROCERS #21",
+   "merchant": "Hilltop Grocers",
+   "category": "Groceries",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 36,
+   "date": "2026-06-22",
+   "posted": "2026-06-22",
+   "amount": -7.99,
+   "raw": "PARAMOUNT+ 888-274-5343",
+   "merchant": "Paramount+",
+   "category": "Subscriptions",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 37,
+   "date": "2026-06-24",
+   "posted": "2026-06-25",
+   "amount": -7.64,
+   "raw": "RIVERSIDE ROASTERS",
+   "merchant": "Riverside Roasters",
+   "category": "Coffee",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 38,
+   "date": "2026-06-25",
+   "posted": "2026-06-26",
+   "amount": -17.18,
+   "raw": "DOORDASH*NOODLEBOX",
+   "merchant": "DoorDash",
+   "category": "Food Delivery",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 39,
+   "date": "2026-06-28",
+   "posted": "2026-06-28",
+   "amount": -240.66,
+   "raw": "ONLINE TRANSFER TO SAV 000077020011",
+   "merchant": "Transfer to Savings",
+   "category": "Transfers & Cash",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 40,
+   "date": "2026-06-29",
+   "posted": "2026-06-29",
+   "amount": -869.19,
+   "raw": "NORTHWIND CARD ONLINE PMT",
+   "merchant": "Northwind Card Payment",
+   "category": "Transfers & Cash",
+   "account": "3318",
+   "internal_transfer": true
+  },
+  {
+   "id": 41,
+   "date": "2026-06-30",
+   "posted": "2026-06-30",
+   "amount": 869.19,
+   "raw": "PAYMENT - THANK YOU",
+   "merchant": "Card Payment",
+   "category": "Transfers & Cash",
+   "account": "4417",
+   "internal_transfer": true
+  },
+  {
+   "id": 42,
+   "date": "2026-07-01",
+   "posted": "2026-07-02",
+   "amount": -4.65,
+   "raw": "SQ *RIVERSIDE ROAST",
+   "merchant": "Riverside Roasters",
+   "category": "Coffee",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 43,
+   "date": "2026-07-01",
+   "posted": "2026-07-02",
+   "amount": -33.84,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 44,
+   "date": "2026-07-02",
+   "posted": "2026-07-03",
+   "amount": -1.0,
+   "raw": "DUOLINGO TRIAL",
+   "merchant": "Duolingo",
+   "category": "Subscriptions",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 45,
+   "date": "2026-07-03",
+   "posted": "2026-07-03",
+   "amount": 2640.0,
+   "raw": "HARBORVIEW HEALTH PAYROLL",
+   "merchant": "Harborview Health",
+   "category": "Income",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 46,
+   "date": "2026-07-03",
+   "posted": "2026-07-03",
+   "amount": -45.0,
+   "raw": "PEAKFIT GYM ACH DEBIT",
+   "merchant": "PeakFit Gym",
+   "category": "Health & Fitness",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 47,
+   "date": "2026-07-04",
+   "posted": "2026-07-06",
+   "amount": -10.32,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 48,
+   "date": "2026-07-05",
+   "posted": "2026-07-05",
+   "amount": -11.99,
+   "raw": "DROPBOX*PLUS",
+   "merchant": "Dropbox",
+   "category": "Subscriptions",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 49,
+   "date": "2026-07-06",
+   "posted": "2026-07-06",
+   "amount": -141.96,
+   "raw": "HILLTOP GROCERS",
+   "merchant": "Hilltop Grocers",
+   "category": "Groceries",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 50,
+   "date": "2026-07-06",
+   "posted": "2026-07-06",
+   "amount": -85.15,
+   "raw": "TST* COPPER KETTLE",
+   "merchant": "Copper Kettle",
+   "category": "Restaurants",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 51,
+   "date": "2026-07-06",
+   "posted": "2026-07-07",
+   "amount": -36.81,
+   "raw": "DOORDASH*PITAPIT",
+   "merchant": "DoorDash",
+   "category": "Food Delivery",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 52,
+   "date": "2026-07-07",
+   "posted": "2026-07-07",
+   "amount": -217.58,
+   "raw": "SUMMIT BANK MC AUTOPAY",
+   "merchant": "Summit Card Payment",
+   "category": "Transfers & Cash",
+   "account": "3318",
+   "internal_transfer": true
+  },
+  {
+   "id": 53,
+   "date": "2026-07-07",
+   "posted": "2026-07-07",
+   "amount": -60.42,
+   "raw": "AMZN Mktp US*7UL3IA7P",
+   "merchant": "Amazon",
+   "category": "Shopping",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 54,
+   "date": "2026-07-07",
+   "posted": "2026-07-08",
+   "amount": -18.96,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 55,
+   "date": "2026-07-08",
+   "posted": "2026-07-08",
+   "amount": -108.63,
+   "raw": "Amazon.com*Z6IW3V",
+   "merchant": "Amazon",
+   "category": "Shopping",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 56,
+   "date": "2026-07-08",
+   "posted": "2026-07-09",
+   "amount": 217.58,
+   "raw": "AUTOPAY PAYMENT RECEIVED",
+   "merchant": "Card Payment",
+   "category": "Transfers & Cash",
+   "account": "8820",
+   "internal_transfer": true
+  },
+  {
+   "id": 57,
+   "date": "2026-07-08",
+   "posted": "2026-07-09",
+   "amount": -5.22,
+   "raw": "SQ *RIVERSIDE ROAST",
+   "merchant": "Riverside Roasters",
+   "category": "Coffee",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 58,
+   "date": "2026-07-08",
+   "posted": "2026-07-09",
+   "amount": -56.79,
+   "raw": "TARGET 50863697",
+   "merchant": "Target",
+   "category": "Shopping",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 59,
+   "date": "2026-07-09",
+   "posted": "2026-07-09",
+   "amount": -23.57,
+   "raw": "HILLTOP GROCERS #21",
+   "merchant": "Hilltop Grocers",
+   "category": "Groceries",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 60,
+   "date": "2026-07-09",
+   "posted": "2026-07-10",
+   "amount": -12.99,
+   "raw": "DUOLINGO PLUS",
+   "merchant": "Duolingo",
+   "category": "Subscriptions",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 61,
+   "date": "2026-07-10",
+   "posted": "2026-07-13",
+   "amount": -18.32,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 62,
+   "date": "2026-07-11",
+   "posted": "2026-07-11",
+   "amount": -50.21,
+   "raw": "HILLTOP GROCERS",
+   "merchant": "Hilltop Grocers",
+   "category": "Groceries",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 63,
+   "date": "2026-07-12",
+   "posted": "2026-07-12",
+   "amount": -114.39,
+   "raw": "Amazon.com*F9LG93",
+   "merchant": "Amazon",
+   "category": "Shopping",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 64,
+   "date": "2026-07-14",
+   "posted": "2026-07-14",
+   "amount": -17.99,
+   "raw": "HULU *MONTHLY",
+   "merchant": "Hulu",
+   "category": "Subscriptions",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 65,
+   "date": "2026-07-14",
+   "posted": "2026-07-15",
+   "amount": -15.03,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 66,
+   "date": "2026-07-15",
+   "posted": "2026-07-16",
+   "amount": -5.53,
+   "raw": "RIVERSIDE ROASTERS",
+   "merchant": "Riverside Roasters",
+   "category": "Coffee",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 67,
+   "date": "2026-07-17",
+   "posted": "2026-07-17",
+   "amount": 2640.0,
+   "raw": "HARBORVIEW HEALTH PAYROLL",
+   "merchant": "Harborview Health",
+   "category": "Income",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 68,
+   "date": "2026-07-19",
+   "posted": "2026-07-20",
+   "amount": -20.32,
+   "raw": "DOORDASH*NOODLEBOX",
+   "merchant": "DoorDash",
+   "category": "Food Delivery",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 69,
+   "date": "2026-07-19",
+   "posted": "2026-07-20",
+   "amount": -11.99,
+   "raw": "DROPBOX PLUS 1-855-237-6726",
+   "merchant": "Dropbox",
+   "category": "Subscriptions",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 70,
+   "date": "2026-07-20",
+   "posted": "2026-07-21",
+   "amount": -45.37,
+   "raw": "DOORDASH*SUSHIGO",
+   "merchant": "DoorDash",
+   "category": "Food Delivery",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 71,
+   "date": "2026-07-21",
+   "posted": "2026-07-21",
+   "amount": -137.16,
+   "raw": "BAYSIDE POWER AUTOPAY",
+   "merchant": "Bayside Power",
+   "category": "Utilities",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 72,
+   "date": "2026-07-22",
+   "posted": "2026-07-22",
+   "amount": -7.99,
+   "raw": "CBS INTERACTIVE PARAMOUNT+",
+   "merchant": "Paramount+",
+   "category": "Subscriptions",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 73,
+   "date": "2026-07-22",
+   "posted": "2026-07-23",
+   "amount": -36.8,
+   "raw": "DOORDASH*PITAPIT",
+   "merchant": "DoorDash",
+   "category": "Food Delivery",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 74,
+   "date": "2026-07-22",
+   "posted": "2026-07-23",
+   "amount": -9.03,
+   "raw": "RIVERSIDE ROASTERS",
+   "merchant": "Riverside Roasters",
+   "category": "Coffee",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 75,
+   "date": "2026-07-22",
+   "posted": "2026-07-23",
+   "amount": -22.97,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 76,
+   "date": "2026-07-26",
+   "posted": "2026-07-27",
+   "amount": -53.7,
+   "raw": "DOORDASH*PITAPIT",
+   "merchant": "DoorDash",
+   "category": "Food Delivery",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 77,
+   "date": "2026-07-28",
+   "posted": "2026-07-28",
+   "amount": -316.87,
+   "raw": "ONLINE TRANSFER TO SAV 000077020011",
+   "merchant": "Transfer to Savings",
+   "category": "Transfers & Cash",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 78,
+   "date": "2026-07-28",
+   "posted": "2026-07-28",
+   "amount": -142.28,
+   "raw": "HILLTOP GROCERS",
+   "merchant": "Hilltop Grocers",
+   "category": "Groceries",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 79,
+   "date": "2026-07-28",
+   "posted": "2026-07-29",
+   "amount": -16.74,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 80,
+   "date": "2026-07-29",
+   "posted": "2026-07-29",
+   "amount": -965.7,
+   "raw": "NORTHWIND CARD ONLINE PMT",
+   "merchant": "Northwind Card Payment",
+   "category": "Transfers & Cash",
+   "account": "3318",
+   "internal_transfer": true
+  },
+  {
+   "id": 81,
+   "date": "2026-07-29",
+   "posted": "2026-07-30",
+   "amount": -7.3,
+   "raw": "RIVERSIDE ROASTERS",
+   "merchant": "Riverside Roasters",
+   "category": "Coffee",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 82,
+   "date": "2026-07-30",
+   "posted": "2026-07-30",
+   "amount": 965.7,
+   "raw": "PAYMENT - THANK YOU",
+   "merchant": "Card Payment",
+   "category": "Transfers & Cash",
+   "account": "4417",
+   "internal_transfer": true
+  },
+  {
+   "id": 83,
+   "date": "2026-07-31",
+   "posted": "2026-07-31",
+   "amount": 2640.0,
+   "raw": "HARBORVIEW HEALTH PAYROLL",
+   "merchant": "Harborview Health",
+   "category": "Income",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 84,
+   "date": "2026-08-01",
+   "posted": "2026-08-01",
+   "amount": -44.48,
+   "raw": "SHELL OIL 93586643",
+   "merchant": "Shell",
+   "category": "Transport",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 85,
+   "date": "2026-08-03",
+   "posted": "2026-08-03",
+   "amount": -45.0,
+   "raw": "PEAKFIT GYM MEMBERSHIP",
+   "merchant": "PeakFit Gym",
+   "category": "Health & Fitness",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 86,
+   "date": "2026-08-03",
+   "posted": "2026-08-03",
+   "amount": -52.17,
+   "raw": "HILLTOP GROCERS #21",
+   "merchant": "Hilltop Grocers",
+   "category": "Groceries",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 87,
+   "date": "2026-08-05",
+   "posted": "2026-08-05",
+   "amount": -11.99,
+   "raw": "DROPBOX PLUS 1-855-237-6726",
+   "merchant": "Dropbox",
+   "category": "Subscriptions",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 88,
+   "date": "2026-08-05",
+   "posted": "2026-08-06",
+   "amount": -6.71,
+   "raw": "SQ *RIVERSIDE ROAST",
+   "merchant": "Riverside Roasters",
+   "category": "Coffee",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 89,
+   "date": "2026-08-07",
+   "posted": "2026-08-07",
+   "amount": -443.68,
+   "raw": "SUMMIT BANK MC AUTOPAY",
+   "merchant": "Summit Card Payment",
+   "category": "Transfers & Cash",
+   "account": "3318",
+   "internal_transfer": true
+  },
+  {
+   "id": 90,
+   "date": "2026-08-07",
+   "posted": "2026-08-07",
+   "amount": -47.93,
+   "raw": "AMZN Mktp US*Q1OZF2TJ",
+   "merchant": "Amazon",
+   "category": "Shopping",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 91,
+   "date": "2026-08-07",
+   "posted": "2026-08-10",
+   "amount": -43.96,
+   "raw": "DOORDASH*PITAPIT",
+   "merchant": "DoorDash",
+   "category": "Food Delivery",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 92,
+   "date": "2026-08-08",
+   "posted": "2026-08-10",
+   "amount": 443.68,
+   "raw": "AUTOPAY PAYMENT RECEIVED",
+   "merchant": "Card Payment",
+   "category": "Transfers & Cash",
+   "account": "8820",
+   "internal_transfer": true
+  },
+  {
+   "id": 93,
+   "date": "2026-08-09",
+   "posted": "2026-08-09",
+   "amount": -74.98,
+   "raw": "TST* COPPER KETTLE",
+   "merchant": "Copper Kettle",
+   "category": "Restaurants",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 94,
+   "date": "2026-08-09",
+   "posted": "2026-08-10",
+   "amount": -39.98,
+   "raw": "DOORDASH*SUSHIGO",
+   "merchant": "DoorDash",
+   "category": "Food Delivery",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 95,
+   "date": "2026-08-09",
+   "posted": "2026-08-10",
+   "amount": -12.99,
+   "raw": "DUOLINGO*SUBSCRIPTION",
+   "merchant": "Duolingo",
+   "category": "Subscriptions",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 96,
+   "date": "2026-08-10",
+   "posted": "2026-08-10",
+   "amount": -115.72,
+   "raw": "HILLTOP GROCERS #21",
+   "merchant": "Hilltop Grocers",
+   "category": "Groceries",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 97,
+   "date": "2026-08-11",
+   "posted": "2026-08-11",
+   "amount": -29.0,
+   "raw": "LATE FEE",
+   "merchant": "Late Fee",
+   "category": "Other",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 98,
+   "date": "2026-08-11",
+   "posted": "2026-08-12",
+   "amount": -22.88,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 99,
+   "date": "2026-08-12",
+   "posted": "2026-08-13",
+   "amount": -4.26,
+   "raw": "RIVERSIDE ROASTERS",
+   "merchant": "Riverside Roasters",
+   "category": "Coffee",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 100,
+   "date": "2026-08-14",
+   "posted": "2026-08-14",
+   "amount": 2640.0,
+   "raw": "HARBORVIEW HEALTH PAYROLL",
+   "merchant": "Harborview Health",
+   "category": "Income",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 101,
+   "date": "2026-08-14",
+   "posted": "2026-08-14",
+   "amount": -85.13,
+   "raw": "HILLTOP GROCERS #21",
+   "merchant": "Hilltop Grocers",
+   "category": "Groceries",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 102,
+   "date": "2026-08-14",
+   "posted": "2026-08-14",
+   "amount": -17.99,
+   "raw": "HULU 877-8244858 CA",
+   "merchant": "Hulu",
+   "category": "Subscriptions",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 103,
+   "date": "2026-08-15",
+   "posted": "2026-08-15",
+   "amount": -12.47,
+   "raw": "INTEREST CHARGE ON PURCHASES",
+   "merchant": "Interest Charge",
+   "category": "Other",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 104,
+   "date": "2026-08-15",
+   "posted": "2026-08-15",
+   "amount": -62.75,
+   "raw": "SHELL OIL 11732255",
+   "merchant": "Shell",
+   "category": "Transport",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 105,
+   "date": "2026-08-15",
+   "posted": "2026-08-17",
+   "amount": -35.63,
+   "raw": "DOORDASH*PITAPIT",
+   "merchant": "DoorDash",
+   "category": "Food Delivery",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 106,
+   "date": "2026-08-19",
+   "posted": "2026-08-20",
+   "amount": -11.99,
+   "raw": "DROPBOX*PLUS",
+   "merchant": "Dropbox",
+   "category": "Subscriptions",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 107,
+   "date": "2026-08-19",
+   "posted": "2026-08-20",
+   "amount": -7.94,
+   "raw": "SQ *RIVERSIDE ROAST",
+   "merchant": "Riverside Roasters",
+   "category": "Coffee",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 108,
+   "date": "2026-08-21",
+   "posted": "2026-08-21",
+   "amount": -153.47,
+   "raw": "ATM WITHDRAWAL 0042 MAIN ST",
+   "merchant": "ATM Withdrawal",
+   "category": "Transfers & Cash",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 109,
+   "date": "2026-08-21",
+   "posted": "2026-08-21",
+   "amount": -130.6,
+   "raw": "BAYSIDE POWER BILL PAY",
+   "merchant": "Bayside Power",
+   "category": "Utilities",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 110,
+   "date": "2026-08-21",
+   "posted": "2026-08-21",
+   "amount": -68.71,
+   "raw": "HILLTOP GROCERS #21",
+   "merchant": "Hilltop Grocers",
+   "category": "Groceries",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 111,
+   "date": "2026-08-22",
+   "posted": "2026-08-22",
+   "amount": -8.99,
+   "raw": "PARAMOUNT+ 888-274-5343",
+   "merchant": "Paramount+",
+   "category": "Subscriptions",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 112,
+   "date": "2026-08-23",
+   "posted": "2026-08-23",
+   "amount": -48.09,
+   "raw": "COPPER KETTLE",
+   "merchant": "Copper Kettle",
+   "category": "Restaurants",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 113,
+   "date": "2026-08-23",
+   "posted": "2026-08-23",
+   "amount": -75.9,
+   "raw": "HILLTOP GROCERS",
+   "merchant": "Hilltop Grocers",
+   "category": "Groceries",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 114,
+   "date": "2026-08-26",
+   "posted": "2026-08-27",
+   "amount": -5.09,
+   "raw": "SQ *RIVERSIDE ROAST",
+   "merchant": "Riverside Roasters",
+   "category": "Coffee",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 115,
+   "date": "2026-08-27",
+   "posted": "2026-08-27",
+   "amount": -23.06,
+   "raw": "Amazon.com*YE8P9B",
+   "merchant": "Amazon",
+   "category": "Shopping",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 116,
+   "date": "2026-08-27",
+   "posted": "2026-08-27",
+   "amount": -65.08,
+   "raw": "HILLTOP GROCERS",
+   "merchant": "Hilltop Grocers",
+   "category": "Groceries",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 117,
+   "date": "2026-08-28",
+   "posted": "2026-08-28",
+   "amount": 2640.0,
+   "raw": "HARBORVIEW HEALTH PAYROLL",
+   "merchant": "Harborview Health",
+   "category": "Income",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 118,
+   "date": "2026-08-28",
+   "posted": "2026-08-28",
+   "amount": -251.9,
+   "raw": "ONLINE TRANSFER TO SAV 000077020011",
+   "merchant": "Transfer to Savings",
+   "category": "Transfers & Cash",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 119,
+   "date": "2026-08-29",
+   "posted": "2026-08-29",
+   "amount": -704.88,
+   "raw": "NORTHWIND CARD ONLINE PMT",
+   "merchant": "Northwind Card Payment",
+   "category": "Transfers & Cash",
+   "account": "3318",
+   "internal_transfer": true
+  },
+  {
+   "id": 120,
+   "date": "2026-08-30",
+   "posted": "2026-08-30",
+   "amount": 704.88,
+   "raw": "PAYMENT - THANK YOU",
+   "merchant": "Card Payment",
+   "category": "Transfers & Cash",
+   "account": "4417",
+   "internal_transfer": true
+  },
+  {
+   "id": 121,
+   "date": "2026-08-30",
+   "posted": "2026-08-31",
+   "amount": -54.05,
+   "raw": "DOORDASH*NOODLEBOX",
+   "merchant": "DoorDash",
+   "category": "Food Delivery",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 122,
+   "date": "2026-09-01",
+   "posted": "2026-09-02",
+   "amount": -26.29,
+   "raw": "DOORDASH*NOODLEBOX",
+   "merchant": "DoorDash",
+   "category": "Food Delivery",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 123,
+   "date": "2026-09-02",
+   "posted": "2026-09-02",
+   "amount": -129.0,
+   "raw": "BRIGHTLINE ELECTRONICS",
+   "merchant": "Brightline Electronics",
+   "category": "Shopping",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 124,
+   "date": "2026-09-02",
+   "posted": "2026-09-03",
+   "amount": -4.23,
+   "raw": "SQ *RIVERSIDE ROAST",
+   "merchant": "Riverside Roasters",
+   "category": "Coffee",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 125,
+   "date": "2026-09-03",
+   "posted": "2026-09-03",
+   "amount": -45.0,
+   "raw": "PEAKFIT GYM ACH DEBIT",
+   "merchant": "PeakFit Gym",
+   "category": "Health & Fitness",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 126,
+   "date": "2026-09-03",
+   "posted": "2026-09-03",
+   "amount": -129.0,
+   "raw": "BRIGHTLINE ELECTRONICS",
+   "merchant": "Brightline Electronics",
+   "category": "Shopping",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 127,
+   "date": "2026-09-05",
+   "posted": "2026-09-05",
+   "amount": -11.99,
+   "raw": "DROPBOX PLUS 1-855-237-6726",
+   "merchant": "Dropbox",
+   "category": "Subscriptions",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 128,
+   "date": "2026-09-05",
+   "posted": "2026-09-07",
+   "amount": -104.38,
+   "raw": "TARGET 99277964",
+   "merchant": "Target",
+   "category": "Shopping",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 129,
+   "date": "2026-09-06",
+   "posted": "2026-09-06",
+   "amount": -53.84,
+   "raw": "COPPER KETTLE",
+   "merchant": "Copper Kettle",
+   "category": "Restaurants",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 130,
+   "date": "2026-09-07",
+   "posted": "2026-09-07",
+   "amount": -121.54,
+   "raw": "ATM WITHDRAWAL 0042 MAIN ST",
+   "merchant": "ATM Withdrawal",
+   "category": "Transfers & Cash",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 131,
+   "date": "2026-09-07",
+   "posted": "2026-09-07",
+   "amount": -245.48,
+   "raw": "SUMMIT BANK MC AUTOPAY",
+   "merchant": "Summit Card Payment",
+   "category": "Transfers & Cash",
+   "account": "3318",
+   "internal_transfer": true
+  },
+  {
+   "id": 132,
+   "date": "2026-09-08",
+   "posted": "2026-09-09",
+   "amount": 245.48,
+   "raw": "AUTOPAY PAYMENT RECEIVED",
+   "merchant": "Card Payment",
+   "category": "Transfers & Cash",
+   "account": "8820",
+   "internal_transfer": true
+  },
+  {
+   "id": 133,
+   "date": "2026-09-08",
+   "posted": "2026-09-09",
+   "amount": -99.51,
+   "raw": "TARGET 14616252",
+   "merchant": "Target",
+   "category": "Shopping",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 134,
+   "date": "2026-09-09",
+   "posted": "2026-09-09",
+   "amount": -121.77,
+   "raw": "ATM WITHDRAWAL 0042 MAIN ST",
+   "merchant": "ATM Withdrawal",
+   "category": "Transfers & Cash",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 135,
+   "date": "2026-09-09",
+   "posted": "2026-09-10",
+   "amount": -12.99,
+   "raw": "DUOLINGO*SUBSCRIPTION",
+   "merchant": "Duolingo",
+   "category": "Subscriptions",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 136,
+   "date": "2026-09-09",
+   "posted": "2026-09-10",
+   "amount": -4.75,
+   "raw": "RIVERSIDE ROASTERS",
+   "merchant": "Riverside Roasters",
+   "category": "Coffee",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 137,
+   "date": "2026-09-11",
+   "posted": "2026-09-11",
+   "amount": 2640.0,
+   "raw": "HARBORVIEW HEALTH PAYROLL",
+   "merchant": "Harborview Health",
+   "category": "Income",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 138,
+   "date": "2026-09-11",
+   "posted": "2026-09-11",
+   "amount": -36.56,
+   "raw": "AMZN Mktp US*G9JYYSLX",
+   "merchant": "Amazon",
+   "category": "Shopping",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 139,
+   "date": "2026-09-14",
+   "posted": "2026-09-15",
+   "amount": -17.99,
+   "raw": "HULU 877-8244858 CA",
+   "merchant": "Hulu",
+   "category": "Subscriptions",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 140,
+   "date": "2026-09-15",
+   "posted": "2026-09-15",
+   "amount": -131.31,
+   "raw": "ATM WITHDRAWAL 0042 MAIN ST",
+   "merchant": "ATM Withdrawal",
+   "category": "Transfers & Cash",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 141,
+   "date": "2026-09-16",
+   "posted": "2026-09-16",
+   "amount": -115.39,
+   "raw": "AMZN Mktp US*WXQ56TIR",
+   "merchant": "Amazon",
+   "category": "Shopping",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 142,
+   "date": "2026-09-16",
+   "posted": "2026-09-16",
+   "amount": -96.66,
+   "raw": "HILLTOP GROCERS #21",
+   "merchant": "Hilltop Grocers",
+   "category": "Groceries",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 143,
+   "date": "2026-09-16",
+   "posted": "2026-09-17",
+   "amount": -5.41,
+   "raw": "SQ *RIVERSIDE ROAST",
+   "merchant": "Riverside Roasters",
+   "category": "Coffee",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 144,
+   "date": "2026-09-17",
+   "posted": "2026-09-17",
+   "amount": -35.64,
+   "raw": "AMZN Mktp US*JFKX8HWD",
+   "merchant": "Amazon",
+   "category": "Shopping",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 145,
+   "date": "2026-09-19",
+   "posted": "2026-09-21",
+   "amount": -11.99,
+   "raw": "DROPBOX*PLUS",
+   "merchant": "Dropbox",
+   "category": "Subscriptions",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 146,
+   "date": "2026-09-20",
+   "posted": "2026-09-20",
+   "amount": 45.67,
+   "raw": "AMAZON.COM REFUND",
+   "merchant": "Amazon",
+   "category": "Shopping",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 147,
+   "date": "2026-09-20",
+   "posted": "2026-09-21",
+   "amount": -10.56,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 148,
+   "date": "2026-09-21",
+   "posted": "2026-09-21",
+   "amount": -67.25,
+   "raw": "BAYSIDE POWER AUTOPAY",
+   "merchant": "Bayside Power",
+   "category": "Utilities",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 149,
+   "date": "2026-09-21",
+   "posted": "2026-09-22",
+   "amount": -96.07,
+   "raw": "TARGET 78934635",
+   "merchant": "Target",
+   "category": "Shopping",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 150,
+   "date": "2026-09-22",
+   "posted": "2026-09-22",
+   "amount": -8.99,
+   "raw": "PARAMOUNT+ 888-274-5343",
+   "merchant": "Paramount+",
+   "category": "Subscriptions",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 151,
+   "date": "2026-09-22",
+   "posted": "2026-09-23",
+   "amount": -18.99,
+   "raw": "DOORDASH*PITAPIT",
+   "merchant": "DoorDash",
+   "category": "Food Delivery",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 152,
+   "date": "2026-09-23",
+   "posted": "2026-09-24",
+   "amount": -4.8,
+   "raw": "SQ *RIVERSIDE ROAST",
+   "merchant": "Riverside Roasters",
+   "category": "Coffee",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 153,
+   "date": "2026-09-25",
+   "posted": "2026-09-25",
+   "amount": 2640.0,
+   "raw": "HARBORVIEW HEALTH PAYROLL",
+   "merchant": "Harborview Health",
+   "category": "Income",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 154,
+   "date": "2026-09-27",
+   "posted": "2026-09-27",
+   "amount": -49.0,
+   "raw": "Amazon.com*BRG890",
+   "merchant": "Amazon",
+   "category": "Shopping",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 155,
+   "date": "2026-09-27",
+   "posted": "2026-09-27",
+   "amount": -59.49,
+   "raw": "COPPER KETTLE",
+   "merchant": "Copper Kettle",
+   "category": "Restaurants",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 156,
+   "date": "2026-09-28",
+   "posted": "2026-09-28",
+   "amount": -172.39,
+   "raw": "ONLINE TRANSFER TO SAV 000077020011",
+   "merchant": "Transfer to Savings",
+   "category": "Transfers & Cash",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 157,
+   "date": "2026-09-28",
+   "posted": "2026-09-28",
+   "amount": -59.99,
+   "raw": "HILLTOP GROCERS",
+   "merchant": "Hilltop Grocers",
+   "category": "Groceries",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 158,
+   "date": "2026-09-29",
+   "posted": "2026-09-29",
+   "amount": -650.22,
+   "raw": "NORTHWIND CARD ONLINE PMT",
+   "merchant": "Northwind Card Payment",
+   "category": "Transfers & Cash",
+   "account": "3318",
+   "internal_transfer": true
+  },
+  {
+   "id": 159,
+   "date": "2026-09-30",
+   "posted": "2026-09-30",
+   "amount": 650.22,
+   "raw": "PAYMENT - THANK YOU",
+   "merchant": "Card Payment",
+   "category": "Transfers & Cash",
+   "account": "4417",
+   "internal_transfer": true
+  },
+  {
+   "id": 160,
+   "date": "2026-09-30",
+   "posted": "2026-10-01",
+   "amount": -6.9,
+   "raw": "SQ *RIVERSIDE ROAST",
+   "merchant": "Riverside Roasters",
+   "category": "Coffee",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 161,
+   "date": "2026-10-03",
+   "posted": "2026-10-03",
+   "amount": -49.0,
+   "raw": "PEAKFIT GYM ACH DEBIT",
+   "merchant": "PeakFit Gym",
+   "category": "Health & Fitness",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 162,
+   "date": "2026-10-05",
+   "posted": "2026-10-05",
+   "amount": -11.99,
+   "raw": "DROPBOX*PLUS",
+   "merchant": "Dropbox",
+   "category": "Subscriptions",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 163,
+   "date": "2026-10-07",
+   "posted": "2026-10-07",
+   "amount": -417.96,
+   "raw": "SUMMIT BANK MC AUTOPAY",
+   "merchant": "Summit Card Payment",
+   "category": "Transfers & Cash",
+   "account": "3318",
+   "internal_transfer": true
+  },
+  {
+   "id": 164,
+   "date": "2026-10-07",
+   "posted": "2026-10-07",
+   "amount": -46.52,
+   "raw": "HILLTOP GROCERS",
+   "merchant": "Hilltop Grocers",
+   "category": "Groceries",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 165,
+   "date": "2026-10-07",
+   "posted": "2026-10-08",
+   "amount": -8.13,
+   "raw": "RIVERSIDE ROASTERS",
+   "merchant": "Riverside Roasters",
+   "category": "Coffee",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 166,
+   "date": "2026-10-07",
+   "posted": "2026-10-08",
+   "amount": -10.97,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 167,
+   "date": "2026-10-08",
+   "posted": "2026-10-09",
+   "amount": 417.96,
+   "raw": "AUTOPAY PAYMENT RECEIVED",
+   "merchant": "Card Payment",
+   "category": "Transfers & Cash",
+   "account": "8820",
+   "internal_transfer": true
+  },
+  {
+   "id": 168,
+   "date": "2026-10-09",
+   "posted": "2026-10-09",
+   "amount": 2640.0,
+   "raw": "HARBORVIEW HEALTH PAYROLL",
+   "merchant": "Harborview Health",
+   "category": "Income",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 169,
+   "date": "2026-10-09",
+   "posted": "2026-10-12",
+   "amount": -12.99,
+   "raw": "DUOLINGO PLUS",
+   "merchant": "Duolingo",
+   "category": "Subscriptions",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 170,
+   "date": "2026-10-09",
+   "posted": "2026-10-12",
+   "amount": -31.59,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 171,
+   "date": "2026-10-10",
+   "posted": "2026-10-10",
+   "amount": -106.43,
+   "raw": "HILLTOP GROCERS",
+   "merchant": "Hilltop Grocers",
+   "category": "Groceries",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 172,
+   "date": "2026-10-14",
+   "posted": "2026-10-14",
+   "amount": -81.9,
+   "raw": "HILLTOP GROCERS #21",
+   "merchant": "Hilltop Grocers",
+   "category": "Groceries",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 173,
+   "date": "2026-10-14",
+   "posted": "2026-10-15",
+   "amount": -17.99,
+   "raw": "HULU *MONTHLY",
+   "merchant": "Hulu",
+   "category": "Subscriptions",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 174,
+   "date": "2026-10-14",
+   "posted": "2026-10-15",
+   "amount": -5.22,
+   "raw": "RIVERSIDE ROASTERS",
+   "merchant": "Riverside Roasters",
+   "category": "Coffee",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 175,
+   "date": "2026-10-14",
+   "posted": "2026-10-15",
+   "amount": -29.7,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 176,
+   "date": "2026-10-15",
+   "posted": "2026-10-16",
+   "amount": -21.03,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 177,
+   "date": "2026-10-17",
+   "posted": "2026-10-19",
+   "amount": -19.45,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 178,
+   "date": "2026-10-18",
+   "posted": "2026-10-19",
+   "amount": -13.1,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 179,
+   "date": "2026-10-19",
+   "posted": "2026-10-20",
+   "amount": -11.99,
+   "raw": "DROPBOX PLUS 1-855-237-6726",
+   "merchant": "Dropbox",
+   "category": "Subscriptions",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 180,
+   "date": "2026-10-21",
+   "posted": "2026-10-21",
+   "amount": -74.33,
+   "raw": "BAYSIDE POWER AUTOPAY",
+   "merchant": "Bayside Power",
+   "category": "Utilities",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 181,
+   "date": "2026-10-21",
+   "posted": "2026-10-22",
+   "amount": -5.9,
+   "raw": "RIVERSIDE ROASTERS",
+   "merchant": "Riverside Roasters",
+   "category": "Coffee",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 182,
+   "date": "2026-10-22",
+   "posted": "2026-10-22",
+   "amount": -96.33,
+   "raw": "AMZN Mktp US*6XJI4MI5",
+   "merchant": "Amazon",
+   "category": "Shopping",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 183,
+   "date": "2026-10-22",
+   "posted": "2026-10-22",
+   "amount": -8.99,
+   "raw": "PARAMOUNT+ 888-274-5343",
+   "merchant": "Paramount+",
+   "category": "Subscriptions",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 184,
+   "date": "2026-10-23",
+   "posted": "2026-10-23",
+   "amount": 2640.0,
+   "raw": "HARBORVIEW HEALTH PAYROLL",
+   "merchant": "Harborview Health",
+   "category": "Income",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 185,
+   "date": "2026-10-24",
+   "posted": "2026-10-24",
+   "amount": -62.95,
+   "raw": "HILLTOP GROCERS #21",
+   "merchant": "Hilltop Grocers",
+   "category": "Groceries",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 186,
+   "date": "2026-10-26",
+   "posted": "2026-10-26",
+   "amount": -106.79,
+   "raw": "HILLTOP GROCERS",
+   "merchant": "Hilltop Grocers",
+   "category": "Groceries",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 187,
+   "date": "2026-10-26",
+   "posted": "2026-10-27",
+   "amount": -25.73,
+   "raw": "DOORDASH*SUSHIGO",
+   "merchant": "DoorDash",
+   "category": "Food Delivery",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 188,
+   "date": "2026-10-28",
+   "posted": "2026-10-28",
+   "amount": -178.25,
+   "raw": "ONLINE TRANSFER TO SAV 000077020011",
+   "merchant": "Transfer to Savings",
+   "category": "Transfers & Cash",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 189,
+   "date": "2026-10-28",
+   "posted": "2026-10-29",
+   "amount": -32.67,
+   "raw": "DOORDASH*PITAPIT",
+   "merchant": "DoorDash",
+   "category": "Food Delivery",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 190,
+   "date": "2026-10-28",
+   "posted": "2026-10-29",
+   "amount": -4.44,
+   "raw": "SQ *RIVERSIDE ROAST",
+   "merchant": "Riverside Roasters",
+   "category": "Coffee",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 191,
+   "date": "2026-10-29",
+   "posted": "2026-10-29",
+   "amount": -626.33,
+   "raw": "NORTHWIND CARD ONLINE PMT",
+   "merchant": "Northwind Card Payment",
+   "category": "Transfers & Cash",
+   "account": "3318",
+   "internal_transfer": true
+  },
+  {
+   "id": 192,
+   "date": "2026-10-29",
+   "posted": "2026-10-29",
+   "amount": -46.11,
+   "raw": "SHELL OIL 53631652",
+   "merchant": "Shell",
+   "category": "Transport",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 193,
+   "date": "2026-10-29",
+   "posted": "2026-10-30",
+   "amount": -47.14,
+   "raw": "DOORDASH*PITAPIT",
+   "merchant": "DoorDash",
+   "category": "Food Delivery",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 194,
+   "date": "2026-10-30",
+   "posted": "2026-10-30",
+   "amount": 626.33,
+   "raw": "PAYMENT - THANK YOU",
+   "merchant": "Card Payment",
+   "category": "Transfers & Cash",
+   "account": "4417",
+   "internal_transfer": true
+  },
+  {
+   "id": 195,
+   "date": "2026-10-30",
+   "posted": "2026-11-02",
+   "amount": -48.14,
+   "raw": "DOORDASH*SUSHIGO",
+   "merchant": "DoorDash",
+   "category": "Food Delivery",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 196,
+   "date": "2026-11-03",
+   "posted": "2026-11-03",
+   "amount": -49.0,
+   "raw": "PEAKFIT GYM ACH DEBIT",
+   "merchant": "PeakFit Gym",
+   "category": "Health & Fitness",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 197,
+   "date": "2026-11-04",
+   "posted": "2026-11-05",
+   "amount": -6.7,
+   "raw": "RIVERSIDE ROASTERS",
+   "merchant": "Riverside Roasters",
+   "category": "Coffee",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 198,
+   "date": "2026-11-05",
+   "posted": "2026-11-05",
+   "amount": -157.81,
+   "raw": "ATM WITHDRAWAL 0042 MAIN ST",
+   "merchant": "ATM Withdrawal",
+   "category": "Transfers & Cash",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 199,
+   "date": "2026-11-05",
+   "posted": "2026-11-05",
+   "amount": -11.99,
+   "raw": "DROPBOX PLUS 1-855-237-6726",
+   "merchant": "Dropbox",
+   "category": "Subscriptions",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 200,
+   "date": "2026-11-06",
+   "posted": "2026-11-06",
+   "amount": 2640.0,
+   "raw": "HARBORVIEW HEALTH PAYROLL",
+   "merchant": "Harborview Health",
+   "category": "Income",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 201,
+   "date": "2026-11-07",
+   "posted": "2026-11-07",
+   "amount": -304.94,
+   "raw": "SUMMIT BANK MC AUTOPAY",
+   "merchant": "Summit Card Payment",
+   "category": "Transfers & Cash",
+   "account": "3318",
+   "internal_transfer": true
+  },
+  {
+   "id": 202,
+   "date": "2026-11-08",
+   "posted": "2026-11-09",
+   "amount": 304.94,
+   "raw": "AUTOPAY PAYMENT RECEIVED",
+   "merchant": "Card Payment",
+   "category": "Transfers & Cash",
+   "account": "8820",
+   "internal_transfer": true
+  },
+  {
+   "id": 203,
+   "date": "2026-11-09",
+   "posted": "2026-11-10",
+   "amount": -30.16,
+   "raw": "DOORDASH*SUSHIGO",
+   "merchant": "DoorDash",
+   "category": "Food Delivery",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 204,
+   "date": "2026-11-09",
+   "posted": "2026-11-10",
+   "amount": -12.99,
+   "raw": "DUOLINGO PLUS",
+   "merchant": "Duolingo",
+   "category": "Subscriptions",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 205,
+   "date": "2026-11-10",
+   "posted": "2026-11-10",
+   "amount": -67.52,
+   "raw": "SHELL OIL 11179430",
+   "merchant": "Shell",
+   "category": "Transport",
+   "account": "4417",
+   "internal_transfer": false
+  },
+  {
+   "id": 206,
+   "date": "2026-11-11",
+   "posted": "2026-11-12",
+   "amount": -5.63,
+   "raw": "SQ *RIVERSIDE ROAST",
+   "merchant": "Riverside Roasters",
+   "category": "Coffee",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 207,
+   "date": "2026-11-14",
+   "posted": "2026-11-16",
+   "amount": -19.63,
+   "raw": "DOORDASH*NOODLEBOX",
+   "merchant": "DoorDash",
+   "category": "Food Delivery",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 208,
+   "date": "2026-11-14",
+   "posted": "2026-11-16",
+   "amount": -17.99,
+   "raw": "HULU 877-8244858 CA",
+   "merchant": "Hulu",
+   "category": "Subscriptions",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 209,
+   "date": "2026-11-15",
+   "posted": "2026-11-16",
+   "amount": -9.34,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 210,
+   "date": "2026-11-17",
+   "posted": "2026-11-18",
+   "amount": -26.75,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 211,
+   "date": "2026-11-18",
+   "posted": "2026-11-19",
+   "amount": -6.4,
+   "raw": "SQ *RIVERSIDE ROAST",
+   "merchant": "Riverside Roasters",
+   "category": "Coffee",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 212,
+   "date": "2026-11-19",
+   "posted": "2026-11-20",
+   "amount": -11.99,
+   "raw": "DROPBOX PLUS 1-855-237-6726",
+   "merchant": "Dropbox",
+   "category": "Subscriptions",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 213,
+   "date": "2026-11-20",
+   "posted": "2026-11-20",
+   "amount": 2640.0,
+   "raw": "HARBORVIEW HEALTH PAYROLL",
+   "merchant": "Harborview Health",
+   "category": "Income",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 214,
+   "date": "2026-11-20",
+   "posted": "2026-11-23",
+   "amount": -56.12,
+   "raw": "DOORDASH*NOODLEBOX",
+   "merchant": "DoorDash",
+   "category": "Food Delivery",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 215,
+   "date": "2026-11-21",
+   "posted": "2026-11-21",
+   "amount": -75.25,
+   "raw": "BAYSIDE POWER AUTOPAY",
+   "merchant": "Bayside Power",
+   "category": "Utilities",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 216,
+   "date": "2026-11-25",
+   "posted": "2026-11-26",
+   "amount": -6.33,
+   "raw": "SQ *RIVERSIDE ROAST",
+   "merchant": "Riverside Roasters",
+   "category": "Coffee",
+   "account": "8820",
+   "internal_transfer": false
+  },
+  {
+   "id": 217,
+   "date": "2026-11-28",
+   "posted": "2026-11-28",
+   "amount": -378.61,
+   "raw": "ONLINE TRANSFER TO SAV 000077020011",
+   "merchant": "Transfer to Savings",
+   "category": "Transfers & Cash",
+   "account": "3318",
+   "internal_transfer": false
+  },
+  {
+   "id": 218,
+   "date": "2026-11-29",
+   "posted": "2026-11-29",
+   "amount": -400.68,
+   "raw": "NORTHWIND CARD ONLINE PMT",
+   "merchant": "Northwind Card Payment",
+   "category": "Transfers & Cash",
+   "account": "3318",
+   "internal_transfer": false
+  }
+ ],
+ "merchant_map": {
+  "HILLTOP GROCERS": "Hilltop Grocers",
+  "CBS INTERACTIVE PARAMOUNT+": "Paramount+",
+  "HILLTOP GROCERS #21": "Hilltop Grocers",
+  "COPPER KETTLE": "Copper Kettle",
+  "SHELL OIL 53255059": "Shell",
+  "PAYMENT - THANK YOU": "Card Payment",
+  "PEAKFIT GYM MEMBERSHIP": "PeakFit Gym",
+  "RIVERSIDE ROASTERS": "Riverside Roasters",
+  "HARBORVIEW HEALTH PAYROLL": "Harborview Health",
+  "DROPBOX PLUS 1-855-237-6726": "Dropbox",
+  "SHELL OIL 83800550": "Shell",
+  "UBER *TRIP HELP.UBER.COM": "Uber",
+  "AMZN Mktp US*ZMUP1QI5": "Amazon",
+  "SUMMIT BANK MC AUTOPAY": "Summit Card Payment",
+  "AUTOPAY PAYMENT RECEIVED": "Card Payment",
+  "HULU 877-8244858 CA": "Hulu",
+  "TST* COPPER KETTLE": "Copper Kettle",
+  "AMZN Mktp US*T62DURDM": "Amazon",
+  "DOORDASH*NOODLEBOX": "DoorDash",
+  "SQ *RIVERSIDE ROAST": "Riverside Roasters",
+  "DROPBOX*PLUS": "Dropbox",
+  "DOORDASH*SUSHIGO": "DoorDash",
+  "ATM WITHDRAWAL 0042 MAIN ST": "ATM Withdrawal",
+  "BAYSIDE POWER BILL PAY": "Bayside Power",
+  "PARAMOUNT+ 888-274-5343": "Paramount+",
+  "ONLINE TRANSFER TO SAV 000077020011": "Transfer to Savings",
+  "NORTHWIND CARD ONLINE PMT": "Northwind Card Payment",
+  "UBER *TRIP": "Uber",
+  "DUOLINGO TRIAL": "Duolingo",
+  "PEAKFIT GYM ACH DEBIT": "PeakFit Gym",
+  "DOORDASH*PITAPIT": "DoorDash",
+  "AMZN Mktp US*7UL3IA7P": "Amazon",
+  "Amazon.com*Z6IW3V": "Amazon",
+  "TARGET 50863697": "Target",
+  "DUOLINGO PLUS": "Duolingo",
+  "Amazon.com*F9LG93": "Amazon",
+  "HULU *MONTHLY": "Hulu",
+  "BAYSIDE POWER AUTOPAY": "Bayside Power",
+  "SHELL OIL 93586643": "Shell",
+  "AMZN Mktp US*Q1OZF2TJ": "Amazon",
+  "DUOLINGO*SUBSCRIPTION": "Duolingo",
+  "LATE FEE": "Late Fee",
+  "INTEREST CHARGE ON PURCHASES": "Interest Charge",
+  "SHELL OIL 11732255": "Shell",
+  "Amazon.com*YE8P9B": "Amazon",
+  "BRIGHTLINE ELECTRONICS": "Brightline Electronics",
+  "TARGET 99277964": "Target",
+  "TARGET 14616252": "Target",
+  "AMZN Mktp US*G9JYYSLX": "Amazon",
+  "AMZN Mktp US*WXQ56TIR": "Amazon",
+  "AMZN Mktp US*JFKX8HWD": "Amazon",
+  "AMAZON.COM REFUND": "Amazon",
+  "TARGET 78934635": "Target",
+  "Amazon.com*BRG890": "Amazon",
+  "AMZN Mktp US*6XJI4MI5": "Amazon",
+  "SHELL OIL 53631652": "Shell",
+  "SHELL OIL 11179430": "Shell"
+ },
+ "categories": {
+  "Hilltop Grocers": "Groceries",
+  "Paramount+": "Subscriptions",
+  "Copper Kettle": "Restaurants",
+  "Shell": "Transport",
+  "Card Payment": "Transfers & Cash",
+  "PeakFit Gym": "Health & Fitness",
+  "Riverside Roasters": "Coffee",
+  "Harborview Health": "Income",
+  "Dropbox": "Subscriptions",
+  "Uber": "Transport",
+  "Amazon": "Shopping",
+  "Summit Card Payment": "Transfers & Cash",
+  "Hulu": "Subscriptions",
+  "DoorDash": "Food Delivery",
+  "ATM Withdrawal": "Transfers & Cash",
+  "Bayside Power": "Utilities",
+  "Transfer to Savings": "Transfers & Cash",
+  "Northwind Card Payment": "Transfers & Cash",
+  "Duolingo": "Subscriptions",
+  "Target": "Shopping",
+  "Late Fee": "Other",
+  "Interest Charge": "Other",
+  "Brightline Electronics": "Shopping"
+ },
+ "subscriptions": [
+  {
+   "merchant": "PeakFit Gym",
+   "period": "monthly",
+   "amount": 49.0,
+   "ids": [
+    8,
+    46,
+    85,
+    125,
+    161,
+    196
+   ]
+  },
+  {
+   "merchant": "Paramount+",
+   "period": "monthly",
+   "amount": 8.99,
+   "ids": [
+    2,
+    36,
+    72,
+    111,
+    150,
+    183
+   ]
+  },
+  {
+   "merchant": "Duolingo",
+   "period": "monthly",
+   "amount": 12.99,
+   "ids": [
+    60,
+    95,
+    135,
+    169,
+    204
+   ]
+  },
+  {
+   "merchant": "Hulu",
+   "period": "monthly",
+   "amount": 17.99,
+   "ids": [
+    20,
+    64,
+    102,
+    139,
+    173,
+    208
+   ]
+  },
+  {
+   "merchant": "Dropbox",
+   "period": "monthly",
+   "amount": 11.99,
+   "ids": [
+    12,
+    48,
+    87,
+    127,
+    162,
+    199
+   ]
+  },
+  {
+   "merchant": "Dropbox",
+   "period": "monthly",
+   "amount": 11.99,
+   "ids": [
+    29,
+    69,
+    106,
+    145,
+    179,
+    212
+   ]
+  }
+ ],
+ "price_increases": [
+  {
+   "merchant": "PeakFit Gym",
+   "old_amount": 45.0,
+   "new_amount": 49.0,
+   "ids": [
+    8,
+    46,
+    85,
+    125,
+    161,
+    196
+   ]
+  },
+  {
+   "merchant": "Paramount+",
+   "old_amount": 7.99,
+   "new_amount": 8.99,
+   "ids": [
+    2,
+    36,
+    72,
+    111,
+    150,
+    183
+   ]
+  }
+ ],
+ "duplicates": [
+  {
+   "merchant": "Brightline Electronics",
+   "amount": 129.0,
+   "ids": [
+    123,
+    126
+   ]
+  }
+ ],
+ "trials": [
+  {
+   "merchant": "Duolingo",
+   "trial_amount": 1.0,
+   "paid_amount": 12.99,
+   "ids": [
+    44,
+    60,
+    95,
+    135,
+    169,
+    204
+   ]
+  }
+ ],
+ "paid_twice": [
+  {
+   "merchant": "Dropbox",
+   "amount": 11.99,
+   "ids": [
+    12,
+    48,
+    87,
+    127,
+    162,
+    199,
+    29,
+    69,
+    106,
+    145,
+    179,
+    212
+   ]
+  }
+ ],
+ "internal_transfers": [
+  {
+   "amount": 869.19,
+   "ids": [
+    40,
+    41
+   ]
+  },
+  {
+   "amount": 965.7,
+   "ids": [
+    80,
+    82
+   ]
+  },
+  {
+   "amount": 704.88,
+   "ids": [
+    119,
+    120
+   ]
+  },
+  {
+   "amount": 650.22,
+   "ids": [
+    158,
+    159
+   ]
+  },
+  {
+   "amount": 626.33,
+   "ids": [
+    191,
+    194
+   ]
+  },
+  {
+   "amount": 286.4,
+   "ids": [
+    18,
+    19
+   ]
+  },
+  {
+   "amount": 217.58,
+   "ids": [
+    52,
+    56
+   ]
+  },
+  {
+   "amount": 443.68,
+   "ids": [
+    89,
+    92
+   ]
+  },
+  {
+   "amount": 245.48,
+   "ids": [
+    131,
+    132
+   ]
+  },
+  {
+   "amount": 417.96,
+   "ids": [
+    163,
+    167
+   ]
+  },
+  {
+   "amount": 304.94,
+   "ids": [
+    201,
+    202
+   ]
+  }
+ ],
+ "decoys": [
+  {
+   "merchant": "Harborview Health",
+   "why": "salary deposits (money in)"
+  },
+  {
+   "merchant": "Bayside Power",
+   "why": "monthly utility bill, amounts vary"
+  },
+  {
+   "merchant": "Transfer to Savings",
+   "why": "monthly transfer to a savings account that was not uploaded, amounts vary"
+  },
+  {
+   "merchant": "Hilltop Grocers",
+   "why": "irregular groceries"
+  },
+  {
+   "merchant": "Riverside Roasters",
+   "why": "weekly coffee, amounts vary"
+  },
+  {
+   "merchant": "Northwind Card Payment",
+   "why": "card payments from checking: internal transfers, not spending"
+  },
+  {
+   "merchant": "Summit Card Payment",
+   "why": "card payments from checking: internal transfers, not spending"
+  }
+ ]
+}

@@ -1,0 +1,2684 @@
+{
+ "statement": "statement_a",
+ "bank": "Lakeside Demo Bank (fictional)",
+ "format": "A",
+ "n_rows": 301,
+ "transactions": [
+  {
+   "id": 1,
+   "date": "2026-11-28",
+   "amount": -5.08,
+   "raw": "SQ *BLUE HERON COFFEE",
+   "merchant": "Blue Heron Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 2,
+   "date": "2026-11-28",
+   "amount": -26.76,
+   "raw": "GreenLeaf Market 0457",
+   "merchant": "GreenLeaf Market",
+   "category": "Groceries"
+  },
+  {
+   "id": 3,
+   "date": "2026-11-28",
+   "amount": -41.62,
+   "raw": "DOORDASH*SUSHIZEN",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 4,
+   "date": "2026-11-28",
+   "amount": -34.52,
+   "raw": "CORNER BASKET #12",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 5,
+   "date": "2026-11-25",
+   "amount": -462.38,
+   "raw": "ONLINE TRANSFER TO SAV ACCT 004512339876",
+   "merchant": "Transfer to Savings",
+   "category": "Transfers & Cash"
+  },
+  {
+   "id": 6,
+   "date": "2026-11-25",
+   "amount": -43.57,
+   "raw": "GRUBHUB*SUSHIZEN",
+   "merchant": "Grubhub",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 7,
+   "date": "2026-11-25",
+   "amount": -28.02,
+   "raw": "DOORDASH*BURGERJOINT",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 8,
+   "date": "2026-11-23",
+   "amount": -70.88,
+   "raw": "TST* LUNA TAQUERIA",
+   "merchant": "Luna Taqueria",
+   "category": "Restaurants"
+  },
+  {
+   "id": 9,
+   "date": "2026-11-22",
+   "amount": -10.99,
+   "raw": "APPLE.COM/BILL 866-712-7753 CA",
+   "merchant": "Apple",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 10,
+   "date": "2026-11-21",
+   "amount": -31.51,
+   "raw": "UBER EATS",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 11,
+   "date": "2026-11-21",
+   "amount": -90.99,
+   "raw": "CORNER BASKET #12",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 12,
+   "date": "2026-11-21",
+   "amount": -9.66,
+   "raw": "BLUE HERON COFFEE",
+   "merchant": "Blue Heron Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 13,
+   "date": "2026-11-20",
+   "amount": -21.06,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 14,
+   "date": "2026-11-20",
+   "amount": -113.57,
+   "raw": "CORNER BASKET GROCERY",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 15,
+   "date": "2026-11-20",
+   "amount": -75.0,
+   "raw": "CITY POWER & LIGHT AUTOPAY",
+   "merchant": "City Power & Light",
+   "category": "Utilities"
+  },
+  {
+   "id": 16,
+   "date": "2026-11-20",
+   "amount": 2450.0,
+   "raw": "ACME DEMO CO PAYROLL DIR DEP",
+   "merchant": "Acme Demo Co",
+   "category": "Income"
+  },
+  {
+   "id": 17,
+   "date": "2026-11-19",
+   "amount": -149.55,
+   "raw": "CORNER BASKET GROCERY",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 18,
+   "date": "2026-11-18",
+   "amount": -2.99,
+   "raw": "APPLE.COM/BILL ITUNES.COM",
+   "merchant": "Apple",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 19,
+   "date": "2026-11-16",
+   "amount": -29.75,
+   "raw": "AMZN Mktp US*4VG8898E",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 20,
+   "date": "2026-11-14",
+   "amount": -8.35,
+   "raw": "SQ *BLUE HERON COFFEE",
+   "merchant": "Blue Heron Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 21,
+   "date": "2026-11-14",
+   "amount": -57.24,
+   "raw": "DOORDASH*BURGERJOINT",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 22,
+   "date": "2026-11-13",
+   "amount": -42.63,
+   "raw": "SHELL OIL 75605315",
+   "merchant": "Shell",
+   "category": "Transport"
+  },
+  {
+   "id": 23,
+   "date": "2026-11-13",
+   "amount": -83.78,
+   "raw": "LUNA TAQUERIA",
+   "merchant": "Luna Taqueria",
+   "category": "Restaurants"
+  },
+  {
+   "id": 24,
+   "date": "2026-11-12",
+   "amount": -44.07,
+   "raw": "UBER *EATS PENDING",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 25,
+   "date": "2026-11-12",
+   "amount": -12.99,
+   "raw": "Spotify P2F3A9C1D",
+   "merchant": "Spotify",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 26,
+   "date": "2026-11-10",
+   "amount": -17.44,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 27,
+   "date": "2026-11-10",
+   "amount": -49.92,
+   "raw": "LUNA TAQUERIA",
+   "merchant": "Luna Taqueria",
+   "category": "Restaurants"
+  },
+  {
+   "id": 28,
+   "date": "2026-11-10",
+   "amount": -12.99,
+   "raw": "HEADSPACE*SUBSCRIPTION",
+   "merchant": "Headspace",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 29,
+   "date": "2026-11-09",
+   "amount": -31.83,
+   "raw": "UBER EATS",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 30,
+   "date": "2026-11-08",
+   "amount": -44.88,
+   "raw": "UBER *EATS HELP.UBER.COM",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 31,
+   "date": "2026-11-08",
+   "amount": -41.31,
+   "raw": "GreenLeaf Market 0457",
+   "merchant": "GreenLeaf Market",
+   "category": "Groceries"
+  },
+  {
+   "id": 32,
+   "date": "2026-11-08",
+   "amount": -111.28,
+   "raw": "CORNER BASKET GROCERY",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 33,
+   "date": "2026-11-08",
+   "amount": -22.1,
+   "raw": "AMZN Mktp US*4M5MPO6L",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 34,
+   "date": "2026-11-07",
+   "amount": -9.41,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 35,
+   "date": "2026-11-07",
+   "amount": -45.04,
+   "raw": "GREENLEAF MARKET #0112",
+   "merchant": "GreenLeaf Market",
+   "category": "Groceries"
+  },
+  {
+   "id": 36,
+   "date": "2026-11-07",
+   "amount": -9.38,
+   "raw": "BLUE HERON COFFEE",
+   "merchant": "Blue Heron Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 37,
+   "date": "2026-11-06",
+   "amount": -88.89,
+   "raw": "GreenLeaf Market 0457",
+   "merchant": "GreenLeaf Market",
+   "category": "Groceries"
+  },
+  {
+   "id": 38,
+   "date": "2026-11-06",
+   "amount": -30.07,
+   "raw": "DOORDASH*PHOHOUSE",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 39,
+   "date": "2026-11-06",
+   "amount": 2450.0,
+   "raw": "ACME DEMO CO PAYROLL DIR DEP",
+   "merchant": "Acme Demo Co",
+   "category": "Income"
+  },
+  {
+   "id": 40,
+   "date": "2026-11-05",
+   "amount": -41.15,
+   "raw": "SHELL OIL 91698454",
+   "merchant": "Shell",
+   "category": "Transport"
+  },
+  {
+   "id": 41,
+   "date": "2026-11-05",
+   "amount": -17.99,
+   "raw": "NETFLIX.COM",
+   "merchant": "Netflix",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 42,
+   "date": "2026-11-05",
+   "amount": -35.55,
+   "raw": "GREENLEAF MARKET #0112",
+   "merchant": "GreenLeaf Market",
+   "category": "Groceries"
+  },
+  {
+   "id": 43,
+   "date": "2026-11-04",
+   "amount": -17.32,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 44,
+   "date": "2026-11-04",
+   "amount": -28.04,
+   "raw": "UBER *EATS HELP.UBER.COM",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 45,
+   "date": "2026-11-04",
+   "amount": -54.42,
+   "raw": "DOORDASH*TACOLOCO",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 46,
+   "date": "2026-11-03",
+   "amount": -45.59,
+   "raw": "GreenLeaf Market 0457",
+   "merchant": "GreenLeaf Market",
+   "category": "Groceries"
+  },
+  {
+   "id": 47,
+   "date": "2026-11-02",
+   "amount": -83.37,
+   "raw": "TARGET 74665729",
+   "merchant": "Target",
+   "category": "Shopping"
+  },
+  {
+   "id": 48,
+   "date": "2026-11-02",
+   "amount": -88.7,
+   "raw": "NOODLE BAR 22",
+   "merchant": "Noodle Bar",
+   "category": "Restaurants"
+  },
+  {
+   "id": 49,
+   "date": "2026-11-01",
+   "amount": -39.99,
+   "raw": "IRONWORKS FITNESS #0421",
+   "merchant": "IronWorks Fitness",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 50,
+   "date": "2026-10-31",
+   "amount": -34.76,
+   "raw": "DOORDASH*BURGERJOINT",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 51,
+   "date": "2026-10-31",
+   "amount": -8.65,
+   "raw": "BLUE HERON COFFEE",
+   "merchant": "Blue Heron Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 52,
+   "date": "2026-10-30",
+   "amount": -38.63,
+   "raw": "GREENLEAF MKT #0112",
+   "merchant": "GreenLeaf Market",
+   "category": "Groceries"
+  },
+  {
+   "id": 53,
+   "date": "2026-10-30",
+   "amount": -33.23,
+   "raw": "DOORDASH*BURGERJOINT",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 54,
+   "date": "2026-10-29",
+   "amount": -91.04,
+   "raw": "SQ *NOODLE BAR",
+   "merchant": "Noodle Bar",
+   "category": "Restaurants"
+  },
+  {
+   "id": 55,
+   "date": "2026-10-29",
+   "amount": -24.11,
+   "raw": "DOORDASH*BURGERJOINT",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 56,
+   "date": "2026-10-28",
+   "amount": -119.41,
+   "raw": "GREENLEAF MARKET #0112",
+   "merchant": "GreenLeaf Market",
+   "category": "Groceries"
+  },
+  {
+   "id": 57,
+   "date": "2026-10-28",
+   "amount": -11.91,
+   "raw": "CVS/PHARMACY #09356",
+   "merchant": "CVS Pharmacy",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 58,
+   "date": "2026-10-27",
+   "amount": -151.8,
+   "raw": "CORNER BASKET #12",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 59,
+   "date": "2026-10-26",
+   "amount": -84.02,
+   "raw": "AMZN Mktp US*SABJYIZ5",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 60,
+   "date": "2026-10-25",
+   "amount": -542.69,
+   "raw": "ONLINE TRANSFER TO SAV ACCT 004512339876",
+   "merchant": "Transfer to Savings",
+   "category": "Transfers & Cash"
+  },
+  {
+   "id": 61,
+   "date": "2026-10-25",
+   "amount": -160.67,
+   "raw": "CORNER BASKET #12",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 62,
+   "date": "2026-10-24",
+   "amount": -10.19,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 63,
+   "date": "2026-10-24",
+   "amount": -7.63,
+   "raw": "SQ *BLUE HERON COFFEE",
+   "merchant": "Blue Heron Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 64,
+   "date": "2026-10-23",
+   "amount": -34.36,
+   "raw": "UBER *EATS PENDING",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 65,
+   "date": "2026-10-23",
+   "amount": -73.35,
+   "raw": "THE CORNER BISTRO",
+   "merchant": "The Corner Bistro",
+   "category": "Restaurants"
+  },
+  {
+   "id": 66,
+   "date": "2026-10-23",
+   "amount": -28.75,
+   "raw": "CORNER BASKET GROCERY",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 67,
+   "date": "2026-10-23",
+   "amount": 2450.0,
+   "raw": "ACME DEMO CO PAYROLL DIR DEP",
+   "merchant": "Acme Demo Co",
+   "category": "Income"
+  },
+  {
+   "id": 68,
+   "date": "2026-10-22",
+   "amount": -62.03,
+   "raw": "NOODLE BAR 22",
+   "merchant": "Noodle Bar",
+   "category": "Restaurants"
+  },
+  {
+   "id": 69,
+   "date": "2026-10-22",
+   "amount": -10.99,
+   "raw": "APPLE.COM/BILL ITUNES.COM",
+   "merchant": "Apple",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 70,
+   "date": "2026-10-21",
+   "amount": -61.82,
+   "raw": "LUNA TAQUERIA",
+   "merchant": "Luna Taqueria",
+   "category": "Restaurants"
+  },
+  {
+   "id": 71,
+   "date": "2026-10-21",
+   "amount": -142.3,
+   "raw": "CORNER BASKET GROCERY",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 72,
+   "date": "2026-10-20",
+   "amount": -56.11,
+   "raw": "SHELL OIL 88956690",
+   "merchant": "Shell",
+   "category": "Transport"
+  },
+  {
+   "id": 73,
+   "date": "2026-10-20",
+   "amount": -62.25,
+   "raw": "CITY POWER & LIGHT AUTOPAY",
+   "merchant": "City Power & Light",
+   "category": "Utilities"
+  },
+  {
+   "id": 74,
+   "date": "2026-10-19",
+   "amount": -60.0,
+   "raw": "THE CORNER BISTRO",
+   "merchant": "The Corner Bistro",
+   "category": "Restaurants"
+  },
+  {
+   "id": 75,
+   "date": "2026-10-18",
+   "amount": -2.99,
+   "raw": "APPLE.COM/BILL 866-712-7753 CA",
+   "merchant": "Apple",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 76,
+   "date": "2026-10-17",
+   "amount": -99.2,
+   "raw": "GREENLEAF MKT #0112",
+   "merchant": "GreenLeaf Market",
+   "category": "Groceries"
+  },
+  {
+   "id": 77,
+   "date": "2026-10-17",
+   "amount": -8.9,
+   "raw": "BLUE HERON COFFEE",
+   "merchant": "Blue Heron Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 78,
+   "date": "2026-10-16",
+   "amount": -19.87,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 79,
+   "date": "2026-10-16",
+   "amount": -49.41,
+   "raw": "UBER *EATS PENDING",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 80,
+   "date": "2026-10-15",
+   "amount": -18.78,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 81,
+   "date": "2026-10-15",
+   "amount": -147.2,
+   "raw": "GREENLEAF MARKET #0112",
+   "merchant": "GreenLeaf Market",
+   "category": "Groceries"
+  },
+  {
+   "id": 82,
+   "date": "2026-10-13",
+   "amount": -56.01,
+   "raw": "DOORDASH*TACOLOCO",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 83,
+   "date": "2026-10-12",
+   "amount": -12.99,
+   "raw": "SPOTIFY USA 877-778-1161",
+   "merchant": "Spotify",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 84,
+   "date": "2026-10-12",
+   "amount": -137.09,
+   "raw": "Amazon.com*FHCK0E",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 85,
+   "date": "2026-10-11",
+   "amount": -106.28,
+   "raw": "CORNER BASKET GROCERY",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 86,
+   "date": "2026-10-10",
+   "amount": -68.26,
+   "raw": "THE CORNER BISTRO",
+   "merchant": "The Corner Bistro",
+   "category": "Restaurants"
+  },
+  {
+   "id": 87,
+   "date": "2026-10-10",
+   "amount": -7.44,
+   "raw": "SQ *BLUE HERON COFFEE",
+   "merchant": "Blue Heron Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 88,
+   "date": "2026-10-10",
+   "amount": -12.99,
+   "raw": "HEADSPACE*SUBSCRIPTION",
+   "merchant": "Headspace",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 89,
+   "date": "2026-10-09",
+   "amount": -67.12,
+   "raw": "LUNA TAQUERIA",
+   "merchant": "Luna Taqueria",
+   "category": "Restaurants"
+  },
+  {
+   "id": 90,
+   "date": "2026-10-09",
+   "amount": -21.82,
+   "raw": "GRUBHUB*PHOHOUSE",
+   "merchant": "Grubhub",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 91,
+   "date": "2026-10-09",
+   "amount": -144.38,
+   "raw": "CORNER BASKET #12",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 92,
+   "date": "2026-10-09",
+   "amount": 2450.0,
+   "raw": "ACME DEMO CO PAYROLL DIR DEP",
+   "merchant": "Acme Demo Co",
+   "category": "Income"
+  },
+  {
+   "id": 93,
+   "date": "2026-10-07",
+   "amount": -11.88,
+   "raw": "AMZN Mktp US*AUEOWBNW",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 94,
+   "date": "2026-10-06",
+   "amount": -34.44,
+   "raw": "UBER *EATS PENDING",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 95,
+   "date": "2026-10-06",
+   "amount": -44.62,
+   "raw": "SHELL OIL 39513868",
+   "merchant": "Shell",
+   "category": "Transport"
+  },
+  {
+   "id": 96,
+   "date": "2026-10-05",
+   "amount": -25.55,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 97,
+   "date": "2026-10-05",
+   "amount": -88.62,
+   "raw": "SQ *NOODLE BAR",
+   "merchant": "Noodle Bar",
+   "category": "Restaurants"
+  },
+  {
+   "id": 98,
+   "date": "2026-10-05",
+   "amount": -17.99,
+   "raw": "NETFLIX.COM",
+   "merchant": "Netflix",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 99,
+   "date": "2026-10-05",
+   "amount": -95.78,
+   "raw": "GREENLEAF MKT #0112",
+   "merchant": "GreenLeaf Market",
+   "category": "Groceries"
+  },
+  {
+   "id": 100,
+   "date": "2026-10-04",
+   "amount": -100.67,
+   "raw": "GreenLeaf Market 0457",
+   "merchant": "GreenLeaf Market",
+   "category": "Groceries"
+  },
+  {
+   "id": 101,
+   "date": "2026-10-03",
+   "amount": -25.49,
+   "raw": "CORNER BASKET #12",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 102,
+   "date": "2026-10-03",
+   "amount": -4.72,
+   "raw": "BLUE HERON COFFEE",
+   "merchant": "Blue Heron Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 103,
+   "date": "2026-10-03",
+   "amount": -31.85,
+   "raw": "AMZN Mktp US*TO6QB2IA",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 104,
+   "date": "2026-10-02",
+   "amount": -64.79,
+   "raw": "CORNER BASKET GROCERY",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 105,
+   "date": "2026-10-01",
+   "amount": -39.99,
+   "raw": "SQ *IRONWORKS FIT",
+   "merchant": "IronWorks Fitness",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 106,
+   "date": "2026-10-01",
+   "amount": -26.99,
+   "raw": "GRUBHUB*SUSHIZEN",
+   "merchant": "Grubhub",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 107,
+   "date": "2026-09-30",
+   "amount": -45.65,
+   "raw": "TST* LUNA TAQUERIA",
+   "merchant": "Luna Taqueria",
+   "category": "Restaurants"
+  },
+  {
+   "id": 108,
+   "date": "2026-09-30",
+   "amount": -37.68,
+   "raw": "DOORDASH*PHOHOUSE",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 109,
+   "date": "2026-09-30",
+   "amount": -35.95,
+   "raw": "CVS/PHARMACY #07259",
+   "merchant": "CVS Pharmacy",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 110,
+   "date": "2026-09-30",
+   "amount": -130.8,
+   "raw": "CORNER BASKET GROCERY",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 111,
+   "date": "2026-09-30",
+   "amount": -48.25,
+   "raw": "Amazon.com*FOXZ7H",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 112,
+   "date": "2026-09-29",
+   "amount": -41.27,
+   "raw": "GREENLEAF MARKET #0112",
+   "merchant": "GreenLeaf Market",
+   "category": "Groceries"
+  },
+  {
+   "id": 113,
+   "date": "2026-09-29",
+   "amount": -30.5,
+   "raw": "DOORDASH*TACOLOCO",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 114,
+   "date": "2026-09-28",
+   "amount": -33.46,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 115,
+   "date": "2026-09-28",
+   "amount": -100.17,
+   "raw": "TARGET 10940016",
+   "merchant": "Target",
+   "category": "Shopping"
+  },
+  {
+   "id": 116,
+   "date": "2026-09-28",
+   "amount": -43.06,
+   "raw": "DOORDASH*SUSHIZEN",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 117,
+   "date": "2026-09-27",
+   "amount": -34.63,
+   "raw": "CORNER BASKET #12",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 118,
+   "date": "2026-09-26",
+   "amount": -9.07,
+   "raw": "BLUE HERON COFFEE",
+   "merchant": "Blue Heron Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 119,
+   "date": "2026-09-25",
+   "amount": -204.84,
+   "raw": "ONLINE TRANSFER TO SAV ACCT 004512339876",
+   "merchant": "Transfer to Savings",
+   "category": "Transfers & Cash"
+  },
+  {
+   "id": 120,
+   "date": "2026-09-25",
+   "amount": 2450.0,
+   "raw": "ACME DEMO CO PAYROLL DIR DEP",
+   "merchant": "Acme Demo Co",
+   "category": "Income"
+  },
+  {
+   "id": 121,
+   "date": "2026-09-24",
+   "amount": -27.84,
+   "raw": "LYFT *RIDE FRI 11PM",
+   "merchant": "Lyft",
+   "category": "Transport"
+  },
+  {
+   "id": 122,
+   "date": "2026-09-23",
+   "amount": -55.54,
+   "raw": "GREENLEAF MKT #0112",
+   "merchant": "GreenLeaf Market",
+   "category": "Groceries"
+  },
+  {
+   "id": 123,
+   "date": "2026-09-23",
+   "amount": -138.93,
+   "raw": "Amazon.com*5V02WA",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 124,
+   "date": "2026-09-22",
+   "amount": -72.7,
+   "raw": "LUNA TAQUERIA",
+   "merchant": "Luna Taqueria",
+   "category": "Restaurants"
+  },
+  {
+   "id": 125,
+   "date": "2026-09-22",
+   "amount": -90.67,
+   "raw": "CORNER BASKET #12",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 126,
+   "date": "2026-09-22",
+   "amount": -109.91,
+   "raw": "Amazon.com*0ZZ250",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 127,
+   "date": "2026-09-22",
+   "amount": -10.99,
+   "raw": "APPLE.COM/BILL ITUNES.COM",
+   "merchant": "Apple",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 128,
+   "date": "2026-09-20",
+   "amount": -77.29,
+   "raw": "CITY POWER+LIGHT BILL PAY",
+   "merchant": "City Power & Light",
+   "category": "Utilities"
+  },
+  {
+   "id": 129,
+   "date": "2026-09-20",
+   "amount": -67.34,
+   "raw": "Amazon.com*O1BGOH",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 130,
+   "date": "2026-09-19",
+   "amount": -5.17,
+   "raw": "SQ *BLUE HERON COFFEE",
+   "merchant": "Blue Heron Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 131,
+   "date": "2026-09-18",
+   "amount": -2.99,
+   "raw": "APPLE.COM/BILL 866-712-7753 CA",
+   "merchant": "Apple",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 132,
+   "date": "2026-09-16",
+   "amount": -39.08,
+   "raw": "DOORDASH*PHOHOUSE",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 133,
+   "date": "2026-09-14",
+   "amount": -47.28,
+   "raw": "TST* LUNA TAQUERIA",
+   "merchant": "Luna Taqueria",
+   "category": "Restaurants"
+  },
+  {
+   "id": 134,
+   "date": "2026-09-14",
+   "amount": -33.17,
+   "raw": "GREENLEAF MARKET #0112",
+   "merchant": "GreenLeaf Market",
+   "category": "Groceries"
+  },
+  {
+   "id": 135,
+   "date": "2026-09-13",
+   "amount": -73.1,
+   "raw": "GREENLEAF MKT #0112",
+   "merchant": "GreenLeaf Market",
+   "category": "Groceries"
+  },
+  {
+   "id": 136,
+   "date": "2026-09-12",
+   "amount": -9.23,
+   "raw": "SQ *BLUE HERON COFFEE",
+   "merchant": "Blue Heron Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 137,
+   "date": "2026-09-12",
+   "amount": -11.99,
+   "raw": "PAYPAL *SPOTIFY",
+   "merchant": "Spotify",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 138,
+   "date": "2026-09-12",
+   "amount": -123.16,
+   "raw": "Amazon.com*D25I0Y",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 139,
+   "date": "2026-09-11",
+   "amount": -92.92,
+   "raw": "TARGET 26015632",
+   "merchant": "Target",
+   "category": "Shopping"
+  },
+  {
+   "id": 140,
+   "date": "2026-09-11",
+   "amount": -46.16,
+   "raw": "Amazon.com*ZK9VBQ",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 141,
+   "date": "2026-09-11",
+   "amount": 2450.0,
+   "raw": "ACME DEMO CO PAYROLL DIR DEP",
+   "merchant": "Acme Demo Co",
+   "category": "Income"
+  },
+  {
+   "id": 142,
+   "date": "2026-09-10",
+   "amount": -12.99,
+   "raw": "Headspace Inc 800-123-4567 CA",
+   "merchant": "Headspace",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 143,
+   "date": "2026-09-10",
+   "amount": -110.57,
+   "raw": "CORNER BASKET GROCERY",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 144,
+   "date": "2026-09-08",
+   "amount": -49.71,
+   "raw": "UBER EATS",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 145,
+   "date": "2026-09-08",
+   "amount": -30.15,
+   "raw": "CORNER BASKET GROCERY",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 146,
+   "date": "2026-09-06",
+   "amount": -25.33,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 147,
+   "date": "2026-09-06",
+   "amount": -152.01,
+   "raw": "GREENLEAF MARKET #0112",
+   "merchant": "GreenLeaf Market",
+   "category": "Groceries"
+  },
+  {
+   "id": 148,
+   "date": "2026-09-05",
+   "amount": -59.61,
+   "raw": "SQ *NOODLE BAR",
+   "merchant": "Noodle Bar",
+   "category": "Restaurants"
+  },
+  {
+   "id": 149,
+   "date": "2026-09-05",
+   "amount": -8.05,
+   "raw": "SQ *BLUE HERON COFFEE",
+   "merchant": "Blue Heron Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 150,
+   "date": "2026-09-05",
+   "amount": -17.99,
+   "raw": "Netflix.com Los Gatos CA",
+   "merchant": "Netflix",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 151,
+   "date": "2026-09-05",
+   "amount": -27.47,
+   "raw": "LYFT *RIDE FRI 7PM",
+   "merchant": "Lyft",
+   "category": "Transport"
+  },
+  {
+   "id": 152,
+   "date": "2026-09-05",
+   "amount": -126.76,
+   "raw": "GREENLEAF MARKET #0112",
+   "merchant": "GreenLeaf Market",
+   "category": "Groceries"
+  },
+  {
+   "id": 153,
+   "date": "2026-09-04",
+   "amount": -97.2,
+   "raw": "GreenLeaf Market 0457",
+   "merchant": "GreenLeaf Market",
+   "category": "Groceries"
+  },
+  {
+   "id": 154,
+   "date": "2026-09-04",
+   "amount": -47.39,
+   "raw": "GRUBHUB*SUSHIZEN",
+   "merchant": "Grubhub",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 155,
+   "date": "2026-09-04",
+   "amount": -29.38,
+   "raw": "DOORDASH*SUSHIZEN",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 156,
+   "date": "2026-09-03",
+   "amount": -40.98,
+   "raw": "THE CORNER BISTRO",
+   "merchant": "The Corner Bistro",
+   "category": "Restaurants"
+  },
+  {
+   "id": 157,
+   "date": "2026-09-01",
+   "amount": -31.23,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 158,
+   "date": "2026-09-01",
+   "amount": -39.99,
+   "raw": "SQ *IRONWORKS FIT",
+   "merchant": "IronWorks Fitness",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 159,
+   "date": "2026-08-31",
+   "amount": -10.8,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 160,
+   "date": "2026-08-29",
+   "amount": -8.49,
+   "raw": "SQ *BLUE HERON COFFEE",
+   "merchant": "Blue Heron Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 161,
+   "date": "2026-08-28",
+   "amount": 2450.0,
+   "raw": "ACME DEMO CO PAYROLL DIR DEP",
+   "merchant": "Acme Demo Co",
+   "category": "Income"
+  },
+  {
+   "id": 162,
+   "date": "2026-08-27",
+   "amount": -41.45,
+   "raw": "UBER *EATS PENDING",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 163,
+   "date": "2026-08-26",
+   "amount": -28.9,
+   "raw": "GRUBHUB*SUSHIZEN",
+   "merchant": "Grubhub",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 164,
+   "date": "2026-08-26",
+   "amount": -22.88,
+   "raw": "CVS/PHARMACY #07414",
+   "merchant": "CVS Pharmacy",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 165,
+   "date": "2026-08-25",
+   "amount": -12.91,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 166,
+   "date": "2026-08-25",
+   "amount": -461.32,
+   "raw": "ONLINE TRANSFER TO SAV ACCT 004512339876",
+   "merchant": "Transfer to Savings",
+   "category": "Transfers & Cash"
+  },
+  {
+   "id": 167,
+   "date": "2026-08-25",
+   "amount": -67.04,
+   "raw": "CORNER BASKET #12",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 168,
+   "date": "2026-08-24",
+   "amount": -48.72,
+   "raw": "TARGET 59791103",
+   "merchant": "Target",
+   "category": "Shopping"
+  },
+  {
+   "id": 169,
+   "date": "2026-08-23",
+   "amount": -10.81,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 170,
+   "date": "2026-08-22",
+   "amount": -50.66,
+   "raw": "GRUBHUB*SUSHIZEN",
+   "merchant": "Grubhub",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 171,
+   "date": "2026-08-22",
+   "amount": -5.25,
+   "raw": "BLUE HERON COFFEE",
+   "merchant": "Blue Heron Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 172,
+   "date": "2026-08-22",
+   "amount": -10.99,
+   "raw": "APPLE.COM/BILL 866-712-7753 CA",
+   "merchant": "Apple",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 173,
+   "date": "2026-08-21",
+   "amount": -45.43,
+   "raw": "UBER EATS",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 174,
+   "date": "2026-08-21",
+   "amount": -51.63,
+   "raw": "SHELL OIL 75257160",
+   "merchant": "Shell",
+   "category": "Transport"
+  },
+  {
+   "id": 175,
+   "date": "2026-08-21",
+   "amount": -87.21,
+   "raw": "LUNA TAQUERIA",
+   "merchant": "Luna Taqueria",
+   "category": "Restaurants"
+  },
+  {
+   "id": 176,
+   "date": "2026-08-21",
+   "amount": -133.28,
+   "raw": "GREENLEAF MKT #0112",
+   "merchant": "GreenLeaf Market",
+   "category": "Groceries"
+  },
+  {
+   "id": 177,
+   "date": "2026-08-20",
+   "amount": -92.04,
+   "raw": "CITY POWER & LIGHT AUTOPAY",
+   "merchant": "City Power & Light",
+   "category": "Utilities"
+  },
+  {
+   "id": 178,
+   "date": "2026-08-19",
+   "amount": -47.39,
+   "raw": "UBER *EATS HELP.UBER.COM",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 179,
+   "date": "2026-08-18",
+   "amount": -37.05,
+   "raw": "CORNER BASKET GROCERY",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 180,
+   "date": "2026-08-18",
+   "amount": -2.99,
+   "raw": "APPLE.COM/BILL 866-712-7753 CA",
+   "merchant": "Apple",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 181,
+   "date": "2026-08-16",
+   "amount": -28.05,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 182,
+   "date": "2026-08-15",
+   "amount": -9.72,
+   "raw": "SQ *BLUE HERON COFFEE",
+   "merchant": "Blue Heron Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 183,
+   "date": "2026-08-15",
+   "amount": -130.03,
+   "raw": "GREENLEAF MKT #0112",
+   "merchant": "GreenLeaf Market",
+   "category": "Groceries"
+  },
+  {
+   "id": 184,
+   "date": "2026-08-14",
+   "amount": 2450.0,
+   "raw": "ACME DEMO CO PAYROLL DIR DEP",
+   "merchant": "Acme Demo Co",
+   "category": "Income"
+  },
+  {
+   "id": 185,
+   "date": "2026-08-13",
+   "amount": -36.11,
+   "raw": "DOORDASH*SUSHIZEN",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 186,
+   "date": "2026-08-12",
+   "amount": -11.99,
+   "raw": "SPOTIFY USA 877-778-1161",
+   "merchant": "Spotify",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 187,
+   "date": "2026-08-12",
+   "amount": -140.05,
+   "raw": "GREENLEAF MARKET #0112",
+   "merchant": "GreenLeaf Market",
+   "category": "Groceries"
+  },
+  {
+   "id": 188,
+   "date": "2026-08-11",
+   "amount": -17.91,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 189,
+   "date": "2026-08-11",
+   "amount": -13.71,
+   "raw": "LYFT *RIDE TUE 6PM",
+   "merchant": "Lyft",
+   "category": "Transport"
+  },
+  {
+   "id": 190,
+   "date": "2026-08-10",
+   "amount": -12.99,
+   "raw": "Headspace Inc 800-123-4567 CA",
+   "merchant": "Headspace",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 191,
+   "date": "2026-08-09",
+   "amount": -22.23,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 192,
+   "date": "2026-08-09",
+   "amount": -50.51,
+   "raw": "NOODLE BAR 22",
+   "merchant": "Noodle Bar",
+   "category": "Restaurants"
+  },
+  {
+   "id": 193,
+   "date": "2026-08-09",
+   "amount": -94.14,
+   "raw": "LUNA TAQUERIA",
+   "merchant": "Luna Taqueria",
+   "category": "Restaurants"
+  },
+  {
+   "id": 194,
+   "date": "2026-08-08",
+   "amount": -81.95,
+   "raw": "TARGET 61308132",
+   "merchant": "Target",
+   "category": "Shopping"
+  },
+  {
+   "id": 195,
+   "date": "2026-08-08",
+   "amount": -55.82,
+   "raw": "DOORDASH*PHOHOUSE",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 196,
+   "date": "2026-08-08",
+   "amount": -4.3,
+   "raw": "BLUE HERON COFFEE",
+   "merchant": "Blue Heron Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 197,
+   "date": "2026-08-06",
+   "amount": -94.57,
+   "raw": "CORNER BASKET GROCERY",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 198,
+   "date": "2026-08-05",
+   "amount": -15.49,
+   "raw": "Netflix.com Los Gatos CA",
+   "merchant": "Netflix",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 199,
+   "date": "2026-08-05",
+   "amount": -84.71,
+   "raw": "GreenLeaf Market 0457",
+   "merchant": "GreenLeaf Market",
+   "category": "Groceries"
+  },
+  {
+   "id": 200,
+   "date": "2026-08-02",
+   "amount": -39.99,
+   "raw": "SQ *IRONWORKS FIT",
+   "merchant": "IronWorks Fitness",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 201,
+   "date": "2026-08-02",
+   "amount": -15.33,
+   "raw": "LYFT *RIDE SAT 7PM",
+   "merchant": "Lyft",
+   "category": "Transport"
+  },
+  {
+   "id": 202,
+   "date": "2026-08-02",
+   "amount": -84.05,
+   "raw": "AMZN Mktp US*PVSQO37Z",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 203,
+   "date": "2026-08-01",
+   "amount": -39.99,
+   "raw": "SQ *IRONWORKS FIT",
+   "merchant": "IronWorks Fitness",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 204,
+   "date": "2026-08-01",
+   "amount": -6.31,
+   "raw": "SQ *BLUE HERON COFFEE",
+   "merchant": "Blue Heron Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 205,
+   "date": "2026-07-31",
+   "amount": -31.17,
+   "raw": "TST* LUNA TAQUERIA",
+   "merchant": "Luna Taqueria",
+   "category": "Restaurants"
+  },
+  {
+   "id": 206,
+   "date": "2026-07-31",
+   "amount": -25.3,
+   "raw": "DOORDASH*TACOLOCO",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 207,
+   "date": "2026-07-31",
+   "amount": 2450.0,
+   "raw": "ACME DEMO CO PAYROLL DIR DEP",
+   "merchant": "Acme Demo Co",
+   "category": "Income"
+  },
+  {
+   "id": 208,
+   "date": "2026-07-30",
+   "amount": -22.07,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 209,
+   "date": "2026-07-30",
+   "amount": -28.13,
+   "raw": "UBER *EATS HELP.UBER.COM",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 210,
+   "date": "2026-07-30",
+   "amount": -23.34,
+   "raw": "DOORDASH*TACOLOCO",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 211,
+   "date": "2026-07-29",
+   "amount": -11.59,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 212,
+   "date": "2026-07-29",
+   "amount": -121.34,
+   "raw": "CORNER BASKET GROCERY",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 213,
+   "date": "2026-07-27",
+   "amount": -27.0,
+   "raw": "GREENLEAF MKT #0112",
+   "merchant": "GreenLeaf Market",
+   "category": "Groceries"
+  },
+  {
+   "id": 214,
+   "date": "2026-07-27",
+   "amount": -50.27,
+   "raw": "Amazon.com*56ZZY6",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 215,
+   "date": "2026-07-25",
+   "amount": -297.74,
+   "raw": "ONLINE TRANSFER TO SAV ACCT 004512339876",
+   "merchant": "Transfer to Savings",
+   "category": "Transfers & Cash"
+  },
+  {
+   "id": 216,
+   "date": "2026-07-25",
+   "amount": -4.78,
+   "raw": "BLUE HERON COFFEE",
+   "merchant": "Blue Heron Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 217,
+   "date": "2026-07-24",
+   "amount": -32.34,
+   "raw": "GREENLEAF MKT #0112",
+   "merchant": "GreenLeaf Market",
+   "category": "Groceries"
+  },
+  {
+   "id": 218,
+   "date": "2026-07-23",
+   "amount": -28.07,
+   "raw": "GRUBHUB*PHOHOUSE",
+   "merchant": "Grubhub",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 219,
+   "date": "2026-07-22",
+   "amount": -33.62,
+   "raw": "DOORDASH*PHOHOUSE",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 220,
+   "date": "2026-07-22",
+   "amount": -10.99,
+   "raw": "APPLE.COM/BILL ITUNES.COM",
+   "merchant": "Apple",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 221,
+   "date": "2026-07-20",
+   "amount": -59.77,
+   "raw": "CITY POWER+LIGHT BILL PAY",
+   "merchant": "City Power & Light",
+   "category": "Utilities"
+  },
+  {
+   "id": 222,
+   "date": "2026-07-19",
+   "amount": -38.42,
+   "raw": "NOODLE BAR 22",
+   "merchant": "Noodle Bar",
+   "category": "Restaurants"
+  },
+  {
+   "id": 223,
+   "date": "2026-07-19",
+   "amount": -32.89,
+   "raw": "GreenLeaf Market 0457",
+   "merchant": "GreenLeaf Market",
+   "category": "Groceries"
+  },
+  {
+   "id": 224,
+   "date": "2026-07-18",
+   "amount": -4.29,
+   "raw": "SQ *BLUE HERON COFFEE",
+   "merchant": "Blue Heron Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 225,
+   "date": "2026-07-18",
+   "amount": -2.99,
+   "raw": "APPLE.COM/BILL ITUNES.COM",
+   "merchant": "Apple",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 226,
+   "date": "2026-07-17",
+   "amount": -45.91,
+   "raw": "THE CORNER BISTRO",
+   "merchant": "The Corner Bistro",
+   "category": "Restaurants"
+  },
+  {
+   "id": 227,
+   "date": "2026-07-17",
+   "amount": 2450.0,
+   "raw": "ACME DEMO CO PAYROLL DIR DEP",
+   "merchant": "Acme Demo Co",
+   "category": "Income"
+  },
+  {
+   "id": 228,
+   "date": "2026-07-16",
+   "amount": -62.72,
+   "raw": "SHELL OIL 73633537",
+   "merchant": "Shell",
+   "category": "Transport"
+  },
+  {
+   "id": 229,
+   "date": "2026-07-16",
+   "amount": -44.91,
+   "raw": "CORNER BASKET GROCERY",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 230,
+   "date": "2026-07-15",
+   "amount": -30.31,
+   "raw": "TARGET 51736930",
+   "merchant": "Target",
+   "category": "Shopping"
+  },
+  {
+   "id": 231,
+   "date": "2026-07-14",
+   "amount": -29.21,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 232,
+   "date": "2026-07-14",
+   "amount": -102.38,
+   "raw": "TARGET 20504680",
+   "merchant": "Target",
+   "category": "Shopping"
+  },
+  {
+   "id": 233,
+   "date": "2026-07-14",
+   "amount": -33.51,
+   "raw": "CORNER BASKET #12",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 234,
+   "date": "2026-07-14",
+   "amount": -103.56,
+   "raw": "Amazon.com*YBH8JB",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 235,
+   "date": "2026-07-13",
+   "amount": -51.18,
+   "raw": "DOORDASH*SUSHIZEN",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 236,
+   "date": "2026-07-12",
+   "amount": -10.5,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 237,
+   "date": "2026-07-12",
+   "amount": -11.99,
+   "raw": "PAYPAL *SPOTIFY",
+   "merchant": "Spotify",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 238,
+   "date": "2026-07-11",
+   "amount": -6.5,
+   "raw": "SQ *BLUE HERON COFFEE",
+   "merchant": "Blue Heron Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 239,
+   "date": "2026-07-10",
+   "amount": -12.99,
+   "raw": "HEADSPACE*SUBSCRIPTION",
+   "merchant": "Headspace",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 240,
+   "date": "2026-07-09",
+   "amount": -82.33,
+   "raw": "THE CORNER BISTRO",
+   "merchant": "The Corner Bistro",
+   "category": "Restaurants"
+  },
+  {
+   "id": 241,
+   "date": "2026-07-09",
+   "amount": -40.21,
+   "raw": "GRUBHUB*TACOLOCO",
+   "merchant": "Grubhub",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 242,
+   "date": "2026-07-09",
+   "amount": -122.16,
+   "raw": "CORNER BASKET GROCERY",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 243,
+   "date": "2026-07-08",
+   "amount": -118.84,
+   "raw": "AMZN Mktp US*16RXNT96",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 244,
+   "date": "2026-07-07",
+   "amount": -24.04,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 245,
+   "date": "2026-07-07",
+   "amount": -127.19,
+   "raw": "GreenLeaf Market 0457",
+   "merchant": "GreenLeaf Market",
+   "category": "Groceries"
+  },
+  {
+   "id": 246,
+   "date": "2026-07-06",
+   "amount": -62.57,
+   "raw": "NOODLE BAR 22",
+   "merchant": "Noodle Bar",
+   "category": "Restaurants"
+  },
+  {
+   "id": 247,
+   "date": "2026-07-06",
+   "amount": -131.64,
+   "raw": "GreenLeaf Market 0457",
+   "merchant": "GreenLeaf Market",
+   "category": "Groceries"
+  },
+  {
+   "id": 248,
+   "date": "2026-07-05",
+   "amount": -15.49,
+   "raw": "NFLX*NETFLIX.COM 866-579-7172 CA",
+   "merchant": "Netflix",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 249,
+   "date": "2026-07-04",
+   "amount": -5.52,
+   "raw": "BLUE HERON COFFEE",
+   "merchant": "Blue Heron Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 250,
+   "date": "2026-07-04",
+   "amount": -16.37,
+   "raw": "Amazon.com*7B8SXJ",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 251,
+   "date": "2026-07-03",
+   "amount": 0.0,
+   "raw": "HEADSPACE.COM FREE TRIAL",
+   "merchant": "Headspace",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 252,
+   "date": "2026-07-03",
+   "amount": 2450.0,
+   "raw": "ACME DEMO CO PAYROLL DIR DEP",
+   "merchant": "Acme Demo Co",
+   "category": "Income"
+  },
+  {
+   "id": 253,
+   "date": "2026-07-01",
+   "amount": -39.99,
+   "raw": "IRONWORKS FITNESS #0421",
+   "merchant": "IronWorks Fitness",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 254,
+   "date": "2026-07-01",
+   "amount": -17.24,
+   "raw": "CVS/PHARMACY #01457",
+   "merchant": "CVS Pharmacy",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 255,
+   "date": "2026-07-01",
+   "amount": -95.34,
+   "raw": "CORNER BASKET #12",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 256,
+   "date": "2026-06-30",
+   "amount": -117.38,
+   "raw": "CORNER BASKET #12",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 257,
+   "date": "2026-06-28",
+   "amount": -24.31,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 258,
+   "date": "2026-06-27",
+   "amount": -36.53,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 259,
+   "date": "2026-06-27",
+   "amount": -47.08,
+   "raw": "THE CORNER BISTRO",
+   "merchant": "The Corner Bistro",
+   "category": "Restaurants"
+  },
+  {
+   "id": 260,
+   "date": "2026-06-27",
+   "amount": -6.44,
+   "raw": "SQ *BLUE HERON COFFEE",
+   "merchant": "Blue Heron Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 261,
+   "date": "2026-06-27",
+   "amount": -156.73,
+   "raw": "GREENLEAF MARKET #0112",
+   "merchant": "GreenLeaf Market",
+   "category": "Groceries"
+  },
+  {
+   "id": 262,
+   "date": "2026-06-27",
+   "amount": -115.72,
+   "raw": "CORNER BASKET GROCERY",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 263,
+   "date": "2026-06-25",
+   "amount": -20.09,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 264,
+   "date": "2026-06-25",
+   "amount": -39.66,
+   "raw": "TARGET 54215836",
+   "merchant": "Target",
+   "category": "Shopping"
+  },
+  {
+   "id": 265,
+   "date": "2026-06-25",
+   "amount": -369.99,
+   "raw": "ONLINE TRANSFER TO SAV ACCT 004512339876",
+   "merchant": "Transfer to Savings",
+   "category": "Transfers & Cash"
+  },
+  {
+   "id": 266,
+   "date": "2026-06-22",
+   "amount": -31.47,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 267,
+   "date": "2026-06-22",
+   "amount": -29.58,
+   "raw": "GRUBHUB*PHOHOUSE",
+   "merchant": "Grubhub",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 268,
+   "date": "2026-06-22",
+   "amount": -10.99,
+   "raw": "APPLE.COM/BILL 866-712-7753 CA",
+   "merchant": "Apple",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 269,
+   "date": "2026-06-21",
+   "amount": -37.08,
+   "raw": "DOORDASH*PHOHOUSE",
+   "merchant": "DoorDash",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 270,
+   "date": "2026-06-20",
+   "amount": -7.94,
+   "raw": "SQ *BLUE HERON COFFEE",
+   "merchant": "Blue Heron Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 271,
+   "date": "2026-06-20",
+   "amount": -82.0,
+   "raw": "CITY POWER & LIGHT AUTOPAY",
+   "merchant": "City Power & Light",
+   "category": "Utilities"
+  },
+  {
+   "id": 272,
+   "date": "2026-06-19",
+   "amount": 2450.0,
+   "raw": "ACME DEMO CO PAYROLL DIR DEP",
+   "merchant": "Acme Demo Co",
+   "category": "Income"
+  },
+  {
+   "id": 273,
+   "date": "2026-06-18",
+   "amount": -20.97,
+   "raw": "UBER *EATS PENDING",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 274,
+   "date": "2026-06-18",
+   "amount": -12.89,
+   "raw": "CVS/PHARMACY #04442",
+   "merchant": "CVS Pharmacy",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 275,
+   "date": "2026-06-18",
+   "amount": -64.05,
+   "raw": "Amazon.com*5VD35W",
+   "merchant": "Amazon",
+   "category": "Shopping"
+  },
+  {
+   "id": 276,
+   "date": "2026-06-18",
+   "amount": -2.99,
+   "raw": "APPLE.COM/BILL 866-712-7753 CA",
+   "merchant": "Apple",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 277,
+   "date": "2026-06-17",
+   "amount": -60.46,
+   "raw": "GreenLeaf Market 0457",
+   "merchant": "GreenLeaf Market",
+   "category": "Groceries"
+  },
+  {
+   "id": 278,
+   "date": "2026-06-16",
+   "amount": -109.97,
+   "raw": "GREENLEAF MKT #0112",
+   "merchant": "GreenLeaf Market",
+   "category": "Groceries"
+  },
+  {
+   "id": 279,
+   "date": "2026-06-15",
+   "amount": -88.03,
+   "raw": "THE CORNER BISTRO",
+   "merchant": "The Corner Bistro",
+   "category": "Restaurants"
+  },
+  {
+   "id": 280,
+   "date": "2026-06-15",
+   "amount": -90.02,
+   "raw": "GreenLeaf Market 0457",
+   "merchant": "GreenLeaf Market",
+   "category": "Groceries"
+  },
+  {
+   "id": 281,
+   "date": "2026-06-14",
+   "amount": -55.7,
+   "raw": "TST* LUNA TAQUERIA",
+   "merchant": "Luna Taqueria",
+   "category": "Restaurants"
+  },
+  {
+   "id": 282,
+   "date": "2026-06-13",
+   "amount": -5.43,
+   "raw": "SQ *BLUE HERON COFFEE",
+   "merchant": "Blue Heron Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 283,
+   "date": "2026-06-13",
+   "amount": -43.32,
+   "raw": "GRUBHUB*PHOHOUSE",
+   "merchant": "Grubhub",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 284,
+   "date": "2026-06-13",
+   "amount": -19.57,
+   "raw": "GREENLEAF MKT #0112",
+   "merchant": "GreenLeaf Market",
+   "category": "Groceries"
+  },
+  {
+   "id": 285,
+   "date": "2026-06-12",
+   "amount": -33.58,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 286,
+   "date": "2026-06-12",
+   "amount": -11.99,
+   "raw": "Spotify P2F3A9C1D",
+   "merchant": "Spotify",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 287,
+   "date": "2026-06-11",
+   "amount": -66.78,
+   "raw": "SHELL OIL 42944494",
+   "merchant": "Shell",
+   "category": "Transport"
+  },
+  {
+   "id": 288,
+   "date": "2026-06-10",
+   "amount": -50.98,
+   "raw": "UBER *EATS HELP.UBER.COM",
+   "merchant": "Uber Eats",
+   "category": "Food Delivery"
+  },
+  {
+   "id": 289,
+   "date": "2026-06-10",
+   "amount": -78.15,
+   "raw": "CORNER BASKET #12",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 290,
+   "date": "2026-06-07",
+   "amount": -17.39,
+   "raw": "LYFT *RIDE SAT 3PM",
+   "merchant": "Lyft",
+   "category": "Transport"
+  },
+  {
+   "id": 291,
+   "date": "2026-06-07",
+   "amount": -130.49,
+   "raw": "CORNER BASKET GROCERY",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 292,
+   "date": "2026-06-06",
+   "amount": -6.64,
+   "raw": "SQ *BLUE HERON COFFEE",
+   "merchant": "Blue Heron Coffee",
+   "category": "Coffee"
+  },
+  {
+   "id": 293,
+   "date": "2026-06-05",
+   "amount": -15.49,
+   "raw": "NETFLIX.COM",
+   "merchant": "Netflix",
+   "category": "Subscriptions"
+  },
+  {
+   "id": 294,
+   "date": "2026-06-05",
+   "amount": -136.16,
+   "raw": "CORNER BASKET GROCERY",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 295,
+   "date": "2026-06-05",
+   "amount": 2450.0,
+   "raw": "ACME DEMO CO PAYROLL DIR DEP",
+   "merchant": "Acme Demo Co",
+   "category": "Income"
+  },
+  {
+   "id": 296,
+   "date": "2026-06-04",
+   "amount": -30.18,
+   "raw": "UBER *TRIP HELP.UBER.COM",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 297,
+   "date": "2026-06-04",
+   "amount": -13.55,
+   "raw": "CVS/PHARMACY #09260",
+   "merchant": "CVS Pharmacy",
+   "category": "Health & Fitness"
+  },
+  {
+   "id": 298,
+   "date": "2026-06-02",
+   "amount": -73.9,
+   "raw": "CORNER BASKET #12",
+   "merchant": "Corner Basket Grocery",
+   "category": "Groceries"
+  },
+  {
+   "id": 299,
+   "date": "2026-06-01",
+   "amount": -23.29,
+   "raw": "UBER *TRIP",
+   "merchant": "Uber",
+   "category": "Transport"
+  },
+  {
+   "id": 300,
+   "date": "2026-06-01",
+   "amount": -63.96,
+   "raw": "SHELL OIL 38351119",
+   "merchant": "Shell",
+   "category": "Transport"
+  },
+  {
+   "id": 301,
+   "date": "2026-06-01",
+   "amount": -39.99,
+   "raw": "IronWorks Fitness Club",
+   "merchant": "IronWorks Fitness",
+   "category": "Health & Fitness"
+  }
+ ],
+ "merchant_map": {
+  "SQ *BLUE HERON COFFEE": "Blue Heron Coffee",
+  "GreenLeaf Market 0457": "GreenLeaf Market",
+  "DOORDASH*SUSHIZEN": "DoorDash",
+  "CORNER BASKET #12": "Corner Basket Grocery",
+  "ONLINE TRANSFER TO SAV ACCT 004512339876": "Transfer to Savings",
+  "GRUBHUB*SUSHIZEN": "Grubhub",
+  "DOORDASH*BURGERJOINT": "DoorDash",
+  "TST* LUNA TAQUERIA": "Luna Taqueria",
+  "APPLE.COM/BILL 866-712-7753 CA": "Apple",
+  "UBER EATS": "Uber Eats",
+  "BLUE HERON COFFEE": "Blue Heron Coffee",
+  "UBER *TRIP": "Uber",
+  "CORNER BASKET GROCERY": "Corner Basket Grocery",
+  "CITY POWER & LIGHT AUTOPAY": "City Power & Light",
+  "ACME DEMO CO PAYROLL DIR DEP": "Acme Demo Co",
+  "APPLE.COM/BILL ITUNES.COM": "Apple",
+  "AMZN Mktp US*4VG8898E": "Amazon",
+  "SHELL OIL 75605315": "Shell",
+  "LUNA TAQUERIA": "Luna Taqueria",
+  "UBER *EATS PENDING": "Uber Eats",
+  "Spotify P2F3A9C1D": "Spotify",
+  "HEADSPACE*SUBSCRIPTION": "Headspace",
+  "UBER *EATS HELP.UBER.COM": "Uber Eats",
+  "AMZN Mktp US*4M5MPO6L": "Amazon",
+  "GREENLEAF MARKET #0112": "GreenLeaf Market",
+  "DOORDASH*PHOHOUSE": "DoorDash",
+  "SHELL OIL 91698454": "Shell",
+  "NETFLIX.COM": "Netflix",
+  "UBER *TRIP HELP.UBER.COM": "Uber",
+  "DOORDASH*TACOLOCO": "DoorDash",
+  "TARGET 74665729": "Target",
+  "NOODLE BAR 22": "Noodle Bar",
+  "IRONWORKS FITNESS #0421": "IronWorks Fitness",
+  "GREENLEAF MKT #0112": "GreenLeaf Market",
+  "SQ *NOODLE BAR": "Noodle Bar",
+  "CVS/PHARMACY #09356": "CVS Pharmacy",
+  "AMZN Mktp US*SABJYIZ5": "Amazon",
+  "THE CORNER BISTRO": "The Corner Bistro",
+  "SHELL OIL 88956690": "Shell",
+  "SPOTIFY USA 877-778-1161": "Spotify",
+  "Amazon.com*FHCK0E": "Amazon",
+  "GRUBHUB*PHOHOUSE": "Grubhub",
+  "AMZN Mktp US*AUEOWBNW": "Amazon",
+  "SHELL OIL 39513868": "Shell",
+  "AMZN Mktp US*TO6QB2IA": "Amazon",
+  "SQ *IRONWORKS FIT": "IronWorks Fitness",
+  "CVS/PHARMACY #07259": "CVS Pharmacy",
+  "Amazon.com*FOXZ7H": "Amazon",
+  "TARGET 10940016": "Target",
+  "LYFT *RIDE FRI 11PM": "Lyft",
+  "Amazon.com*5V02WA": "Amazon",
+  "Amazon.com*0ZZ250": "Amazon",
+  "CITY POWER+LIGHT BILL PAY": "City Power & Light",
+  "Amazon.com*O1BGOH": "Amazon",
+  "PAYPAL *SPOTIFY": "Spotify",
+  "Amazon.com*D25I0Y": "Amazon",
+  "TARGET 26015632": "Target",
+  "Amazon.com*ZK9VBQ": "Amazon",
+  "Headspace Inc 800-123-4567 CA": "Headspace",
+  "Netflix.com Los Gatos CA": "Netflix",
+  "LYFT *RIDE FRI 7PM": "Lyft",
+  "CVS/PHARMACY #07414": "CVS Pharmacy",
+  "TARGET 59791103": "Target",
+  "SHELL OIL 75257160": "Shell",
+  "LYFT *RIDE TUE 6PM": "Lyft",
+  "TARGET 61308132": "Target",
+  "LYFT *RIDE SAT 7PM": "Lyft",
+  "AMZN Mktp US*PVSQO37Z": "Amazon",
+  "Amazon.com*56ZZY6": "Amazon",
+  "SHELL OIL 73633537": "Shell",
+  "TARGET 51736930": "Target",
+  "TARGET 20504680": "Target",
+  "Amazon.com*YBH8JB": "Amazon",
+  "GRUBHUB*TACOLOCO": "Grubhub",
+  "AMZN Mktp US*16RXNT96": "Amazon",
+  "NFLX*NETFLIX.COM 866-579-7172 CA": "Netflix",
+  "Amazon.com*7B8SXJ": "Amazon",
+  "HEADSPACE.COM FREE TRIAL": "Headspace",
+  "CVS/PHARMACY #01457": "CVS Pharmacy",
+  "TARGET 54215836": "Target",
+  "CVS/PHARMACY #04442": "CVS Pharmacy",
+  "Amazon.com*5VD35W": "Amazon",
+  "SHELL OIL 42944494": "Shell",
+  "LYFT *RIDE SAT 3PM": "Lyft",
+  "CVS/PHARMACY #09260": "CVS Pharmacy",
+  "SHELL OIL 38351119": "Shell",
+  "IronWorks Fitness Club": "IronWorks Fitness"
+ },
+ "categories": {
+  "Blue Heron Coffee": "Coffee",
+  "GreenLeaf Market": "Groceries",
+  "DoorDash": "Food Delivery",
+  "Corner Basket Grocery": "Groceries",
+  "Transfer to Savings": "Transfers & Cash",
+  "Grubhub": "Food Delivery",
+  "Luna Taqueria": "Restaurants",
+  "Apple": "Subscriptions",
+  "Uber Eats": "Food Delivery",
+  "Uber": "Transport",
+  "City Power & Light": "Utilities",
+  "Acme Demo Co": "Income",
+  "Amazon": "Shopping",
+  "Shell": "Transport",
+  "Spotify": "Subscriptions",
+  "Headspace": "Health & Fitness",
+  "Netflix": "Subscriptions",
+  "Target": "Shopping",
+  "Noodle Bar": "Restaurants",
+  "IronWorks Fitness": "Health & Fitness",
+  "CVS Pharmacy": "Health & Fitness",
+  "The Corner Bistro": "Restaurants",
+  "Lyft": "Transport"
+ },
+ "subscriptions": [
+  {
+   "merchant": "Netflix",
+   "period": "monthly",
+   "amount": 17.99,
+   "ids": [
+    293,
+    248,
+    198,
+    150,
+    98,
+    41
+   ]
+  },
+  {
+   "merchant": "Spotify",
+   "period": "monthly",
+   "amount": 12.99,
+   "ids": [
+    286,
+    237,
+    186,
+    137,
+    83,
+    25
+   ]
+  },
+  {
+   "merchant": "IronWorks Fitness",
+   "period": "monthly",
+   "amount": 39.99,
+   "ids": [
+    301,
+    253,
+    203,
+    158,
+    105,
+    49
+   ]
+  },
+  {
+   "merchant": "Apple",
+   "period": "monthly",
+   "amount": 2.99,
+   "ids": [
+    276,
+    225,
+    180,
+    131,
+    75,
+    18
+   ]
+  },
+  {
+   "merchant": "Apple",
+   "period": "monthly",
+   "amount": 10.99,
+   "ids": [
+    268,
+    220,
+    172,
+    127,
+    69,
+    9
+   ]
+  },
+  {
+   "merchant": "Headspace",
+   "period": "monthly",
+   "amount": 12.99,
+   "ids": [
+    239,
+    190,
+    142,
+    88,
+    28
+   ]
+  }
+ ],
+ "price_increases": [
+  {
+   "merchant": "Netflix",
+   "old_amount": 15.49,
+   "new_amount": 17.99,
+   "ids": [
+    293,
+    248,
+    198,
+    150,
+    98,
+    41
+   ]
+  },
+  {
+   "merchant": "Spotify",
+   "old_amount": 11.99,
+   "new_amount": 12.99,
+   "ids": [
+    286,
+    237,
+    186,
+    137,
+    83,
+    25
+   ]
+  }
+ ],
+ "duplicates": [
+  {
+   "merchant": "IronWorks Fitness",
+   "amount": 39.99,
+   "ids": [
+    203,
+    200
+   ]
+  }
+ ],
+ "trials": [
+  {
+   "merchant": "Headspace",
+   "trial_amount": 0.0,
+   "paid_amount": 12.99,
+   "ids": [
+    251,
+    239,
+    190,
+    142,
+    88,
+    28
+   ]
+  }
+ ],
+ "decoys": [
+  {
+   "merchant": "Acme Demo Co",
+   "why": "salary deposits (money in)"
+  },
+  {
+   "merchant": "Blue Heron Coffee",
+   "why": "weekly coffee, amounts vary"
+  },
+  {
+   "merchant": "City Power & Light",
+   "why": "monthly utility bill, amounts vary"
+  },
+  {
+   "merchant": "GreenLeaf Market",
+   "why": "irregular groceries"
+  },
+  {
+   "merchant": "Corner Basket Grocery",
+   "why": "irregular groceries"
+  }
+ ]
+}

@@ -1,0 +1,1003 @@
+{
+ "run_at": "2026-12-08T17:43:37",
+ "model": "gpt-5.4-mini",
+ "audits": [
+  {
+   "statement": "statement_a",
+   "ingest_correct": true,
+   "ingest_retries": 0,
+   "merchant_grouping_accuracy": 1.0,
+   "merchant_grouping_errors": [],
+   "merchant_exact_name_accuracy": 0.874,
+   "category_accuracy": 0.98,
+   "detection": {
+    "subscription": {
+     "tp": 6,
+     "fp": 0,
+     "fn": 0
+    },
+    "price_increase": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0
+    },
+    "duplicate": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 0
+    },
+    "trial_converted": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 0
+    },
+    "paid_twice": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    }
+   },
+   "summary_grounded": true,
+   "seconds": 5.4,
+   "tokens": {
+    "llm_calls": 3,
+    "input": 3373,
+    "output": 703
+   },
+   "cost_estimate": {
+    "estimate": {
+     "llm_calls": 3,
+     "input": 3500,
+     "output": 770,
+     "cost": 0.0061,
+     "seconds": 5
+    },
+    "actual": {
+     "llm_calls": 3,
+     "input": 3373,
+     "output": 703,
+     "cost": 0.0057,
+     "seconds": 5.4
+    },
+    "cost_error": 0.07
+   }
+  },
+  {
+   "statement": "statement_b",
+   "ingest_correct": true,
+   "ingest_retries": 0,
+   "merchant_grouping_accuracy": 1.0,
+   "merchant_grouping_errors": [],
+   "merchant_exact_name_accuracy": 0.806,
+   "category_accuracy": 1.0,
+   "detection": {
+    "subscription": {
+     "tp": 6,
+     "fp": 0,
+     "fn": 0
+    },
+    "price_increase": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0
+    },
+    "duplicate": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 0
+    },
+    "trial_converted": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 0
+    },
+    "paid_twice": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    }
+   },
+   "summary_grounded": true,
+   "seconds": 5.6,
+   "tokens": {
+    "llm_calls": 3,
+    "input": 3677,
+    "output": 768
+   },
+   "cost_estimate": {
+    "estimate": {
+     "llm_calls": 3,
+     "input": 3500,
+     "output": 770,
+     "cost": 0.0061,
+     "seconds": 5
+    },
+    "actual": {
+     "llm_calls": 3,
+     "input": 3677,
+     "output": 768,
+     "cost": 0.0062,
+     "seconds": 5.6
+    },
+    "cost_error": -0.02
+   }
+  },
+  {
+   "statement": "statement_c",
+   "ingest_correct": true,
+   "ingest_retries": 0,
+   "merchant_grouping_accuracy": 0.917,
+   "merchant_grouping_errors": [
+    "split 'DoorDash' into ['DoorDash BurritoBarn', 'DoorDash DumplingCo', 'DoorDash FalafelHut', 'DoorDash SaladStop']",
+    "split 'Grubhub' into ['Grubhub BurritoBarn', 'Grubhub DumplingCo', 'Grubhub FalafelHut', 'Grubhub SaladStop']"
+   ],
+   "merchant_exact_name_accuracy": 0.646,
+   "category_accuracy": 0.98,
+   "detection": {
+    "subscription": {
+     "tp": 6,
+     "fp": 0,
+     "fn": 0
+    },
+    "price_increase": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0
+    },
+    "duplicate": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 0
+    },
+    "trial_converted": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 0
+    },
+    "paid_twice": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    }
+   },
+   "summary_grounded": true,
+   "seconds": 6.9,
+   "tokens": {
+    "llm_calls": 3,
+    "input": 3544,
+    "output": 874
+   },
+   "cost_estimate": {
+    "estimate": {
+     "llm_calls": 3,
+     "input": 3500,
+     "output": 770,
+     "cost": 0.0061,
+     "seconds": 5
+    },
+    "actual": {
+     "llm_calls": 3,
+     "input": 3544,
+     "output": 874,
+     "cost": 0.0066,
+     "seconds": 6.9
+    },
+    "cost_error": -0.076
+   }
+  }
+ ],
+ "detection": {
+  "subscription": {
+   "end_to_end": {
+    "tp": 18,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "detector_only": {
+    "tp": 24,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   }
+  },
+  "price_increase": {
+   "end_to_end": {
+    "tp": 6,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "detector_only": {
+    "tp": 8,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   }
+  },
+  "duplicate": {
+   "end_to_end": {
+    "tp": 3,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "detector_only": {
+    "tp": 4,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   }
+  },
+  "trial_converted": {
+   "end_to_end": {
+    "tp": 3,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "detector_only": {
+    "tp": 4,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   }
+  },
+  "paid_twice": {
+   "end_to_end": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "detector_only": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   }
+  }
+ },
+ "pdf_audits": [
+  {
+   "statement": "statement_a",
+   "pdfs": 6,
+   "rows_exact": true,
+   "periods_and_balances_exact": true,
+   "accounts_exact": true,
+   "internal_transfers": {
+    "expected": 0,
+    "found": 0,
+    "correct": 0
+   },
+   "all_reconciled": true,
+   "retries": 0,
+   "merchant_grouping_accuracy": 1.0,
+   "merchant_grouping_errors": [],
+   "detection": {
+    "subscription": {
+     "tp": 6,
+     "fp": 0,
+     "fn": 0
+    },
+    "price_increase": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0
+    },
+    "duplicate": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 0
+    },
+    "trial_converted": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 0
+    },
+    "paid_twice": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    }
+   },
+   "seconds": 11.9,
+   "tokens": {
+    "llm_calls": 8,
+    "input": 17357,
+    "output": 9035
+   },
+   "name_and_address_hidden": true,
+   "cost_estimate": {
+    "estimate": {
+     "llm_calls": 8,
+     "input": 16322,
+     "output": 9401,
+     "cost": 0.0545,
+     "seconds": 10
+    },
+    "actual": {
+     "llm_calls": 8,
+     "input": 17357,
+     "output": 9035,
+     "cost": 0.0537,
+     "seconds": 11.9
+    },
+    "cost_error": 0.016
+   }
+  },
+  {
+   "statement": "statement_b",
+   "pdfs": 6,
+   "rows_exact": true,
+   "periods_and_balances_exact": true,
+   "accounts_exact": true,
+   "internal_transfers": {
+    "expected": 0,
+    "found": 0,
+    "correct": 0
+   },
+   "all_reconciled": true,
+   "retries": 0,
+   "merchant_grouping_accuracy": 1.0,
+   "merchant_grouping_errors": [],
+   "detection": {
+    "subscription": {
+     "tp": 6,
+     "fp": 0,
+     "fn": 0
+    },
+    "price_increase": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0
+    },
+    "duplicate": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 0
+    },
+    "trial_converted": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 0
+    },
+    "paid_twice": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    }
+   },
+   "seconds": 12.6,
+   "tokens": {
+    "llm_calls": 8,
+    "input": 17856,
+    "output": 9844
+   },
+   "name_and_address_hidden": true,
+   "cost_estimate": {
+    "estimate": {
+     "llm_calls": 8,
+     "input": 17112,
+     "output": 9887,
+     "cost": 0.0573,
+     "seconds": 10
+    },
+    "actual": {
+     "llm_calls": 8,
+     "input": 17856,
+     "output": 9844,
+     "cost": 0.0577,
+     "seconds": 12.6
+    },
+    "cost_error": -0.006
+   }
+  },
+  {
+   "statement": "statement_c",
+   "pdfs": 6,
+   "rows_exact": true,
+   "periods_and_balances_exact": true,
+   "accounts_exact": true,
+   "internal_transfers": {
+    "expected": 0,
+    "found": 0,
+    "correct": 0
+   },
+   "all_reconciled": true,
+   "retries": 0,
+   "merchant_grouping_accuracy": 1.0,
+   "merchant_grouping_errors": [],
+   "detection": {
+    "subscription": {
+     "tp": 6,
+     "fp": 0,
+     "fn": 0
+    },
+    "price_increase": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0
+    },
+    "duplicate": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 0
+    },
+    "trial_converted": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 0
+    },
+    "paid_twice": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    }
+   },
+   "seconds": 12.8,
+   "tokens": {
+    "llm_calls": 8,
+    "input": 18284,
+    "output": 9162
+   },
+   "name_and_address_hidden": true,
+   "cost_estimate": {
+    "estimate": {
+     "llm_calls": 8,
+     "input": 16623,
+     "output": 9725,
+     "cost": 0.0562,
+     "seconds": 10
+    },
+    "actual": {
+     "llm_calls": 8,
+     "input": 18284,
+     "output": 9162,
+     "cost": 0.0549,
+     "seconds": 12.8
+    },
+    "cost_error": 0.023
+   }
+  },
+  {
+   "statement": "statement_d",
+   "pdfs": 18,
+   "rows_exact": true,
+   "periods_and_balances_exact": true,
+   "accounts_exact": true,
+   "internal_transfers": {
+    "expected": 22,
+    "found": 22,
+    "correct": 22
+   },
+   "all_reconciled": true,
+   "retries": 0,
+   "merchant_grouping_accuracy": 0.965,
+   "merchant_grouping_errors": [
+    "split 'Card Payment' into ['Autopay Payment Received', 'Payment Thank You']"
+   ],
+   "detection": {
+    "subscription": {
+     "tp": 6,
+     "fp": 0,
+     "fn": 0
+    },
+    "price_increase": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0
+    },
+    "duplicate": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 0
+    },
+    "trial_converted": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 0
+    },
+    "paid_twice": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 0
+    }
+   },
+   "seconds": 10.7,
+   "tokens": {
+    "llm_calls": 20,
+    "input": 27275,
+    "output": 7600
+   },
+   "name_and_address_hidden": true,
+   "cost_estimate": {
+    "estimate": {
+     "llm_calls": 20,
+     "input": 24794,
+     "output": 7436,
+     "cost": 0.0521,
+     "seconds": 10
+    },
+    "actual": {
+     "llm_calls": 20,
+     "input": 27275,
+     "output": 7600,
+     "cost": 0.0547,
+     "seconds": 10.7
+    },
+    "cost_error": -0.048
+   }
+  }
+ ],
+ "pdf_detection": {
+  "subscription": {
+   "tp": 24,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "price_increase": {
+   "tp": 8,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "duplicate": {
+   "tp": 4,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "trial_converted": {
+   "tp": 4,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "paid_twice": {
+   "tp": 1,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0
+  }
+ },
+ "text2sql": {
+  "k": 1,
+  "pass@1": 1.0,
+  "pass^1": 1.0,
+  "questions": [
+   {
+    "question": "How much did I spend on food delivery each month?",
+    "statement": "statement_a",
+    "expected": [
+     181.93,
+     229.85,
+     305.76,
+     276.8,
+     315.13,
+     435.27
+    ],
+    "runs": [
+     {
+      "pass": true,
+      "sql": "SELECT STRFTIME('%Y-%m', date) AS month, -SUM(amount) AS spent FROM transactions WHERE category = 'Food Delivery' AND amount < 0 AND internal_transfer = 0 GROUP BY month ORDER BY month LIMIT 200",
+      "attempts": 1,
+      "tokens": {
+       "input": 2111,
+       "output": 168
+      }
+     }
+    ]
+   },
+   {
+    "question": "What was my total money out over the whole statement?",
+    "statement": "statement_a",
+    "expected": [
+     16002.84
+    ],
+    "runs": [
+     {
+      "pass": true,
+      "sql": "SELECT ROUND(-SUM(amount), 2) AS total_money_out FROM transactions WHERE amount < 0 AND internal_transfer = 0 LIMIT 200",
+      "attempts": 1,
+      "tokens": {
+       "input": 2043,
+       "output": 75
+      }
+     }
+    ]
+   },
+   {
+    "question": "How much income did I receive in total?",
+    "statement": "statement_a",
+    "expected": [
+     31850.0
+    ],
+    "runs": [
+     {
+      "pass": true,
+      "sql": "SELECT ROUND(COALESCE(SUM(amount), 0), 2) AS income_total FROM transactions WHERE amount > 0 AND internal_transfer = 0 LIMIT 200",
+      "attempts": 1,
+      "tokens": {
+       "input": 2043,
+       "output": 76
+      }
+     }
+    ]
+   },
+   {
+    "question": "How much did I pay Netflix in total?",
+    "statement": "statement_a",
+    "expected": [
+     100.44
+    ],
+    "runs": [
+     {
+      "pass": true,
+      "sql": "SELECT -SUM(amount) AS spent, COUNT(*) AS charges FROM transactions WHERE merchant = 'Netflix' AND amount < 0 AND internal_transfer = 0 LIMIT 200",
+      "attempts": 1,
+      "tokens": {
+       "input": 2045,
+       "output": 78
+      }
+     }
+    ]
+   },
+   {
+    "question": "How many times did I buy coffee?",
+    "statement": "statement_a",
+    "expected": [
+     26.0
+    ],
+    "runs": [
+     {
+      "pass": true,
+      "sql": "SELECT COUNT(*) AS coffee_purchases FROM transactions WHERE category = 'Coffee' AND amount < 0 AND internal_transfer = 0 LIMIT 200",
+      "attempts": 1,
+      "tokens": {
+       "input": 2034,
+       "output": 66
+      }
+     }
+    ]
+   },
+   {
+    "question": "What is my average grocery purchase?",
+    "statement": "statement_a",
+    "expected": [
+     88.12
+    ],
+    "runs": [
+     {
+      "pass": true,
+      "sql": "SELECT AVG(-amount) AS average_grocery_purchase FROM transactions WHERE category = 'Groceries' AND amount < 0 AND internal_transfer = 0 LIMIT 200",
+      "attempts": 1,
+      "tokens": {
+       "input": 2045,
+       "output": 75
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which category did I spend the most on?",
+    "statement": "statement_a",
+    "expected": [
+     "Groceries"
+    ],
+    "runs": [
+     {
+      "pass": true,
+      "sql": "SELECT category, -SUM(amount) AS spent FROM transactions WHERE amount < 0 AND internal_transfer = 0 GROUP BY category ORDER BY spent DESC LIMIT 1",
+      "attempts": 1,
+      "tokens": {
+       "input": 2048,
+       "output": 81
+      }
+     }
+    ]
+   },
+   {
+    "question": "How much did I spend on restaurants in August 2026?",
+    "statement": "statement_a",
+    "expected": [
+     231.86
+    ],
+    "runs": [
+     {
+      "pass": true,
+      "sql": "SELECT -SUM(amount) AS spent FROM transactions WHERE category = 'Restaurants' AND amount < 0 AND STRFTIME('%Y-%m', date) = '2026-08' AND internal_transfer = 0 LIMIT 200",
+      "attempts": 1,
+      "tokens": {
+       "input": 2065,
+       "output": 90
+      }
+     }
+    ]
+   },
+   {
+    "question": "What was my single largest expense, in dollars?",
+    "statement": "statement_a",
+    "expected": [
+     542.69
+    ],
+    "runs": [
+     {
+      "pass": true,
+      "sql": "SELECT date, merchant, raw_description, account, -amount AS expense FROM transactions WHERE amount < 0 AND internal_transfer = 0 ORDER BY amount ASC LIMIT 1",
+      "attempts": 1,
+      "tokens": {
+       "input": 2083,
+       "output": 94
+      }
+     }
+    ]
+   },
+   {
+    "question": "How much did I spend at Amazon?",
+    "statement": "statement_a",
+    "expected": [
+     1287.58
+    ],
+    "runs": [
+     {
+      "pass": true,
+      "sql": "SELECT -SUM(amount) AS spent FROM transactions WHERE merchant = 'Amazon' AND amount < 0 AND internal_transfer = 0 LIMIT 200",
+      "attempts": 1,
+      "tokens": {
+       "input": 2035,
+       "output": 70
+      }
+     }
+    ]
+   },
+   {
+    "question": "How much did I spend on transport each month?",
+    "statement": "statement_a",
+    "expected": [
+     347.58,
+     160.13,
+     183.38,
+     145.33,
+     175.12,
+     149.01
+    ],
+    "runs": [
+     {
+      "pass": true,
+      "sql": "SELECT STRFTIME('%Y-%m', date) AS month, -SUM(amount) AS spent FROM transactions WHERE category = 'Transport' AND amount < 0 AND internal_transfer = 0 GROUP BY month ORDER BY month LIMIT 200",
+      "attempts": 1,
+      "tokens": {
+       "input": 2112,
+       "output": 164
+      }
+     }
+    ]
+   },
+   {
+    "question": "How much did I spend on subscriptions in total?",
+    "statement": "statement_a",
+    "expected": [
+     258.26
+    ],
+    "runs": [
+     {
+      "pass": true,
+      "sql": "SELECT -SUM(amount) AS spent FROM transactions WHERE category = 'Subscriptions' AND amount < 0 AND internal_transfer = 0 LIMIT 200",
+      "attempts": 1,
+      "tokens": {
+       "input": 2038,
+       "output": 70
+      }
+     }
+    ]
+   },
+   {
+    "question": "How many transactions were there in October 2026?",
+    "statement": "statement_a",
+    "expected": [
+     57.0
+    ],
+    "runs": [
+     {
+      "pass": true,
+      "sql": "SELECT COUNT(*) AS transactions FROM transactions WHERE STRFTIME('%Y-%m', date) = '2026-10' LIMIT 200",
+      "attempts": 1,
+      "tokens": {
+       "input": 2035,
+       "output": 67
+      }
+     }
+    ]
+   },
+   {
+    "question": "What is my total spending per category?",
+    "statement": "statement_a",
+    "expected": [
+     182.94,
+     1744.74,
+     5727.87,
+     459.3,
+     1814.81,
+     1867.06,
+     258.26,
+     2338.96,
+     1160.55,
+     448.35
+    ],
+    "runs": [
+     {
+      "pass": true,
+      "sql": "SELECT category, -SUM(amount) AS spent FROM transactions WHERE amount < 0 AND internal_transfer = 0 GROUP BY category ORDER BY spent DESC LIMIT 200",
+      "attempts": 1,
+      "tokens": {
+       "input": 2107,
+       "output": 129
+      }
+     }
+    ]
+   },
+   {
+    "question": "How much did I spend on Uber rides, not Uber Eats?",
+    "statement": "statement_a",
+    "expected": [
+     629.21
+    ],
+    "runs": [
+     {
+      "pass": true,
+      "sql": "SELECT -SUM(amount) AS spent FROM transactions WHERE merchant = 'Uber' AND amount < 0 AND internal_transfer = 0 LIMIT 200",
+      "attempts": 1,
+      "tokens": {
+       "input": 2046,
+       "output": 71
+      }
+     }
+    ]
+   },
+   {
+    "question": "How much did I spend on DoorDash last month?",
+    "statement": "statement_a",
+    "expected": [
+     211.37
+    ],
+    "runs": [
+     {
+      "pass": true,
+      "sql": "SELECT -SUM(amount) AS spent FROM transactions WHERE merchant = 'DoorDash' AND amount < 0 AND internal_transfer = 0 AND STRFTIME('%Y-%m', date) = (SELECT STRFTIME('%Y-%m', MAX(date)) FROM transactions) LIMIT 200",
+      "attempts": 1,
+      "tokens": {
+       "input": 2066,
+       "output": 97
+      }
+     }
+    ]
+   },
+   {
+    "question": "What was my total spending in October 2026?",
+    "statement": "statement_d",
+    "expected": [
+     1215.77
+    ],
+    "runs": [
+     {
+      "pass": true,
+      "sql": "SELECT -SUM(amount) AS spent FROM transactions WHERE amount < 0 AND internal_transfer = 0 AND STRFTIME('%Y-%m', date) = '2026-10' LIMIT 200",
+      "attempts": 1,
+      "tokens": {
+       "input": 2115,
+       "output": 85
+      }
+     }
+    ]
+   },
+   {
+    "question": "How much did I spend on each of my cards and accounts?",
+    "statement": "statement_d",
+    "expected": [
+     3624.26,
+     4262.67,
+     1887.81
+    ],
+    "runs": [
+     {
+      "pass": true,
+      "sql": "SELECT account, -SUM(amount) AS spent FROM transactions WHERE amount < 0 AND internal_transfer = 0 GROUP BY account ORDER BY spent DESC LIMIT 200",
+      "attempts": 1,
+      "tokens": {
+       "input": 2152,
+       "output": 130
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of my cards is Dropbox charged to?",
+    "statement": "statement_d",
+    "expected": [
+     "Northwind Demo Card ****4417",
+     "Summit Test Bank ****8820"
+    ],
+    "runs": [
+     {
+      "pass": true,
+      "sql": "SELECT account, COUNT(*) AS charges, -SUM(amount) AS spent FROM transactions WHERE merchant = 'Dropbox' AND amount < 0 AND internal_transfer = 0 GROUP BY account ORDER BY charges DESC, spent DESC LIMIT 200",
+      "attempts": 1,
+      "tokens": {
+       "input": 2145,
+       "output": 111
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "approval": {
+  "runs": [
+   {
+    "merchant": "Netflix",
+    "paused_for_approval": true,
+    "platform_correct": true,
+    "no_email_until_asked": true,
+    "email_offered_only_when_useful": true,
+    "draft_mentions_merchant": true,
+    "tokens": {
+     "llm_calls": 3,
+     "input": 784,
+     "output": 185
+    }
+   },
+   {
+    "merchant": "Apple",
+    "paused_for_approval": true,
+    "platform_correct": true,
+    "no_email_until_asked": true,
+    "email_offered_only_when_useful": true,
+    "draft_mentions_merchant": true,
+    "tokens": {
+     "llm_calls": 2,
+     "input": 606,
+     "output": 87
+    }
+   }
+  ]
+ },
+ "tokens_per_task_avg": {
+  "upload_and_audit": {
+   "input": 3531,
+   "output": 782
+  },
+  "upload_and_audit_6_pdfs": {
+   "input": 17832,
+   "output": 9347
+  },
+  "upload_and_audit_18_pdfs_3_accounts": {
+   "input": 27275,
+   "output": 7600
+  },
+  "one_question": {
+   "input": 2072,
+   "output": 95
+  },
+  "one_approval": {
+   "input": 695,
+   "output": 136
+  }
+ }
+}
