@@ -2,7 +2,7 @@
 
 ### Section 1 **User story:** 
 
-When I was trying to figure out what should I build for this final project, I was thinking about what type of problems that I face in my everyday life. Since I really want to build an agent that can help me with my life style. One day I was using apply pay to pay my dinner take out, I saw my apple pay wallet and was starring at the bills and realized that some of my bills came from subscriptions but I forgot what was that subscription for. Therefore, I started to design this project as to help me organize my subscriptions and all my bills from bank and cards statements.
+When I was trying to figure out what should I build for this final project, I was thinking about what type of problems that I face in my everyday life. Since I really want to build an agent that can help me with my life style. One day I was using apply pay to pay my dinner take out, I saw my apple pay wallet and was starring at the bills and realized that some of my bills came from subscriptions but I forgot what was that subscription for. Therefore, I started to design this project as to help me organize my subscriptions and all my bills from bank and cards statements. This can reminds me where I give the money to for all my subscriptions and finds out if I can save some money from canceling any of them. Also, it can help me find if any transactions happened multiple times to keep my accounts safe. 
 
 ### Section 2 **Design:** 
 
