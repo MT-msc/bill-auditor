@@ -1,4 +1,4 @@
-# 💸 Subscription & Bill Auditor
+# Subscription & Bill Auditor
 
 An agent that reads your bank and card statements (the PDFs you download from your bank, or a
 CSV) and finds the **money leaks**: subscriptions, price increases, duplicate charges, and free
